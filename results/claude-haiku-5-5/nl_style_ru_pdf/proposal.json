@@ -1,0 +1,1672 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "76eacfd02970b828abe5f692807a39f777678370ca7a3cdb094c4d84631ca38a",
+  "kind": "pdf",
+  "languages": [
+   "ru"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   },
+   {
+    "number": 2,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   },
+   {
+    "number": 3,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   },
+   {
+    "number": 4,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:28:16.038758Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "Центр агрохимического анализа «Нива»",
+   "value": "Центр агрохимического анализа «Нива»",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6472533767536222,
+     0.08701961147358307,
+     0.9056493018339272,
+     0.09726036476539067
+    ]
+   }
+  },
+  "report_id": {
+   "printed": "AR-10-19894",
+   "value": "AR-10-19894",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.863788574762942,
+     0.055581022011209645,
+     0.9409415886048004,
+     0.0658142040857279
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "30.05.2020",
+   "value": "2020-05-30",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6470687714509412,
+     0.24201206218609125,
+     0.7119731029202004,
+     0.2522452487915594
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "N0: A3",
+   "printed": true,
+   "depth_cm": {
+    "printed": "0–30 cm",
+    "value": {
+     "top": 0.0,
+     "bottom": 30.0
+    },
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.8644178434079236,
+      0.24113164424837233,
+      0.9141360164073541,
+      0.2513724066020797
+     ]
+    }
+   },
+   "sampling_date": {
+    "printed": "17.05.2020",
+    "value": "2020-05-17",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.44606365482183513,
+      0.24201206218609125,
+      0.5109679862910943,
+      0.2522452487915594
+     ]
+    }
+   },
+   "plot": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.12943728518282643,
+     0.10988032891361522,
+     0.17604599498308546,
+     0.12191624455733235
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "N0: A3",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Цинк подвижный",
+    "value": "22,6",
+    "unit": "kg Zn/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 22.6,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "Zn",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3140022590953745,
+     0.38894280405555126,
+     0.324235427577043
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.3132881451429268,
+     0.16735964611178863,
+     0.32352888937283464
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.3132881451429268,
+     0.32142188861842397,
+     0.32352888937283464
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "N0: A3",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Фосфор подвижный",
+    "value": "257",
+    "unit": "kg P/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 257.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "P",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3320858963708686,
+     0.38534856599790884,
+     0.34231906485253716
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.3311045651168909,
+     0.18632566098854472,
+     0.3413453093467987
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.3311045651168909,
+     0.3149416731364867,
+     0.3413453093467987
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "N0: A3",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Сера подвижная",
+    "value": "128",
+    "unit": "kg S/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 128.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "S",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3501636615352874,
+     0.38534856599790884,
+     0.3603968300169559
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.3498118060895532,
+     0.16636074369007894,
+     0.360052550319461
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.3498118060895532,
+     0.3149416731364867,
+     0.360052550319461
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "N0: A3",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Кальций обменный",
+    "value": "7391",
+    "unit": "kg Ca/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7391.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "Ca",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3682472988107815,
+     0.3925630479171557,
+     0.37848046729245005
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.36762822606351725,
+     0.18200340147708863,
+     0.37786897029342503
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.36762822606351725,
+     0.32286477474357356,
+     0.37786897029342503
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "N0: A3",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Натрий обменный",
+    "value": "456",
+    "unit": "kg Na/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 456.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "Na",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.386325027727601,
+     0.38534856599790884,
+     0.3965581962092696
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.3854446460374813,
+     0.17493441356758185,
+     0.39568539026738914
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.3854446460374813,
+     0.32286477474357356,
+     0.39568539026738914
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "N0: A3",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Марганец подвижный",
+    "value": "62",
+    "unit": "kg Mn/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 62.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "Mn",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4044087012506944,
+     0.37813408407866206,
+     0.41464186973236294
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.4032610660114454,
+     0.19650148330540232,
+     0.4135018102413532
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.4032610660114454,
+     0.32430130047485467,
+     0.4135018102413532
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "N0: A3",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Органическое вещество",
+    "value": "4,71",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.71,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 4.71,
+    "unit": "%"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4224864301675139,
+     0.38894280405555126,
+     0.43271959864918247
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.4219683069841077,
+     0.21173275440754777,
+     0.4322090512140155
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.4219683069841077,
+     0.28251887292999955,
+     0.4322090512140155
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "N0: A3",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Железо подвижное",
+    "value": "149",
+    "unit": "kg Fe/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 149.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "Fe",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4405701036906073,
+     0.38534856599790884,
+     0.45080327217227584
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.43978472695807175,
+     0.18163456274959416,
+     0.45002547118797953
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.43978472695807175,
+     0.32142188861842397,
+     0.45002547118797953
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "N0: A3",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Калий обменный",
+    "value": "2040",
+    "unit": "kg K/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2040.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": "K",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4586477963598276,
+     0.3925630479171557,
+     0.46888096484149616
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.45760114693203585,
+     0.16782793011035077,
+     0.46784189116194363
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.45760114693203585,
+     0.3149416731364867,
+     0.46784189116194363
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "N0: A3",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Азот общий",
+    "value": "1,78",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.78,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.78,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.476731469882921,
+     0.38894280405555126,
+     0.48696463836458953
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.4763083879046981,
+     0.13676835722516123,
+     0.4865491321346059
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.4763083879046981,
+     0.28395870709196225,
+     0.4865491321346059
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "N0: A3",
+   "parameter": "ph",
+   "printed": {
+    "label": "pH водной вытяжки",
+    "value": "7,8",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.8,
+    "unit": null
+   },
+   "canonical": {
+    "number": 7.8,
+    "unit": "pH"
+   },
+   "method": "water",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.5128216095427459,
+     0.3817283221363045,
+     0.5230547780244145
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.5119412278526263,
+     0.18342716795050876,
+     0.522181972082534
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "N0: A3",
+   "parameter": "cec",
+   "printed": {
+    "label": "ЕКО",
+    "value": "133",
+    "unit": "mmol+/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 133.0,
+    "unit": "mmol(+)/kg"
+   },
+   "canonical": {
+    "number": 13.3,
+    "unit": "cmol(+)/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.5309052830658394,
+     0.38534856599790884,
+     0.5411384515475078
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.5297576478265903,
+     0.0922227809509076,
+     0.5399983920564981
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.5297576478265903,
+     0.32752873872158544,
+     0.5399983920564981
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "N0: A3",
+   "parameter": "silt",
+   "printed": {
+    "label": "Ил",
+    "value": "64",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 64.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 64.0,
+    "unit": "%"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.5489830119826589,
+     0.37813408407866206,
+     0.5592161804643274
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.5484648887992526,
+     0.08296011114890872,
+     0.5587056330291604
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.5484648887992526,
+     0.28251887292999955,
+     0.5587056330291604
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "N0: A3",
+   "parameter": "other",
+   "printed": {
+    "label": "Пыль",
+    "value": "19",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 19.0,
+    "unit": "%"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.5670666855057522,
+     0.37813408407866206,
+     0.5772998539874208
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.5662813087732167,
+     0.0990335509750689,
+     0.5765220530031244
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.5662813087732167,
+     0.28251887292999955,
+     0.5765220530031244
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m15",
+   "sample_id": "N0: A3",
+   "parameter": "sand",
+   "printed": {
+    "label": "Песок",
+    "value": "17",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 17.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 17.0,
+    "unit": "%"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.5851443781749726,
+     0.37813408407866206,
+     0.5953775466566411
+    ],
+    "label_bbox": [
+     0.06608244055288647,
+     0.5840977287471808,
+     0.1021210797917566,
+     0.5943384729770885
+    ],
+    "unit_bbox": [
+     0.2709872480258158,
+     0.5840977287471808,
+     0.28251887292999955,
+     0.5943384729770885
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m16",
+   "sample_id": "N0: A3",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Цинк подвижный",
+    "value": "5,8",
+    "unit": "mg Zn/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.8,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 5.8,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "Zn",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.27143880567930284,
+     0.7217008124069536,
+     0.281671992284771
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.27052873720541304,
+     0.166492991153718,
+     0.28076949955912045
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.27052873720541304,
+     0.5594598856113939,
+     0.28076949955912045
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m17",
+   "sample_id": "N0: A3",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Фосфор подвижный",
+    "value": "66",
+    "unit": "mg P/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 66.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 66.0,
+    "unit": "mg/kg"
+   },
+   "method": "Мачигин (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": "P",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.28951657084372157,
+     0.7181065743493112,
+     0.29974975744918975
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.28923597817807534,
+     0.18545900603047408,
+     0.29947674053178275
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.28923597817807534,
+     0.5529796701294566,
+     0.29947674053178275
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m18",
+   "sample_id": "N0: A3",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Сера подвижная",
+    "value": "32,7",
+    "unit": "mg S/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 32.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 32.7,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "S",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.30760020811921573,
+     0.7289152943262004,
+     0.3178333766008843
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.3070523981520394,
+     0.1654940887320083,
+     0.31729314238194717
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.3070523981520394,
+     0.5529796701294566,
+     0.31729314238194717
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m19",
+   "sample_id": "N0: A3",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Кальций обменный",
+    "value": "1895",
+    "unit": "mg Ca/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1895.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1895.0,
+    "unit": "mg/kg"
+   },
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": "Ca",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.3256838453947099,
+     0.7325355381878048,
+     0.33591701387637846
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.3248688181260035,
+     0.18113674651901798,
+     0.3351095623559113
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.3248688181260035,
+     0.5609027717365435,
+     0.3351095623559113
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m20",
+   "sample_id": "N0: A3",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Натрий обменный",
+    "value": "117",
+    "unit": "mg Na/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 117.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 117.0,
+    "unit": "mg/kg"
+   },
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": "Na",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.3437616105591286,
+     0.725321056268558,
+     0.3539947790407972
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.34268523809996754,
+     0.1740677586095112,
+     0.3529259823298753
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.34268523809996754,
+     0.5609027717365435,
+     0.3529259823298753
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m21",
+   "sample_id": "N0: A3",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Марганец подвижный",
+    "value": "15,9",
+    "unit": "mg Mn/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 15.9,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 15.9,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "Mn",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.3618452478346228,
+     0.7289152943262004,
+     0.37207841631629135
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.36139247907262984,
+     0.19563482834733167,
+     0.3716332233025376
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.36139247907262984,
+     0.5623392461743256,
+     0.3716332233025376
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m22",
+   "sample_id": "N0: A3",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Органическое вещество",
+    "value": "4,71",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.71,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 4.71,
+    "unit": "%"
+   },
+   "method": "Тюрин (ГОСТ 26213)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.3799230129990415,
+     0.7289152943262004,
+     0.3901561814807101
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.3792088990465939,
+     0.21086609944947712,
+     0.38944964327650167
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.3792088990465939,
+     0.5169687614384503,
+     0.38944964327650167
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": [
+     {
+      "rule": "duplicate_same_value",
+      "severity": "warn",
+      "message": "repeats m7 (same sample, parameter and value)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "sample_id": "N0: A3",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Железо подвижное",
+    "value": "38,2",
+    "unit": "mg Fe/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 38.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 38.2,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "Fe",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.3980066502745357,
+     0.7289152943262004,
+     0.40823981875620424
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.397025319020558,
+     0.18076790779152352,
+     0.40726606325046577
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.397025319020558,
+     0.5594598856113939,
+     0.40726606325046577
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m24",
+   "sample_id": "N0: A3",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Калий обменный",
+    "value": "523",
+    "unit": "mg K/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 523.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 523.0,
+    "unit": "mg/kg"
+   },
+   "method": "Мачигин (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": "K",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.4160843791913552,
+     0.725321056268558,
+     0.42631754767302377
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.41573255999322023,
+     0.16696127515228015,
+     0.42597330422312807
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.41573255999322023,
+     0.5529796701294566,
+     0.42597330422312807
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m25",
+   "sample_id": "N0: A3",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Азот общий",
+    "value": "1,78",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.78,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.78,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036776105108176,
+     0.4341680527144486,
+     0.7289152943262004,
+     0.44440122119611714
+    ],
+    "label_bbox": [
+     0.06521578559481583,
+     0.43354897996718433,
+     0.13590170226709058,
+     0.4437897241970921
+    ],
+    "unit_bbox": [
+     0.5054371108875171,
+     0.43354897996718433,
+     0.5184085699536635,
+     0.4437897241970921
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": [
+     {
+      "rule": "duplicate_same_value",
+      "severity": "warn",
+      "message": "repeats m10 (same sample, parameter and value)"
+     }
+    ]
+   }
+  }
+ ],
+ "lab_advice": [
+  {
+   "id": "i1",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m1",
+   "crop": null,
+   "text": "12,0 - 13,9",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.3140022590953745,
+     0.541109431192028,
+     0.324235427577043
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m2",
+   "crop": null,
+   "text": "50 - 80",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.3320858963708686,
+     0.5194919912382497,
+     0.34231906485253716
+    ]
+   }
+  },
+  {
+   "id": "i3",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m3",
+   "crop": null,
+   "text": "30 - 46",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.3501636615352874,
+     0.5194919912382497,
+     0.3603968300169559
+    ]
+   }
+  },
+  {
+   "id": "i4",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m4",
+   "crop": null,
+   "text": "11566 - 12837",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.3682472988107815,
+     0.5627788827537304,
+     0.37848046729245005
+    ]
+   }
+  },
+  {
+   "id": "i5",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m5",
+   "crop": null,
+   "text": "269 - 334",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.386325027727601,
+     0.5339209550767433,
+     0.3965581962092696
+    ]
+   }
+  },
+  {
+   "id": "i6",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m6",
+   "crop": null,
+   "text": "32 - 63",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.4044087012506944,
+     0.5194919912382497,
+     0.41464186973236294
+    ]
+   }
+  },
+  {
+   "id": "i7",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m7",
+   "crop": null,
+   "text": "2,56 - 3,58",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.4224864301675139,
+     0.541109431192028,
+     0.43271959864918247
+    ]
+   }
+  },
+  {
+   "id": "i8",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m8",
+   "crop": null,
+   "text": "40 - 92",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.4405701036906073,
+     0.5194919912382497,
+     0.45080327217227584
+    ]
+   }
+  },
+  {
+   "id": "i9",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m9",
+   "crop": null,
+   "text": "570 - 780",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.4586477963598276,
+     0.5339209550767433,
+     0.46888096484149616
+    ]
+   }
+  },
+  {
+   "id": "i10",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m10",
+   "crop": null,
+   "text": "1,43 - 2,05",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.47912467438886874,
+     0.476731469882921,
+     0.541109431192028,
+     0.48696463836458953
+    ]
+   }
+  },
+  {
+   "id": "i11",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "measurement_id": "m11",
+   "crop": null,
+   "text": "> 6,4",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4774480950825538,
+     0.5119412278526263,
+     0.5066385072196625,
+     0.522181972082534
+    ]
+   }
+  },
+  {
+   "id": "i12",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Фосфор (P₂O₅) 0 kg/ha",
+   "evidence": null
+  },
+  {
+   "id": "i13",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Калий (K₂O) 297 kg/ha",
+   "evidence": null
+  },
+  {
+   "id": "i14",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Кальций (CaO) 404 kg/ha",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.06521578559481583,
+     0.174642056769975,
+     0.5456682434972154,
+     0.18768258368827587
+    ]
+   }
+  },
+  {
+   "id": "i15",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Магний (MgO) 52 kg/ha",
+   "evidence": null
+  },
+  {
+   "id": "i16",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Известь 1250 kg/ha",
+   "evidence": null
+  },
+  {
+   "id": "i17",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: Эффективное органическое вещество 94 kg/ha",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.06521578559481583,
+     0.23699952667884924,
+     0.5456682434972154,
+     0.24936302093871568
+    ]
+   }
+  },
+  {
+   "id": "i18",
+   "kind": "note",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "При высоких нормах вносите удобрения в несколько приёмов.",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.05786891515480788,
+     0.2642929902145256,
+     0.4355678251884728,
+     0.27453375256823304
+    ]
+   }
+  },
+  {
+   "id": "i19",
+   "kind": "recommendation",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "НОРМЫ ВНЕСЕНИЯ УДОБРЕНИЙ: КУЛЬТУРА × СОРТ — N: Яблоня Granny Smith 140; Озимая пшеница Bezostaya 1 107; Виноград Rkatsiteli 143 (kg/ha). SO₃: Яблоня Fuji 23; Озимая пшеница RGT Reform 55; Виноград Areni 48 (kg/ha). P₂O₅: Яблоня Gala 54; Озимая пшеница RGT Reform 7; Виноград Chardonnay 22 (kg/ha). K₂O: Яблоня Granny Smith 189; Озимая пшеница Bezostaya 1 52; Виноград Merlot 191 (kg/ha). CaO: Яблоня Fuji 61; Озимая пшеница RGT Reform 110; Виноград Kangun 61 (kg/ha). MgO: Яблоня Fuji 60; Озимая пшеница Skagen 28; Виноград Merlot 59 (kg/ha).",
+   "evidence": null
+  },
+  {
+   "id": "i20",
+   "kind": "note",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "Результат сравнивается с агрономическим оптимумом и классифицируется от низкого до высокого. Классификация не является заключением о соответствии.",
+   "evidence": null
+  },
+  {
+   "id": "i21",
+   "kind": "note",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "Рекомендации по удобрению направлены на получение оптимального урожая и качества и не учитывают законодательных ограничений.",
+   "evidence": null
+  },
+  {
+   "id": "i22",
+   "kind": "note",
+   "sample_id": null,
+   "measurement_id": null,
+   "crop": null,
+   "text": "Значения со знаком «<» ниже предела количественного определения метода.",
+   "evidence": null
+  }
+ ],
+ "warnings": [
+  {
+   "code": "sample_renamed",
+   "message": "sample 'A3' read as 'N0: A3'"
+  }
+ ]
+}

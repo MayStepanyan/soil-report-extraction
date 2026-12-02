@@ -1,0 +1,966 @@
+{
+ "$defs": {
+  "Basis": {
+   "enum": [
+    "measured",
+    "calculated",
+    "unknown"
+   ],
+   "title": "Basis",
+   "type": "string"
+  },
+  "Box": {
+   "additionalProperties": false,
+   "description": "Where something is printed. `bbox` is [x1, y1, x2, y2] in 0-1, origin top-left.",
+   "properties": {
+    "page": {
+     "description": "Page number, from 1",
+     "title": "Page",
+     "type": "integer"
+    },
+    "bbox": {
+     "maxItems": 4,
+     "minItems": 4,
+     "prefixItems": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      }
+     ],
+     "title": "Bbox",
+     "type": "array"
+    }
+   },
+   "required": [
+    "page",
+    "bbox"
+   ],
+   "title": "Box",
+   "type": "object"
+  },
+  "Canonical": {
+   "additionalProperties": false,
+   "description": "The value in the parameter's canonical unit; only for a pure unit change.",
+   "properties": {
+    "number": {
+     "title": "Number",
+     "type": "number"
+    },
+    "unit": {
+     "title": "Unit",
+     "type": "string"
+    }
+   },
+   "required": [
+    "number",
+    "unit"
+   ],
+   "title": "Canonical",
+   "type": "object"
+  },
+  "Depth": {
+   "additionalProperties": false,
+   "properties": {
+    "top": {
+     "description": "cm",
+     "title": "Top",
+     "type": "number"
+    },
+    "bottom": {
+     "description": "cm",
+     "title": "Bottom",
+     "type": "number"
+    }
+   },
+   "required": [
+    "top",
+    "bottom"
+   ],
+   "title": "Depth",
+   "type": "object"
+  },
+  "Document": {
+   "additionalProperties": false,
+   "description": "The uploaded file.",
+   "properties": {
+    "sha256": {
+     "description": "Hash of the file; makes uploads idempotent",
+     "title": "Sha256",
+     "type": "string"
+    },
+    "kind": {
+     "const": "pdf",
+     "title": "Kind",
+     "type": "string"
+    },
+    "languages": {
+     "description": "ISO 639-1 codes",
+     "items": {
+      "type": "string"
+     },
+     "title": "Languages",
+     "type": "array"
+    },
+    "pages": {
+     "items": {
+      "$ref": "#/$defs/Page"
+     },
+     "title": "Pages",
+     "type": "array"
+    }
+   },
+   "required": [
+    "sha256",
+    "kind",
+    "languages",
+    "pages"
+   ],
+   "title": "Document",
+   "type": "object"
+  },
+  "Extractor": {
+   "additionalProperties": false,
+   "description": "The code, model and prompt that produced this proposal.",
+   "properties": {
+    "pipeline_version": {
+     "title": "Pipeline Version",
+     "type": "string"
+    },
+    "model": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "\"provider:model\"",
+     "title": "Model"
+    },
+    "prompt_version": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Prompt Version"
+    },
+    "created_at": {
+     "anyOf": [
+      {
+       "format": "date-time",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Created At"
+    }
+   },
+   "required": [
+    "pipeline_version",
+    "model",
+    "prompt_version",
+    "created_at"
+   ],
+   "title": "Extractor",
+   "type": "object"
+  },
+  "InterpretationKind": {
+   "enum": [
+    "target_range",
+    "rating",
+    "recommendation",
+    "note"
+   ],
+   "title": "InterpretationKind",
+   "type": "string"
+  },
+  "LabAdvice": {
+   "additionalProperties": false,
+   "description": "A target range, rating, recommendation or note; never a measurement.",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "kind": {
+     "$ref": "#/$defs/InterpretationKind"
+    },
+    "sample_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Sample Id"
+    },
+    "measurement_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "The measurement it is about",
+     "title": "Measurement Id"
+    },
+    "crop": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Crop"
+    },
+    "text": {
+     "description": "As printed",
+     "title": "Text",
+     "type": "string"
+    },
+    "evidence": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Box"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "id",
+    "kind",
+    "sample_id",
+    "measurement_id",
+    "crop",
+    "text",
+    "evidence"
+   ],
+   "title": "LabAdvice",
+   "type": "object"
+  },
+  "MeasurementBox": {
+   "additionalProperties": false,
+   "description": "The value's box, plus its label and unit when found on the same page.",
+   "properties": {
+    "page": {
+     "description": "Page number, from 1",
+     "title": "Page",
+     "type": "integer"
+    },
+    "bbox": {
+     "maxItems": 4,
+     "minItems": 4,
+     "prefixItems": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      },
+      {
+       "type": "number"
+      }
+     ],
+     "title": "Bbox",
+     "type": "array"
+    },
+    "label_bbox": {
+     "anyOf": [
+      {
+       "maxItems": 4,
+       "minItems": 4,
+       "prefixItems": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ],
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Label Bbox"
+    },
+    "unit_bbox": {
+     "anyOf": [
+      {
+       "maxItems": 4,
+       "minItems": 4,
+       "prefixItems": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ],
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Unit Bbox"
+    }
+   },
+   "required": [
+    "page",
+    "bbox"
+   ],
+   "title": "MeasurementBox",
+   "type": "object"
+  },
+  "Page": {
+   "additionalProperties": false,
+   "properties": {
+    "number": {
+     "title": "Number",
+     "type": "integer"
+    },
+    "width": {
+     "description": "Width in PDF points, as rendered",
+     "title": "Width",
+     "type": "number"
+    },
+    "height": {
+     "description": "Height in PDF points, as rendered",
+     "title": "Height",
+     "type": "number"
+    }
+   },
+   "required": [
+    "number",
+    "width",
+    "height"
+   ],
+   "title": "Page",
+   "type": "object"
+  },
+  "Parameter": {
+   "enum": [
+    "ph",
+    "organic_matter",
+    "organic_carbon",
+    "total_nitrogen",
+    "p_available",
+    "k_exchangeable",
+    "ca_exchangeable",
+    "mg_exchangeable",
+    "na_exchangeable",
+    "cec",
+    "ec",
+    "carbonate_total",
+    "sand",
+    "silt",
+    "clay",
+    "fe_available",
+    "mn_available",
+    "zn_available",
+    "cu_available",
+    "b_available",
+    "carbonate_active",
+    "c_n_ratio",
+    "mg_k_ratio",
+    "c_s_ratio",
+    "base_saturation",
+    "ca_saturation",
+    "mg_saturation",
+    "k_saturation",
+    "na_saturation",
+    "h_saturation",
+    "al_saturation",
+    "s_available",
+    "mo_available",
+    "co_available",
+    "se_available",
+    "si_available",
+    "inorganic_carbon",
+    "n_stock",
+    "s_stock",
+    "p_stock",
+    "k_stock",
+    "ca_stock",
+    "mg_stock",
+    "bulk_density",
+    "field_capacity",
+    "wilting_point",
+    "available_water",
+    "microbial_biomass",
+    "microbial_activity",
+    "fungal_biomass",
+    "bacterial_biomass",
+    "other"
+   ],
+   "title": "Parameter",
+   "type": "string"
+  },
+  "Printed": {
+   "additionalProperties": false,
+   "description": "Label, value and unit exactly as printed.",
+   "properties": {
+    "label": {
+     "title": "Label",
+     "type": "string"
+    },
+    "value": {
+     "title": "Value",
+     "type": "string"
+    },
+    "unit": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Unit"
+    }
+   },
+   "required": [
+    "label",
+    "value",
+    "unit"
+   ],
+   "title": "Printed",
+   "type": "object"
+  },
+  "PrintedField_Depth_": {
+   "additionalProperties": false,
+   "properties": {
+    "printed": {
+     "title": "Printed",
+     "type": "string"
+    },
+    "value": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Depth"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "evidence": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Box"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "printed"
+   ],
+   "title": "PrintedField[Depth]",
+   "type": "object"
+  },
+  "PrintedField_date_": {
+   "additionalProperties": false,
+   "properties": {
+    "printed": {
+     "title": "Printed",
+     "type": "string"
+    },
+    "value": {
+     "anyOf": [
+      {
+       "format": "date",
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Value"
+    },
+    "evidence": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Box"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "printed"
+   ],
+   "title": "PrintedField[date]",
+   "type": "object"
+  },
+  "PrintedField_str_": {
+   "additionalProperties": false,
+   "properties": {
+    "printed": {
+     "title": "Printed",
+     "type": "string"
+    },
+    "value": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Value"
+    },
+    "evidence": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Box"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "printed"
+   ],
+   "title": "PrintedField[str]",
+   "type": "object"
+  },
+  "ProposalMeasurement": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "sample_id": {
+     "title": "Sample Id",
+     "type": "string"
+    },
+    "parameter": {
+     "$ref": "#/$defs/Parameter",
+     "description": "Parameter key, or \"other\" when none fits"
+    },
+    "printed": {
+     "$ref": "#/$defs/Printed"
+    },
+    "value": {
+     "$ref": "#/$defs/Value"
+    },
+    "canonical": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Canonical"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "method": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Extraction or analysis method, if printed",
+     "title": "Method"
+    },
+    "basis": {
+     "$ref": "#/$defs/Basis",
+     "description": "calculated for values the lab derived, e.g. per area"
+    },
+    "chemical_form": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Form stated by the lab, e.g. \"P2O5\"",
+     "title": "Chemical Form"
+    },
+    "evidence": {
+     "$ref": "#/$defs/MeasurementBox"
+    },
+    "review": {
+     "$ref": "#/$defs/Review"
+    }
+   },
+   "required": [
+    "id",
+    "sample_id",
+    "parameter",
+    "printed",
+    "value",
+    "canonical",
+    "method",
+    "basis",
+    "chemical_form",
+    "evidence",
+    "review"
+   ],
+   "title": "ProposalMeasurement",
+   "type": "object"
+  },
+  "ProposalSample": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "description": "Sample code as printed, or \"S1\" when the report prints none",
+     "title": "Id",
+     "type": "string"
+    },
+    "printed": {
+     "description": "Whether the sample code is printed on the page",
+     "title": "Printed",
+     "type": "boolean"
+    },
+    "depth_cm": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_Depth_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "sampling_date": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_date_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "plot": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_str_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "evidence": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Box"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "id",
+    "printed",
+    "depth_cm",
+    "sampling_date",
+    "plot",
+    "evidence"
+   ],
+   "title": "ProposalSample",
+   "type": "object"
+  },
+  "ProposalWarning": {
+   "additionalProperties": false,
+   "properties": {
+    "code": {
+     "description": "Stable code, e.g. date_order_inferred",
+     "title": "Code",
+     "type": "string"
+    },
+    "message": {
+     "title": "Message",
+     "type": "string"
+    }
+   },
+   "required": [
+    "code",
+    "message"
+   ],
+   "title": "ProposalWarning",
+   "type": "object"
+  },
+  "Reason": {
+   "additionalProperties": false,
+   "properties": {
+    "rule": {
+     "description": "Check that fired, e.g. reread_mismatch",
+     "title": "Rule",
+     "type": "string"
+    },
+    "severity": {
+     "enum": [
+      "warn",
+      "error"
+     ],
+     "title": "Severity",
+     "type": "string"
+    },
+    "message": {
+     "title": "Message",
+     "type": "string"
+    }
+   },
+   "required": [
+    "rule",
+    "severity",
+    "message"
+   ],
+   "title": "Reason",
+   "type": "object"
+  },
+  "Report": {
+   "additionalProperties": false,
+   "properties": {
+    "lab_name": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_str_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "report_id": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_str_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "report_date": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/PrintedField_date_"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "lab_name",
+    "report_id",
+    "report_date"
+   ],
+   "title": "Report",
+   "type": "object"
+  },
+  "Review": {
+   "additionalProperties": false,
+   "properties": {
+    "status": {
+     "$ref": "#/$defs/Status",
+     "description": "proposed, or needs_review"
+    },
+    "confidence": {
+     "description": "0-1 from the checks; ranks values, not a probability",
+     "title": "Confidence",
+     "type": "number"
+    },
+    "reasons": {
+     "description": "Failed checks",
+     "items": {
+      "$ref": "#/$defs/Reason"
+     },
+     "title": "Reasons",
+     "type": "array"
+    }
+   },
+   "required": [
+    "status",
+    "confidence",
+    "reasons"
+   ],
+   "title": "Review",
+   "type": "object"
+  },
+  "Status": {
+   "enum": [
+    "proposed",
+    "needs_review"
+   ],
+   "title": "Status",
+   "type": "string"
+  },
+  "Value": {
+   "additionalProperties": false,
+   "description": "The printed value parsed, in the printed unit.",
+   "properties": {
+    "operator": {
+     "enum": [
+      "=",
+      "<",
+      ">",
+      "<=",
+      ">="
+     ],
+     "title": "Operator",
+     "type": "string"
+    },
+    "number": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "None for \"n.d.\", \"BQL\" and similar",
+     "title": "Number"
+    },
+    "unit": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Cleaned printed unit",
+     "title": "Unit"
+    }
+   },
+   "required": [
+    "operator",
+    "number",
+    "unit"
+   ],
+   "title": "Value",
+   "type": "object"
+  }
+ },
+ "additionalProperties": false,
+ "description": "What the extractor proposes for one uploaded report (backend contract).",
+ "properties": {
+  "schema_version": {
+   "default": "1.0",
+   "title": "Schema Version",
+   "type": "string"
+  },
+  "document": {
+   "$ref": "#/$defs/Document"
+  },
+  "extractor": {
+   "$ref": "#/$defs/Extractor"
+  },
+  "report": {
+   "$ref": "#/$defs/Report"
+  },
+  "samples": {
+   "items": {
+    "$ref": "#/$defs/ProposalSample"
+   },
+   "title": "Samples",
+   "type": "array"
+  },
+  "measurements": {
+   "items": {
+    "$ref": "#/$defs/ProposalMeasurement"
+   },
+   "title": "Measurements",
+   "type": "array"
+  },
+  "lab_advice": {
+   "items": {
+    "$ref": "#/$defs/LabAdvice"
+   },
+   "title": "Lab Advice",
+   "type": "array"
+  },
+  "warnings": {
+   "items": {
+    "$ref": "#/$defs/ProposalWarning"
+   },
+   "title": "Warnings",
+   "type": "array"
+  }
+ },
+ "required": [
+  "document",
+  "extractor",
+  "report",
+  "samples",
+  "measurements",
+  "lab_advice",
+  "warnings"
+ ],
+ "title": "SoilReportProposal",
+ "type": "object"
+}

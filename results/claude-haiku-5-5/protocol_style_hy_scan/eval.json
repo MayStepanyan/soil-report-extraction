@@ -1,0 +1,290 @@
+{
+ "gold": "protocol_style_hy_scan",
+ "tags": {
+  "source": "synthetic",
+  "input": "scan",
+  "augmented": "true",
+  "language": "hy",
+  "template": "protocol_style",
+  "split": "dev",
+  "blanks": "false"
+ },
+ "counts": {
+  "gold": 13,
+  "gold_core": 12,
+  "predicted": 13,
+  "matched": 12,
+  "matched_core": 11,
+  "proposed": 10,
+  "proposed_wrong": 1,
+  "needs_review": 3,
+  "advice_leaks": 0,
+  "grounding_checked": 12,
+  "grounding_ok": 8,
+  "metadata_total": 4,
+  "metadata_correct": 4
+ },
+ "metrics": {
+  "precision": 0.9230769230769231,
+  "recall": 0.9230769230769231,
+  "f1": 0.9230769230769231,
+  "recall_core": 0.9166666666666666,
+  "critical_error_rate": 0.1,
+  "review_rate": 0.23076923076923078,
+  "grounding_accuracy": 0.6666666666666666,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "organic_matter",
+   "iou": 0.5301107171964455
+  },
+  {
+   "id": "m2",
+   "gold_id": "g2",
+   "parameter": "total_nitrogen",
+   "iou": 0.5386013195101349
+  },
+  {
+   "id": "m3",
+   "gold_id": "g3",
+   "parameter": "p_available",
+   "iou": 0.0
+  },
+  {
+   "id": "m4",
+   "gold_id": "g4",
+   "parameter": "k_exchangeable",
+   "iou": 0.5249364540183414
+  },
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "ca_exchangeable",
+   "iou": 0.5139407075491548
+  },
+  {
+   "id": "m6",
+   "gold_id": "g6",
+   "parameter": "na_exchangeable",
+   "iou": 0.3230043220882834
+  },
+  {
+   "id": "m7",
+   "gold_id": "g7",
+   "parameter": "s_available",
+   "iou": 0.48964939272810254
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "mn_available",
+   "iou": 0.5386013195101318
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "zn_available",
+   "iou": 0.530548249547623
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "cu_available",
+   "iou": 0.5638185554593882
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "b_available",
+   "iou": 0.5406756579468378
+  },
+  {
+   "id": "m13",
+   "gold_id": "g13",
+   "parameter": "ph",
+   "iou": 0.46688245960190444
+  }
+ ],
+ "missed": [
+  {
+   "gold_id": "g8",
+   "parameter": "fe_available",
+   "raw_value": "15.8",
+   "raw_unit": "mg/kg",
+   "page": 1,
+   "bbox": [
+    0.7754448398576512,
+    0.4712983338572776,
+    0.7980871886120996,
+    0.4804778371581264
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "id": "m8",
+   "parameter": "mg_exchangeable",
+   "raw_value": "15.8",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  }
+ ],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "263/46",
+   "predicted": "263/46",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2022-11-17",
+   "predicted": "2022-11-17",
+   "correct": true
+  },
+  {
+   "field": "S04701.sample_id",
+   "gold": "S04701",
+   "predicted": "S04701",
+   "correct": true
+  },
+  {
+   "field": "S04701.sampling_date",
+   "gold": "2022-10-19",
+   "predicted": "2022-10-19",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": []
+  },
+  {
+   "id": "m3",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.0,
+   "rules": [
+    "ungrounded"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.0,
+   "rules": [
+    "value_text_mismatch",
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": []
+  },
+  {
+   "id": "m7",
+   "parameter": "s_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "mg_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "ph",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  }
+ ]
+}

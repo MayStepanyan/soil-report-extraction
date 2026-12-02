@@ -1,0 +1,3063 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "read_locate",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:26:02.516214Z"
+ },
+ "lab_name": {
+  "raw": "CSR LABORATORIO",
+  "value": "CSR LABORATORIO",
+  "evidence": null
+ },
+ "report_id": {
+  "raw": "23757",
+  "value": "23757",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.8476660882503844,
+    0.04840818529649344,
+    0.8849731182023954,
+    0.05792134839199201
+   ],
+   "word_ids": [
+    "p1_w5"
+   ],
+   "source_text": "23757"
+  }
+ },
+ "report_date": {
+  "raw": "9 de abril de 2024",
+  "value": "2024-04-09",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.4644559024914007,
+    0.850317895511271,
+    0.5723103745406061,
+    0.8598310540756584
+   ],
+   "word_ids": [
+    "p1_w326",
+    "p1_w327",
+    "p1_w328",
+    "p1_w329",
+    "p1_w330"
+   ],
+   "source_text": "9 de abril de 2024"
+  }
+ },
+ "languages": [
+  "es"
+ ],
+ "samples": [
+  {
+   "sample_id": "23757",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.2963309852858608,
+     0.22971439644946476,
+     0.33363814340267084,
+     0.23922755501385215
+    ],
+    "word_ids": [
+     "p1_w51"
+    ],
+    "source_text": "23757"
+   },
+   "depth_cm": null,
+   "sampling_date": {
+    "raw": "20/03/2024",
+    "value": "2024-03-20",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6485012715998699,
+      0.3896402558707614,
+      0.7158430044781806,
+      0.3991534144351488
+     ],
+     "word_ids": [
+      "p1_w87"
+     ],
+     "source_text": "20/03/2024"
+    }
+   },
+   "field_or_plot": null
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "23757",
+   "parameter": "p_available",
+   "raw_label": "Fosforo Disponible",
+   "operator": "<",
+   "raw_value": "<7",
+   "value": 7.0,
+   "raw_unit": "mg/Kg",
+   "unit": "mg/kg",
+   "value_in_unit": 7.0,
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44671394683190974,
+     0.5294474378777406,
+     0.4661036916793772,
+     0.538960596442128
+    ],
+    "word_ids": [
+     "p1_w115"
+    ],
+    "source_text": "<7"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.5291833647176218,
+     0.23166148846701365,
+     0.5386965232820092
+    ],
+    "word_ids": [
+     "p1_w112",
+     "p1_w113"
+    ],
+    "source_text": "Fosforo Disponible"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5247276036627654,
+     0.5306766014723139,
+     0.5586887121057702,
+     0.5390004339717053
+    ],
+    "word_ids": [
+     "p1_w119"
+    ],
+    "source_text": "mg/Kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '<7'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m2",
+   "sample_id": "23757",
+   "parameter": "k_exchangeable",
+   "raw_label": "Potasio Intercambiable",
+   "operator": "=",
+   "raw_value": "164",
+   "value": 164.0,
+   "raw_unit": "mg/Kg",
+   "unit": "mg/kg",
+   "value_in_unit": 164.0,
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44348855149989724,
+     0.5478346145865821,
+     0.4693191926889057,
+     0.5573477731509695
+    ],
+    "word_ids": [
+     "p1_w128"
+    ],
+    "source_text": "164"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.5475705776753529,
+     0.25644430552519476,
+     0.5570837362397403
+    ],
+    "word_ids": [
+     "p1_w125",
+     "p1_w126"
+    ],
+    "source_text": "Potasio Intercambiable"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5247276036627654,
+     0.5490637781811554,
+     0.5586887121057702,
+     0.5573876106805468
+    ],
+    "word_ids": [
+     "p1_w132"
+    ],
+    "source_text": "mg/Kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '164'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m3",
+   "sample_id": "23757",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Calcio Intercambiable",
+   "operator": "=",
+   "raw_value": "3389",
+   "value": 3389.0,
+   "raw_unit": "mg/Kg",
+   "unit": "mg/kg",
+   "value_in_unit": 3389.0,
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4392552681884306,
+     0.5662218275443132,
+     0.47374969599309674,
+     0.5757349861087006
+    ],
+    "word_ids": [
+     "p1_w141"
+    ],
+    "source_text": "3389"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.5659577543841945,
+     0.24817711206360912,
+     0.5754709129485818
+    ],
+    "word_ids": [
+     "p1_w138",
+     "p1_w139"
+    ],
+    "source_text": "Calcio Intercambiable"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5247276036627654,
+     0.5674509911388864,
+     0.5586887121057702,
+     0.5757748236382778
+    ],
+    "word_ids": [
+     "p1_w145"
+    ],
+    "source_text": "mg/Kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3389'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m4",
+   "sample_id": "23757",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Magnesio Intercambiable",
+   "operator": "=",
+   "raw_value": "132",
+   "value": 132.0,
+   "raw_unit": "mg/Kg",
+   "unit": "mg/kg",
+   "value_in_unit": 132.0,
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44348855149989724,
+     0.5847515711356183,
+     0.4693191926889057,
+     0.5942647297000057
+    ],
+    "word_ids": [
+     "p1_w154"
+    ],
+    "source_text": "132"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.5844874979754995,
+     0.2701521459708883,
+     0.5940006565398869
+    ],
+    "word_ids": [
+     "p1_w151",
+     "p1_w152"
+    ],
+    "source_text": "Magnesio Intercambiable"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5247276036627654,
+     0.5858382040966175,
+     0.5586887121057702,
+     0.5941620365960089
+    ],
+    "word_ids": [
+     "p1_w158"
+    ],
+    "source_text": "mg/Kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '132'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m5",
+   "sample_id": "23757",
+   "parameter": "na_exchangeable",
+   "raw_label": "Sodio Intercambiable",
+   "operator": "=",
+   "raw_value": "40",
+   "value": 40.0,
+   "raw_unit": "mg/Kg",
+   "unit": "mg/kg",
+   "value_in_unit": 40.0,
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6032812422291444,
+     0.4650903182465251,
+     0.6127943645446422
+    ],
+    "word_ids": [
+     "p1_w167"
+    ],
+    "source_text": "40"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.6030172053179151,
+     0.24536343333195257,
+     0.612530400131192
+    ],
+    "word_ids": [
+     "p1_w164",
+     "p1_w165"
+    ],
+    "source_text": "Sodio Intercambiable"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.524727654928685,
+     0.6043678751901436,
+     0.5586887633716898,
+     0.612691707689535
+    ],
+    "word_ids": [
+     "p1_w171"
+    ],
+    "source_text": "mg/Kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '40'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m6",
+   "sample_id": "23757",
+   "parameter": "cec",
+   "raw_label": "C.I.C. Efectiva",
+   "operator": "=",
+   "raw_value": "20",
+   "value": 20.0,
+   "raw_unit": "meq/100g",
+   "unit": "cmol(+)/kg",
+   "value_in_unit": 20.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6216683826890963,
+     0.4650903182465251,
+     0.6311815412534837
+    ],
+    "word_ids": [
+     "p1_w178"
+    ],
+    "source_text": "20"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.6214044182756461,
+     0.19858663960919784,
+     0.6309175768400335
+    ],
+    "word_ids": [
+     "p1_w175",
+     "p1_w176"
+    ],
+    "source_text": "C.I.C. Efectiva"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5158578818480503,
+     0.6227550518989851,
+     0.5677525779580334,
+     0.6310788843983764
+    ],
+    "word_ids": [
+     "p1_w182"
+    ],
+    "source_text": "meq/100g"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '20'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m7",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Acidez Intercambiable Estimada",
+   "operator": "=",
+   "raw_value": "1",
+   "value": 1.0,
+   "raw_unit": "meq/100g",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.6400556318957169,
+     0.46106297013411573,
+     0.6495687904601043
+    ],
+    "word_ids": [
+     "p1_w191"
+    ],
+    "source_text": "1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.6397915949844877,
+     0.2505938900456759,
+     0.6493047535488751
+    ],
+    "word_ids": [
+     "p1_w188",
+     "p1_w189"
+    ],
+    "source_text": "Acidez Intercambiable"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5158578305821306,
+     0.6412848317391797,
+     0.5677525266921137,
+     0.649608664238571
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "meq/100g"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m8",
+   "sample_id": "23757",
+   "parameter": "base_saturation",
+   "raw_label": "Saturacion BASES",
+   "operator": "=",
+   "raw_value": "93",
+   "value": 93.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 93.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6698457667749349,
+     0.4650903182465251,
+     0.6793589253393222
+    ],
+    "word_ids": [
+     "p1_w202"
+    ],
+    "source_text": "93"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.6695818023614847,
+     0.23172685251451133,
+     0.6790949609258721
+    ],
+    "word_ids": [
+     "p1_w199",
+     "p1_w200"
+    ],
+    "source_text": "Saturacion BASES"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5364196168836308,
+     0.6710749666183976,
+     0.5468850929779224,
+     0.679398799117789
+    ],
+    "word_ids": [
+     "p1_w206"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '93'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m9",
+   "sample_id": "23757",
+   "parameter": "k_saturation",
+   "raw_label": "Saturacion en K",
+   "operator": "=",
+   "raw_value": "2",
+   "value": 2.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.6882329434837764,
+     0.46106297013411573,
+     0.6977461020481638
+    ],
+    "word_ids": [
+     "p1_w216"
+    ],
+    "source_text": "2"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.6879689790703262,
+     0.21513714966408518,
+     0.6974821376347136
+    ],
+    "word_ids": [
+     "p1_w212",
+     "p1_w213",
+     "p1_w214"
+    ],
+    "source_text": "Saturacion en K"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5364196168836308,
+     0.6894621433272392,
+     0.5468850929779224,
+     0.6977859758266306
+    ],
+    "word_ids": [
+     "p1_w217"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m10",
+   "sample_id": "23757",
+   "parameter": "ca_saturation",
+   "raw_label": "Saturacion en Ca",
+   "operator": "=",
+   "raw_value": "85",
+   "value": 85.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 85.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7067626508261919,
+     0.4650903182465251,
+     0.7162758093905793
+    ],
+    "word_ids": [
+     "p1_w227"
+    ],
+    "source_text": "85"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.7064986864127417,
+     0.22257755200722482,
+     0.7160118449771291
+    ],
+    "word_ids": [
+     "p1_w223",
+     "p1_w224",
+     "p1_w225"
+    ],
+    "source_text": "Saturacion en Ca"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5364196168836308,
+     0.7078493200360807,
+     0.5468850929779224,
+     0.7161731525354721
+    ],
+    "word_ids": [
+     "p1_w231"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '85'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m11",
+   "sample_id": "23757",
+   "parameter": "mg_saturation",
+   "raw_label": "Saturacion en Mg",
+   "operator": "=",
+   "raw_value": "6",
+   "value": 6.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 6.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.7252923581686075,
+     0.46106297013411573,
+     0.7348055167329949
+    ],
+    "word_ids": [
+     "p1_w241"
+    ],
+    "source_text": "6"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.7250283937551573,
+     0.22513400398725816,
+     0.7345415523195447
+    ],
+    "word_ids": [
+     "p1_w237",
+     "p1_w238",
+     "p1_w239"
+    ],
+    "source_text": "Saturacion en Mg"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5364196168836308,
+     0.7263790273784962,
+     0.5468850929779224,
+     0.7347028598778876
+    ],
+    "word_ids": [
+     "p1_w242"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m12",
+   "sample_id": "23757",
+   "parameter": "na_saturation",
+   "raw_label": "Salinidad por Na [PSI]",
+   "operator": "<",
+   "raw_value": "<1",
+   "value": 1.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 1.0,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44671394683190974,
+     0.743679534877449,
+     0.4661036916793772,
+     0.7531926934418364
+    ],
+    "word_ids": [
+     "p1_w253"
+    ],
+    "source_text": "<1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.7434155704639989,
+     0.25002793992618527,
+     0.7529287290283863
+    ],
+    "word_ids": [
+     "p1_w248",
+     "p1_w249",
+     "p1_w250",
+     "p1_w251"
+    ],
+    "source_text": "Salinidad por Na [PSI]"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5364196168836308,
+     0.7447662040873377,
+     0.5468850929779224,
+     0.7530900365867291
+    ],
+    "word_ids": [
+     "p1_w257"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '<1'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m13",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Relación (Ca+Mg)/K",
+   "operator": "=",
+   "raw_value": "43",
+   "value": 43.0,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7620667115862906,
+     0.4650903182465251,
+     0.771579870150678
+    ],
+    "word_ids": [
+     "p1_w267"
+    ],
+    "source_text": "43"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.7618027471728404,
+     0.23569424513394144,
+     0.7713159057372277
+    ],
+    "word_ids": [
+     "p1_w264",
+     "p1_w265"
+    ],
+    "source_text": "Relación (Ca+Mg)/K"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5132372193037104,
+     0.7632959839275324,
+     0.5703692930265636,
+     0.7716198164269238
+    ],
+    "word_ids": [
+     "p1_w271",
+     "p1_w272"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '43'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m14",
+   "sample_id": "23757",
+   "parameter": "c_n_ratio",
+   "raw_label": "Relación Ca/K",
+   "operator": "=",
+   "raw_value": "40",
+   "value": 40.0,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7804539607929111,
+     0.4650903182465251,
+     0.7899671193572985
+    ],
+    "word_ids": [
+     "p1_w282"
+    ],
+    "source_text": "40"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.780189996379461,
+     0.19920516292924442,
+     0.7897031549438482
+    ],
+    "word_ids": [
+     "p1_w279",
+     "p1_w280"
+    ],
+    "source_text": "Relación Ca/K"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5132372193037104,
+     0.7816831606363739,
+     0.5703692930265636,
+     0.7900069931357653
+    ],
+    "word_ids": [
+     "p1_w286",
+     "p1_w287"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '40'",
+     "word_ids": []
+    },
+    {
+     "rule": "duplicate_value",
+     "severity": "warn",
+     "message": "same sample, parameter, basis and method with different values (m14, m22)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m15",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Relación Ca/Mg",
+   "operator": "=",
+   "raw_value": "15",
+   "value": 15.0,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7988411375017527,
+     0.4650903182465251,
+     0.8083542960661401
+    ],
+    "word_ids": [
+     "p1_w297"
+    ],
+    "source_text": "15"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.7985771730883024,
+     0.20920201725241738,
+     0.8080903316526898
+    ],
+    "word_ids": [
+     "p1_w294",
+     "p1_w295"
+    ],
+    "source_text": "Relación Ca/Mg"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5132372193037104,
+     0.8000703373452154,
+     0.5703692930265636,
+     0.8083941698446068
+    ],
+    "word_ids": [
+     "p1_w301",
+     "p1_w302"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '15'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m16",
+   "sample_id": "23757",
+   "parameter": "mg_k_ratio",
+   "raw_label": "Relación Mg/K",
+   "operator": "=",
+   "raw_value": "2,6",
+   "value": 2.6,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44570600758653584,
+     0.8172283142105942,
+     0.4673022376138462,
+     0.8267414727749816
+    ],
+    "word_ids": [
+     "p1_w312"
+    ],
+    "source_text": "2,6"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10845310419244487,
+     0.8169643497971439,
+     0.20183214399817576,
+     0.8264775083615313
+    ],
+    "word_ids": [
+     "p1_w309",
+     "p1_w310"
+    ],
+    "source_text": "Relación Mg/K"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5132372193037104,
+     0.818457586551836,
+     0.5703692930265636,
+     0.8267814190512274
+    ],
+    "word_ids": [
+     "p1_w316",
+     "p1_w317"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2,6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m17",
+   "sample_id": "23757",
+   "parameter": "ph",
+   "raw_label": "PH en agua (1:2,5)",
+   "operator": "=",
+   "raw_value": "8,78",
+   "value": 8.78,
+   "raw_unit": "U. pH",
+   "unit": "pH",
+   "value_in_unit": 8.78,
+   "method": "Potenciometría (water 1:2.5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.1500156214589366,
+     0.471531214588066,
+     0.15952878908554635
+    ],
+    "word_ids": [
+     "p2_w40"
+    ],
+    "source_text": "8,78"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.14975160267215215,
+     0.22562067136207806,
+     0.15926475217431715
+    ],
+    "word_ids": [
+     "p2_w35",
+     "p2_w36",
+     "p2_w37",
+     "p2_w38"
+    ],
+    "source_text": "PH en agua (1:2,5)"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.1512447759912875,
+     0.5566112632455756,
+     0.1595686084906789
+    ],
+    "word_ids": [
+     "p2_w44",
+     "p2_w45"
+    ],
+    "source_text": "U. pH"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '8,78'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m18",
+   "sample_id": "23757",
+   "parameter": "ph",
+   "raw_label": "PH en KCl (1:2,5)",
+   "operator": "=",
+   "raw_value": "7,83",
+   "value": 7.83,
+   "raw_unit": "U. pH",
+   "unit": "pH",
+   "value_in_unit": 7.83,
+   "method": "Potenciometría (KCl 1:2.5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.1684028072300005,
+     0.471531214588066,
+     0.1779159657943879
+    ],
+    "word_ids": [
+     "p2_w57"
+    ],
+    "source_text": "7,83"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.16813877031877128,
+     0.21735319593793462,
+     0.17765192888315867
+    ],
+    "word_ids": [
+     "p2_w52",
+     "p2_w53",
+     "p2_w54",
+     "p2_w55"
+    ],
+    "source_text": "PH en KCl (1:2,5)"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.16963195270012904,
+     0.5566112632455756,
+     0.1779557851995204
+    ],
+    "word_ids": [
+     "p2_w61",
+     "p2_w62"
+    ],
+    "source_text": "U. pH"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '7,83'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m19",
+   "sample_id": "23757",
+   "parameter": "ec",
+   "raw_label": "Cond. Elect. 25 ºC (1:5)",
+   "operator": "=",
+   "raw_value": "0,261",
+   "value": 0.261,
+   "raw_unit": "mS/cm",
+   "unit": "dS/m",
+   "value_in_unit": 0.261,
+   "method": "Potenciometría (1:5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.437037812101792,
+     0.18678998393884202,
+     0.47596161536041787,
+     0.19630314250322942
+    ],
+    "word_ids": [
+     "p2_w75"
+    ],
+    "source_text": "0,261"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.1865259470276128,
+     0.25606142600461723,
+     0.1960391055920002
+    ],
+    "word_ids": [
+     "p2_w69",
+     "p2_w70",
+     "p2_w71",
+     "p2_w72",
+     "p2_w73"
+    ],
+    "source_text": "Cond. Elect. 25 ºC (1:5)"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5233165092256098,
+     0.1880192019067496,
+     0.5599356018024277,
+     0.19634303440614098
+    ],
+    "word_ids": [
+     "p2_w79"
+    ],
+    "source_text": "mS/cm"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0,261'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m20",
+   "sample_id": "23757",
+   "parameter": "total_nitrogen",
+   "raw_label": "Nitrogeno Kjeldahl",
+   "operator": "=",
+   "raw_value": "0,06",
+   "value": 0.06,
+   "raw_unit": "% p/p",
+   "unit": "g/kg",
+   "value_in_unit": 0.6,
+   "method": "Kjeldahl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.2051772331454626,
+     0.471531214588066,
+     0.21469039170984996
+    ],
+    "word_ids": [
+     "p2_w88"
+    ],
+    "source_text": "0,06"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.2050557268678074,
+     0.2283158232876055,
+     0.2145688854321948
+    ],
+    "word_ids": [
+     "p2_w85",
+     "p2_w86"
+    ],
+    "source_text": "Nitrogeno Kjeldahl"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.2064063786155911,
+     0.5566730386787009,
+     0.2147302111149825
+    ],
+    "word_ids": [
+     "p2_w92",
+     "p2_w93"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0,06'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m21",
+   "sample_id": "23757",
+   "parameter": "organic_matter",
+   "raw_label": "Mat. Org. Oxidable",
+   "operator": "=",
+   "raw_value": "0,99",
+   "value": 0.99,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 0.99,
+   "method": "Dicromato",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.22384939862367317,
+     0.471531214588066,
+     0.23336255718806054
+    ],
+    "word_ids": [
+     "p2_w103"
+    ],
+    "source_text": "0,99"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.22358536171244395,
+     0.22823295192856238,
+     0.2330985202768313
+    ],
+    "word_ids": [
+     "p2_w99",
+     "p2_w100",
+     "p2_w101"
+    ],
+    "source_text": "Mat. Org. Oxidable"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.22493601346022765,
+     0.5566730386787009,
+     0.23325984595961902
+    ],
+    "word_ids": [
+     "p2_w107",
+     "p2_w108"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0,99'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m22",
+   "sample_id": "23757",
+   "parameter": "c_n_ratio",
+   "raw_label": "Relacion C/N Oxid",
+   "operator": "=",
+   "raw_value": "9,4",
+   "value": 9.4,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.24223664783029372,
+     0.4673022376138462,
+     0.2517498063946811
+    ],
+    "word_ids": [
+     "p2_w118"
+    ],
+    "source_text": "9,4"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.24197253842128547,
+     0.2255351085422556,
+     0.25148569698567286
+    ],
+    "word_ids": [
+     "p2_w114",
+     "p2_w115",
+     "p2_w116"
+    ],
+    "source_text": "Relacion C/N Oxid"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.51323727056963,
+     0.2433232626668482,
+     0.5703693442924831,
+     0.25164709516623956
+    ],
+    "word_ids": [
+     "p2_w122",
+     "p2_w123"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '9,4'",
+     "word_ids": []
+    },
+    {
+     "rule": "duplicate_value",
+     "severity": "warn",
+     "message": "same sample, parameter, basis and method with different values (m14, m22)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m23",
+   "sample_id": "23757",
+   "parameter": "carbonate_total",
+   "raw_label": "Caliza total (Carbonatos)",
+   "operator": "=",
+   "raw_value": "26",
+   "value": 26.0,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 26.0,
+   "method": "HCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.27573265168021577,
+     0.4650903182465251,
+     0.28524581024460316
+    ],
+    "word_ids": [
+     "p2_w141"
+    ],
+    "source_text": "26"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.27546861476898654,
+     0.267350796692897,
+     0.28498177333337393
+    ],
+    "word_ids": [
+     "p2_w137",
+     "p2_w138",
+     "p2_w139"
+    ],
+    "source_text": "Caliza total (Carbonatos)"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.2769617971503443,
+     0.5566730386787009,
+     0.2852856296497357
+    ],
+    "word_ids": [
+     "p2_w145",
+     "p2_w146"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '26'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m24",
+   "sample_id": "23757",
+   "parameter": "carbonate_active",
+   "raw_label": "Caliza activa",
+   "operator": "=",
+   "raw_value": "10",
+   "value": 10.0,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 10.0,
+   "method": "Drouineau",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.2941199008868363,
+     0.4650903182465251,
+     0.3036330594512237
+    ],
+    "word_ids": [
+     "p2_w155"
+    ],
+    "source_text": "10"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.2938557914778281,
+     0.18950891914216123,
+     0.3033689500422155
+    ],
+    "word_ids": [
+     "p2_w152",
+     "p2_w153"
+    ],
+    "source_text": "Caliza activa"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.29534904635696485,
+     0.5566730386787009,
+     0.30367287885635624
+    ],
+    "word_ids": [
+     "p2_w159",
+     "p2_w160"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '10'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m25",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Riesgo de Apelmazamiento [Ca/Na]",
+   "operator": "=",
+   "raw_value": "97",
+   "value": 97.0,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.31250707759567786,
+     0.4650903182465251,
+     0.32202023616006525
+    ],
+    "word_ids": [
+     "p2_w169"
+    ],
+    "source_text": "97"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5132372193037104,
+     0.3137362411902511,
+     0.5703692930265636,
+     0.3220600736896425
+    ],
+    "word_ids": [
+     "p2_w173",
+     "p2_w174"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '97'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m26",
+   "sample_id": "23757",
+   "parameter": "sand",
+   "raw_label": "Arena",
+   "operator": "=",
+   "raw_value": "61",
+   "value": 61.0,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 61.0,
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.376078350089745,
+     0.4650903182465251,
+     0.3855915086541324
+    ],
+    "word_ids": [
+     "p2_w197"
+    ],
+    "source_text": "61"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.37581424068073677,
+     0.14596560795023678,
+     0.3853273992451241
+    ],
+    "word_ids": [
+     "p2_w195"
+    ],
+    "source_text": "Arena"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.37716498305074425,
+     0.5566730386787009,
+     0.38548881555013564
+    ],
+    "word_ids": [
+     "p2_w201",
+     "p2_w202"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '61'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m27",
+   "sample_id": "23757",
+   "parameter": "silt",
+   "raw_label": "Limo",
+   "operator": "=",
+   "raw_value": "12",
+   "value": 12.0,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 12.0,
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.4097168845732411,
+     0.4650903182465251,
+     0.41923004313762846
+    ],
+    "word_ids": [
+     "p2_w215"
+    ],
+    "source_text": "12"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.4094528476620119,
+     0.14086619974350634,
+     0.41896600622639923
+    ],
+    "word_ids": [
+     "p2_w213"
+    ],
+    "source_text": "Limo"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.4109460481678144,
+     0.5566730386787009,
+     0.4192698806672058
+    ],
+    "word_ids": [
+     "p2_w219",
+     "p2_w220"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '12'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m28",
+   "sample_id": "23757",
+   "parameter": "clay",
+   "raw_label": "Arcilla",
+   "operator": "=",
+   "raw_value": "27",
+   "value": 27.0,
+   "raw_unit": "% p/p",
+   "unit": "%",
+   "value_in_unit": 27.0,
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.4432129246720527,
+     0.4650903182465251,
+     0.45272608323644004
+    ],
+    "word_ids": [
+     "p2_w233"
+    ],
+    "source_text": "27"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.4429488515119339,
+     0.1491956300314937,
+     0.4524620100763213
+    ],
+    "word_ids": [
+     "p2_w231"
+    ],
+    "source_text": "Arcilla"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.44444208826662596,
+     0.5566730386787009,
+     0.45276592076601735
+    ],
+    "word_ids": [
+     "p2_w237",
+     "p2_w238"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '27'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m29",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Clasificacion USDA",
+   "operator": "=",
+   "raw_value": "Fr-Arc-Aren",
+   "value": null,
+   "raw_unit": "Sin Unidad",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4203062051858964,
+     0.47679723081683395,
+     0.4927276729742887,
+     0.48512109956511484
+    ],
+    "word_ids": [
+     "p2_w250"
+    ],
+    "source_text": "Fr-Arc-Aren"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.4767299891267831,
+     0.23367429100258502,
+     0.4862431476911705
+    ],
+    "word_ids": [
+     "p2_w247",
+     "p2_w248"
+    ],
+    "source_text": "Clasificacion USDA"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5132372193037104,
+     0.4780806589990116,
+     0.5703692930265636,
+     0.4864044914984029
+    ],
+    "word_ids": [
+     "p2_w254",
+     "p2_w255"
+    ],
+    "source_text": "Sin Unidad"
+   },
+   "checks": [
+    {
+     "rule": "unparseable",
+     "severity": "error",
+     "message": "not a number: 'Fr-Arc-Aren'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.0
+  },
+  {
+   "id": "m30",
+   "sample_id": "23757",
+   "parameter": "bulk_density",
+   "raw_label": "Densidad aparente",
+   "operator": "=",
+   "raw_value": "1,57",
+   "value": 1.57,
+   "raw_unit": "g/cc",
+   "unit": "g/cm3",
+   "value_in_unit": 1.57,
+   "method": "Gravimetría/Cálculo",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.4953812389957434,
+     0.471531214588066,
+     0.5048943975601308
+    ],
+    "word_ids": [
+     "p2_w259"
+    ],
+    "source_text": "1,57"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.49511720208451415,
+     0.22902172936762052,
+     0.5046303606489015
+    ],
+    "word_ids": [
+     "p2_w256",
+     "p2_w257"
+    ],
+    "source_text": "Densidad aparente"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5309767654649798,
+     0.4964678719567426,
+     0.5523851058969341,
+     0.504791704456134
+    ],
+    "word_ids": [
+     "p2_w263"
+    ],
+    "source_text": "g/cc"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,57'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m31",
+   "sample_id": "23757",
+   "parameter": "field_capacity",
+   "raw_label": "Capacidad de Campo",
+   "operator": "=",
+   "raw_value": "25,9",
+   "value": 25.9,
+   "raw_unit": "% p/p",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5137684519534744,
+     0.47153116332214645,
+     0.5232816105178618
+    ],
+    "word_ids": [
+     "p2_w273"
+    ],
+    "source_text": "25,9"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.5135044150422452,
+     0.24568710071538516,
+     0.5230175736066326
+    ],
+    "word_ids": [
+     "p2_w269",
+     "p2_w270",
+     "p2_w271"
+    ],
+    "source_text": "Capacidad de Campo"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.5149976155480477,
+     0.5566730386787009,
+     0.5233214480474391
+    ],
+    "word_ids": [
+     "p2_w277",
+     "p2_w278"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '25,9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m32",
+   "sample_id": "23757",
+   "parameter": "wilting_point",
+   "raw_label": "Punto de marchitamiento",
+   "operator": "=",
+   "raw_value": "16,6",
+   "value": 16.6,
+   "raw_unit": "% p/p",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5321556286623159,
+     0.47153116332214645,
+     0.5416687872267033
+    ],
+    "word_ids": [
+     "p2_w288"
+    ],
+    "source_text": "16,6"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.5318915555021972,
+     0.27069028432899267,
+     0.5414047140665845
+    ],
+    "word_ids": [
+     "p2_w284",
+     "p2_w285",
+     "p2_w286"
+    ],
+    "source_text": "Punto de marchitamiento"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.5333847922568892,
+     0.5566730386787009,
+     0.5417086247562806
+    ],
+    "word_ids": [
+     "p2_w292",
+     "p2_w293"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '16,6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m33",
+   "sample_id": "23757",
+   "parameter": "available_water",
+   "raw_label": "Agua Útil",
+   "operator": "=",
+   "raw_value": "9,3",
+   "value": 9.3,
+   "raw_unit": "% p/p",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.5505428053711574,
+     0.4673022376138462,
+     0.5600559639355448
+    ],
+    "word_ids": [
+     "p2_w302"
+    ],
+    "source_text": "9,3"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.5502787684599282,
+     0.1670268652899785,
+     0.5597919270243156
+    ],
+    "word_ids": [
+     "p2_w299",
+     "p2_w300"
+    ],
+    "source_text": "Agua Útil"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.5517719689657308,
+     0.5566730386787009,
+     0.5600958014651222
+    ],
+    "word_ids": [
+     "p2_w306",
+     "p2_w307"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '9,3'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m34",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Grado de Saturación de Agua",
+   "operator": "=",
+   "raw_value": "40,6",
+   "value": 40.6,
+   "raw_unit": "% p/p",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5690725489624625,
+     0.47153116332214645,
+     0.5785857075268499
+    ],
+    "word_ids": [
+     "p2_w318"
+    ],
+    "source_text": "40,6"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.5688085120512333,
+     0.26088565157138244,
+     0.5783216706156207
+    ],
+    "word_ids": [
+     "p2_w313",
+     "p2_w314",
+     "p2_w315",
+     "p2_w316"
+    ],
+    "source_text": "Grado de Saturación de"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.5267434821535131,
+     0.5703017125570358,
+     0.5566730386787009,
+     0.5786255450564272
+    ],
+    "word_ids": [
+     "p2_w322",
+     "p2_w323"
+    ],
+    "source_text": "% p/p"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '40,6'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m35",
+   "sample_id": "23757",
+   "parameter": "other",
+   "raw_label": "Permeabilidad",
+   "operator": "=",
+   "raw_value": "7,7",
+   "value": 7.7,
+   "raw_unit": "mm/h",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.5990052144752546,
+     0.4673022376138462,
+     0.608518373039642
+    ],
+    "word_ids": [
+     "p2_w332"
+    ],
+    "source_text": "7,7"
+   },
+   "label_evidence": {
+    "page": 2,
+    "bbox": [
+     0.10845310419244487,
+     0.5987411413151358,
+     0.20093520828522882,
+     0.6082543361284127
+    ],
+    "word_ids": [
+     "p2_w330"
+    ],
+    "source_text": "Permeabilidad"
+   },
+   "unit_evidence": {
+    "page": 2,
+    "bbox": [
+     0.526945059749404,
+     0.6000918474362538,
+     0.5566745253903694,
+     0.6084156436867556
+    ],
+    "word_ids": [
+     "p2_w336"
+    ],
+    "source_text": "mm/h"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '7,7'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [
+  {
+   "id": "i1",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m17",
+   "text": "Muy Acido 5,50 Normal 8,50 MuyBasico",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i2",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m18",
+   "text": "Muy Acido 5,50 Normal 8,50 MuyBasico",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i3",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m19",
+   "text": "Bajo 0,100 Normal 0,850 Salino",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i4",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m20",
+   "text": "Pobre 0,10 Normal 0,40 Alto",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i5",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m21",
+   "text": "Pobre 1,50 Normal 3,50 Exceso",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i6",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m22",
+   "text": "Mineraliz 7,0 Normal 14,0 Fresca",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i7",
+   "kind": "note",
+   "sample_id": "23757",
+   "related_measurement_id": "m22",
+   "text": "Indica si está muy mineralizada o demasiado fresca.",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i8",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m23",
+   "text": "Bajo 10 Normal 35 Calizo",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i9",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m24",
+   "text": "Bajo 5 Normal 10 Calizo",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i10",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m25",
+   "text": "Riesgo+ 10 Riesgo 16 No Riesgo 100 Alto Ca",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i11",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m26",
+   "text": "Bajo 40 Normal 80 Exceso",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i12",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m27",
+   "text": "Bajo 10 Normal 40 Exceso",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i13",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m28",
+   "text": "Bajo 10 Normal 40 Exceso",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i14",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m30",
+   "text": "Poroso 1,40 Den.Media 1,55 Denso",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i15",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m31",
+   "text": "Bajo 20,0 Medio 30,0 Alto",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i16",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m32",
+   "text": "Bajo 8,0 Medio 13,0 Alto",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i17",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m33",
+   "text": "Bajo 13,0 Medio 27,0 Alto",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i18",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m34",
+   "text": "Bajo 40,0 Medio 50,0 Alto",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i19",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": "m35",
+   "text": "Lenta 5,0 Moderada 20,0 Rápida",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i20",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Porosidad / Densidad: Suelo Denso (En función de la densidad aparente)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i21",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Velocidad de Infiltración: Moderada (En función de la permeabilidad)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i22",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Evaluación de la Salinidad: Suelo No Salino (En función de la Conductividad Eléctrica)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i23",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Sodificación del Suelo: Suelo No Sódico (Teniendo en cuenta el PSI(%))",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i24",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Nivel de Materia Orgánica: Pobre en M.O. (Para considerar Enmiendas Orgánicas)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i25",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Estudio del pH del suelo: Alcalino-Ligero (Importante para la asimilación de nutrientes)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i26",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Niveles de Caliza: Exceso de Caliza (Para considerar Enmiendas Calizas)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i27",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Contenido en Yeso: No es Yesífero (Posibles problemas con el exceso de Yeso)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i28",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Nivel de Fertilidad: Bajo P y Mg (Teniendo en cuenta los niveles de P, K y Mg)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i29",
+   "kind": "rating",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Exceso de Nutrientes: Ninguno (Nutrientes que estarían en exceso)",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i30",
+   "kind": "note",
+   "sample_id": "23757",
+   "related_measurement_id": null,
+   "text": "Suelo con poca cantidad de materia orgánica, necesita de enmiendas orgánicas.",
+   "crop": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.11712129967718876,
+     0.5685912724563683,
+     0.5340262161609044,
+     0.5769151049557597
+    ],
+    "word_ids": [
+     "p3_w285",
+     "p3_w286",
+     "p3_w287",
+     "p3_w288",
+     "p3_w289",
+     "p3_w290",
+     "p3_w291",
+     "p3_w292",
+     "p3_w293",
+     "p3_w294",
+     "p3_w295"
+    ],
+    "source_text": "Suelo con poca cantidad de materia orgánica, necesita de enmiendas orgánicas."
+   }
+  }
+ ],
+ "warnings": [
+  "page 1: Page 1 of 3 only. Sample printed as 23757 in the 'Numero de Muestra' field. Depth not printed. Dates: report date from sign-off 'ÚBEDA, martes, 9 de abril de 2024'; sampling date is 'Recogida' 20/03/2024 (client-supplied). Rows 'Acidez Intercambiable Estimada' and the Ca/K, Mg/K, Ca/Mg ratio labels were mapped to 'other' or closest key as noted; 'Relación Ca/K' and 'Relación Mg/K' mapped to c_n_ratio/mg_k_ratio are approximate matches, the raw labels are kept.",
+  "page 2: Page 2 of 3 read from text layer and image; each value was printed four times in the text layer and once in the table, extracted once. Sample code 23757 taken from report context; the page does not print a sample code. Report date is printed on this page. Lab's rating limits recorded as interpretations.",
+  "page 3: Page 3 contains only SIMAS interpretive ratings and a comment; no numeric measurements are printed on this page. Sample code 23757 taken from report context; the page does not print it. Method SIMAS and the rating-column values were recorded as interpretations.",
+  "interpretation i1 has no location",
+  "interpretation i2 has no location",
+  "interpretation i3 has no location",
+  "interpretation i4 has no location",
+  "interpretation i5 has no location",
+  "interpretation i6 has no location",
+  "interpretation i7 has no location",
+  "interpretation i8 has no location",
+  "interpretation i9 has no location",
+  "interpretation i10 has no location",
+  "interpretation i11 has no location",
+  "interpretation i12 has no location",
+  "interpretation i13 has no location",
+  "interpretation i14 has no location",
+  "interpretation i15 has no location",
+  "interpretation i16 has no location",
+  "interpretation i17 has no location",
+  "interpretation i18 has no location",
+  "interpretation i19 has no location",
+  "interpretation i20 has no location",
+  "interpretation i21 has no location",
+  "interpretation i22 has no location",
+  "interpretation i23 has no location",
+  "interpretation i24 has no location",
+  "interpretation i25 has no location",
+  "interpretation i26 has no location",
+  "interpretation i27 has no location",
+  "interpretation i28 has no location",
+  "interpretation i29 has no location"
+ ]
+}

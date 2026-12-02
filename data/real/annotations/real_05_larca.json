@@ -1,0 +1,542 @@
+{
+ "name": "real_05_larca",
+ "source": "parsed_examples/05_LARCA_FR_fr.pdf",
+ "url": "https://www.angers.fr/fileadmin/user_upload/annexe_ana_sol_chabrol.pdf",
+ "status": "Real report",
+ "language": "fr",
+ "split": "dev",
+ "note": "One sample. Requester, sampler and parcel names are personal data and not annotated. Particle sizes are printed in g/kg and %, both kept. CEC 88 and CaO 2.41 are printed twice with the same value and kept once. 'TS' rows are desirable ranges, not results. Page 2 lines start with a stray '1' in the text layer.",
+ "lab_name": {
+  "raw": "LARCA",
+  "page": 1,
+  "value": "LARCA (Chambre d'agriculture Pays de la Loire)"
+ },
+ "report_id": {
+  "raw": "2021.025.097",
+  "page": 1
+ },
+ "report_date": {
+  "raw": "19/11/2021",
+  "page": 1,
+  "value": "2021-11-19"
+ },
+ "samples": [
+  {
+   "id": "S1",
+   "date": {
+    "raw": "26/10/2021",
+    "page": 1,
+    "value": "2021-10-26"
+   }
+  }
+ ],
+ "values": [
+  [
+   "S1",
+   "clay",
+   "Argile (< 2 µm)",
+   "158",
+   "g/kg",
+   1,
+   {
+    "col": "Argile"
+   }
+  ],
+  [
+   "S1",
+   "clay",
+   "Argile (< 2 µm)",
+   "15.8",
+   "%",
+   1,
+   {
+    "col": "Argile"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Limon fin (2 à 20 µm)",
+   "228",
+   "g/kg",
+   1,
+   {
+    "col": "Limon fin"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Limon fin (2 à 20 µm)",
+   "22.8",
+   "%",
+   1,
+   {
+    "col": "Limon fin"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Limon grossier (20 à 50 µm)",
+   "192",
+   "g/kg",
+   1,
+   {
+    "col": "Limon grossier"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Limon grossier (20 à 50 µm)",
+   "19.2",
+   "%",
+   1,
+   {
+    "col": "Limon grossier"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Sable fin (50 à 200 µm)",
+   "138",
+   "g/kg",
+   1,
+   {
+    "col": "Sable fin (50 à 200"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Sable fin (50 à 200 µm)",
+   "13.8",
+   "%",
+   1,
+   {
+    "col": "Sable fin (50 à 200"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Sable grossier (200 à 2000 µm)",
+   "285",
+   "g/kg",
+   1,
+   {
+    "col": "Sable grossier (200 à 2000"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Sable grossier (200 à 2000 µm)",
+   "28.5",
+   "%",
+   1,
+   {
+    "col": "Sable grossier (200 à 2000"
+   }
+  ],
+  [
+   "S1",
+   "ph",
+   "pH eau",
+   "6.5",
+   null,
+   1,
+   {
+    "method": "water"
+   }
+  ],
+  [
+   "S1",
+   "cec",
+   "CEC Metson",
+   "88",
+   "méq/kg",
+   1,
+   {
+    "method": "Metson"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Indice de battance calculé",
+   "0.85",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "organic_carbon",
+   "Carbone organique",
+   "24.1",
+   "g/kg",
+   1,
+   {
+    "col": "Carbone",
+    "row": "Echantillon 24.1",
+    "method": "dry combustion"
+   }
+  ],
+  [
+   "S1",
+   "organic_matter",
+   "Matière organique",
+   "41.5",
+   "g/kg",
+   1,
+   {
+    "col": "Matière",
+    "row": "Echantillon 24.1",
+    "basis": "calculated",
+    "nth": 2
+   }
+  ],
+  [
+   "S1",
+   "total_nitrogen",
+   "Azote total",
+   "2.04",
+   "g/kg",
+   1,
+   {
+    "col": "Azote",
+    "row": "Echantillon 24.1"
+   }
+  ],
+  [
+   "S1",
+   "c_n_ratio",
+   "C/N",
+   "11.8",
+   null,
+   1,
+   {
+    "x": 0.424,
+    "row": "Echantillon 24.1",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "ca_exchangeable",
+   "Ca++",
+   "86.0",
+   "méq/kg",
+   2
+  ],
+  [
+   "S1",
+   "mg_exchangeable",
+   "Mg++",
+   "6.4",
+   "méq/kg",
+   2
+  ],
+  [
+   "S1",
+   "k_exchangeable",
+   "K+",
+   "4.2",
+   "méq/kg",
+   2
+  ],
+  [
+   "S1",
+   "na_exchangeable",
+   "Na+",
+   "0.6",
+   "méq/kg",
+   2
+  ],
+  [
+   "S1",
+   "ca_saturation",
+   "Ca++/CEC",
+   "97.7%",
+   "%",
+   2
+  ],
+  [
+   "S1",
+   "mg_saturation",
+   "Mg++/CEC",
+   "7.3%",
+   "%",
+   2
+  ],
+  [
+   "S1",
+   "k_saturation",
+   "K+/CEC",
+   "4.8%",
+   "%",
+   2
+  ],
+  [
+   "S1",
+   "na_saturation",
+   "Na+/CEC",
+   "0.7%",
+   "%",
+   2
+  ],
+  [
+   "S1",
+   "ph",
+   "pH1 H2O",
+   "6.51",
+   null,
+   2,
+   {
+    "x": 0.153,
+    "row": "Echantillon 6.51",
+    "method": "water 1:5"
+   }
+  ],
+  [
+   "S1",
+   "ph",
+   "pH1 KCl",
+   "5.86",
+   null,
+   2,
+   {
+    "x": 0.201,
+    "row": "Echantillon 6.51",
+    "method": "KCl 1:5"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "∆ pH",
+   "0.65",
+   null,
+   2,
+   {
+    "x": 0.249,
+    "row": "Echantillon 6.51",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "ca_exchangeable",
+   "CaO éch.",
+   "2.41",
+   "g/kg",
+   2,
+   {
+    "x": 0.487,
+    "row": "Echantillon 6.51",
+    "form": "CaO"
+   }
+  ],
+  [
+   "S1",
+   "ca_saturation",
+   "Ca éch. /CEC",
+   "98",
+   "%",
+   2,
+   {
+    "x": 0.548,
+    "row": "Echantillon 6.51",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "base_saturation",
+   "Taux de saturation",
+   "111",
+   "%",
+   2,
+   {
+    "x": 0.626,
+    "row": "Echantillon 6.51",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "mg_exchangeable",
+   "MgO extr.",
+   "0.13",
+   "g/kg",
+   2,
+   {
+    "x": 0.201,
+    "row": "Echantillon 2.41 0.13",
+    "form": "MgO"
+   }
+  ],
+  [
+   "S1",
+   "k_exchangeable",
+   "K2O extr.",
+   "0.20",
+   "g/kg",
+   2,
+   {
+    "x": 0.249,
+    "row": "Echantillon 2.41 0.13",
+    "form": "K2O"
+   }
+  ],
+  [
+   "S1",
+   "na_exchangeable",
+   "Na2O extr.",
+   "0.02",
+   "g/kg",
+   2,
+   {
+    "x": 0.298,
+    "row": "Echantillon 2.41 0.13",
+    "form": "Na2O"
+   }
+  ],
+  [
+   "S1",
+   "p_available",
+   "P2O5 Olsen",
+   "0.05",
+   "g/kg",
+   2,
+   {
+    "x": 0.345,
+    "row": "Echantillon 2.41 0.13",
+    "form": "P2O5",
+    "method": "Olsen"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "K2O /MgO",
+   "1.5",
+   null,
+   2,
+   {
+    "x": 0.737,
+    "row": "Echantillon 2.41 0.13",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "CaO /MgO",
+   "18.5",
+   null,
+   2,
+   {
+    "x": 0.785,
+    "row": "Echantillon 2.41 0.13",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Cadmium (Cd) total",
+   "0.17",
+   "mg/kg",
+   2,
+   {
+    "x": 0.17,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Chrome (Cr) total",
+   "16.0",
+   "mg/kg",
+   2,
+   {
+    "x": 0.242,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Cuivre (Cu) total",
+   "21.2",
+   "mg/kg",
+   2,
+   {
+    "x": 0.305,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Mercure (Hg) total",
+   "<0.5",
+   "mg/kg",
+   2,
+   {
+    "x": 0.376,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Nickel (Ni) total",
+   "10.2",
+   "mg/kg",
+   2,
+   {
+    "x": 0.447,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Plomb (Pb) total",
+   "34.4",
+   "mg/kg",
+   2,
+   {
+    "x": 0.517,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Zinc (Zn) total",
+   "54.7",
+   "mg/kg",
+   2,
+   {
+    "x": 0.578,
+    "row": "Echantillon 0.17",
+    "method": "aqua regia (NF ISO 11466)"
+   }
+  ]
+ ]
+}

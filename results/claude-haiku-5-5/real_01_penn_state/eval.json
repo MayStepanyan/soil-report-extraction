@@ -1,0 +1,274 @@
+{
+ "gold": "real_01_penn_state",
+ "tags": {
+  "source": "real",
+  "input": "digital",
+  "language": "en",
+  "split": "dev",
+  "status": "Published sample",
+  "url": "https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/tree-fruits/forms/sample-soil-test-report-for-tree-fruits"
+ },
+ "counts": {
+  "gold": 13,
+  "gold_core": 10,
+  "predicted": 13,
+  "matched": 13,
+  "matched_core": 10,
+  "proposed": 13,
+  "proposed_wrong": 0,
+  "needs_review": 0,
+  "advice_leaks": 0,
+  "grounding_checked": 13,
+  "grounding_ok": 12,
+  "metadata_total": 2,
+  "metadata_correct": 2
+ },
+ "metrics": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "recall_core": 1.0,
+  "critical_error_rate": 0.0,
+  "review_rate": 0.0,
+  "grounding_accuracy": 0.9230769230769231,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "ph",
+   "iou": 0.0
+  },
+  {
+   "id": "m3",
+   "gold_id": "g2",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m4",
+   "gold_id": "g3",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m5",
+   "gold_id": "g4",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m6",
+   "gold_id": "g5",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m2",
+   "gold_id": "g6",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m8",
+   "gold_id": "g8",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "cec",
+   "iou": 1.0
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "k_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m13",
+   "gold_id": "g13",
+   "parameter": "mg_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m14",
+   "gold_id": "g14",
+   "parameter": "ca_saturation",
+   "iou": 1.0
+  }
+ ],
+ "missed": [],
+ "wrong": [],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "S01-19627",
+   "predicted": "S01-19627",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2014-06-11",
+   "predicted": "2014-06-11",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "cec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "k_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "mg_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "ca_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  }
+ ]
+}

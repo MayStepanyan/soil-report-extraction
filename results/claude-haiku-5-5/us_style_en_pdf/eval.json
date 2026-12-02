@@ -1,0 +1,273 @@
+{
+ "gold": "us_style_en_pdf",
+ "tags": {
+  "source": "synthetic",
+  "input": "digital",
+  "augmented": "false",
+  "language": "en",
+  "template": "us_style",
+  "split": "dev",
+  "blanks": "false"
+ },
+ "counts": {
+  "gold": 13,
+  "gold_core": 10,
+  "predicted": 13,
+  "matched": 13,
+  "matched_core": 10,
+  "proposed": 12,
+  "proposed_wrong": 0,
+  "needs_review": 1,
+  "advice_leaks": 0,
+  "grounding_checked": 13,
+  "grounding_ok": 12,
+  "metadata_total": 2,
+  "metadata_correct": 2
+ },
+ "metrics": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "recall_core": 1.0,
+  "critical_error_rate": 0.0,
+  "review_rate": 0.07692307692307693,
+  "grounding_accuracy": 0.9230769230769231,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "ph",
+   "iou": 0.0
+  },
+  {
+   "id": "m6",
+   "gold_id": "g2",
+   "parameter": "p_available",
+   "iou": 0.9991234243487521
+  },
+  {
+   "id": "m8",
+   "gold_id": "g4",
+   "parameter": "k_exchangeable",
+   "iou": 0.9992699001438122
+  },
+  {
+   "id": "m9",
+   "gold_id": "g5",
+   "parameter": "mg_exchangeable",
+   "iou": 0.9992652309822596
+  },
+  {
+   "id": "m10",
+   "gold_id": "g6",
+   "parameter": "ca_exchangeable",
+   "iou": 0.9992595239606578
+  },
+  {
+   "id": "m11",
+   "gold_id": "g7",
+   "parameter": "cec",
+   "iou": 0.9988237619089789
+  },
+  {
+   "id": "m12",
+   "gold_id": "g8",
+   "parameter": "k_saturation",
+   "iou": 0.9992617228432116
+  },
+  {
+   "id": "m13",
+   "gold_id": "g9",
+   "parameter": "mg_saturation",
+   "iou": 0.9988237619089789
+  },
+  {
+   "id": "m14",
+   "gold_id": "g10",
+   "parameter": "ca_saturation",
+   "iou": 0.9988175866726746
+  },
+  {
+   "id": "m2",
+   "gold_id": "g11",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m3",
+   "gold_id": "g12",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m4",
+   "gold_id": "g13",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m5",
+   "gold_id": "g14",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  }
+ ],
+ "missed": [],
+ "wrong": [],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "E069466",
+   "predicted": "E069466",
+   "correct": true
+  },
+  {
+   "field": "S1.sampling_date",
+   "gold": "2024-12-30",
+   "predicted": "2024-12-30",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees",
+    "area_based"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "unit_mismatch"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "cec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "k_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "mg_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "ca_saturation",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2323 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "4c9a69e1cbb288591ca7bcaa6acef1447a3ad4bddf4599a4ea27a16d49a39f99",
+  "kind": "pdf",
+  "languages": [
+   "en"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 620.4705810546875,
+    "height": 782.2588500976562
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:27:26.202490Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "Groenveld Agro Analyse",
+   "value": "Groenveld Agro Analyse",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6454459502048534,
+     0.09925,
+     0.7462968799243618,
+     0.11175
+    ]
+   }
+  },
+  "report_id": {
+   "printed": "521388",
+   "value": "521388",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4881815316734951,
+     0.177,
+     0.523479357075323,
+     0.1895
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "11/11/2020",
+   "value": "2020-11-11",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19445319886542703,
+     0.1935,
+     0.25149700598802394,
+     0.207
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "B855",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": null,
+   "plot": {
+    "printed": "F63",
+    "value": "F63",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.45572013867002836,
+      0.251,
+      0.47399936968168926,
+      0.2625
+     ]
+    }
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45162306965017335,
+     0.23625,
+     0.47399936968168926,
+     0.24775
+    ]
+   }
+  },
+  {
+   "id": "H239",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": null,
+   "plot": {
+    "printed": "M0",
+    "value": "M0",
+    "evidence": null
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5505830444374409,
+     0.23675,
+     0.5720138670028364,
+     0.24775
+    ]
+   }
+  },
+  {
+   "id": "F141",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": null,
+   "plot": {
+    "printed": "G4",
+    "value": "G4",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6608887488181532,
+      0.251,
+      0.670973841790104,
+      0.263
+     ]
+    }
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.649858178380082,
+     0.23675,
+     0.6719193192562244,
+     0.24825
+    ]
+   }
+  },
+  {
+   "id": "H776",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": null,
+   "plot": {
+    "printed": "H6",
+    "value": "H6",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7560668137409392,
+      0.251,
+      0.7715096123542389,
+      0.263
+     ]
+    }
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7478726757012292,
+     0.23675,
+     0.7702489757327451,
+     0.24825
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "B855",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Organic matter",
+    "value": "1.73",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.73,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 1.73,
+    "unit": "%"
+   },
+   "method": "Walkley-Black",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4554049795146549,
+     0.265,
+     0.47179325559407503,
+     0.2765
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "H239",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Organic matter",
+    "value": "5.38",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.38,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 5.38,
+    "unit": "%"
+   },
+   "method": "Walkley-Black",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5540497951465491,
+     0.265,
+     0.5729593444689568,
+     0.2765
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "F141",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Organic matter",
+    "value": "2.53",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.53,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 2.53,
+    "unit": "%"
+   },
+   "method": "Walkley-Black",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536400882445635,
+     0.265,
+     0.6697132051686101,
+     0.2765
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '253', extracted '2.53'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "H776",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Organic matter",
+    "value": "4.78",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.78,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 4.78,
+    "unit": "%"
+   },
+   "method": "Walkley-Black",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7529152221872045,
+     0.265,
+     0.7693034982666247,
+     0.2765
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '47', extracted '4.78'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "B855",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total nitrogen",
+    "value": "1.43",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.43,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.43,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4554049795146549,
+     0.279,
+     0.47147809643870153,
+     0.29075
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.27775,
+     0.19287740308855972,
+     0.29075
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "H239",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total nitrogen",
+    "value": "1.24",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.24,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.24,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5549952726126693,
+     0.279,
+     0.5707532303813426,
+     0.29075
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.27775,
+     0.19287740308855972,
+     0.29075
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '12', extracted '1.24'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "F141",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total nitrogen",
+    "value": "1.21",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.21,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.21,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.65332492908919,
+     0.279,
+     0.6716041601008509,
+     0.29075
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.27775,
+     0.19287740308855972,
+     0.29075
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '1271', extracted '1.21'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "H776",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total nitrogen",
+    "value": "0.81",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.81,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 0.81,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7516545855657106,
+     0.279,
+     0.7702489757327451,
+     0.29025
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.27775,
+     0.19287740308855972,
+     0.29075
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '1', extracted '0.81'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "B855",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Available phosphorus",
+    "value": "112",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 112.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 112.0,
+    "unit": "mg/kg"
+   },
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45761109360226915,
+     0.29325,
+     0.47305389221556887,
+     0.30525
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.29225,
+     0.22533879609202648,
+     0.30375
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.29225,
+     0.3514024582414119,
+     0.30525
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "H239",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Available phosphorus",
+    "value": "105",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 105.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 105.0,
+    "unit": "mg/kg"
+   },
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5565710683895367,
+     0.29325,
+     0.571698707847463,
+     0.30525
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.29225,
+     0.22533879609202648,
+     0.30375
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.29225,
+     0.3514024582414119,
+     0.30525
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "F141",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Available phosphorus",
+    "value": "11",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 11.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 11.0,
+    "unit": "mg/kg"
+   },
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6596281121966593,
+     0.29375,
+     0.6719193192562244,
+     0.30475
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.29225,
+     0.22533879609202648,
+     0.30375
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.29225,
+     0.3514024582414119,
+     0.30525
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "H776",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Available phosphorus",
+    "value": "74",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 74.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 74.0,
+    "unit": "mg/kg"
+   },
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7595335644500473,
+     0.29375,
+     0.7689883391112512,
+     0.30475
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.29225,
+     0.22533879609202648,
+     0.30375
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.29225,
+     0.3514024582414119,
+     0.30525
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "B855",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable potassium",
+    "value": "177",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 177.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 177.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45761109360226915,
+     0.30775,
+     0.4721084147494485,
+     0.3195
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.30725,
+     0.3501418216199181,
+     0.32
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '7', extracted '177'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "H239",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable potassium",
+    "value": "535",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 535.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 535.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5565710683895367,
+     0.30725,
+     0.571698707847463,
+     0.3195
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.30725,
+     0.3501418216199181,
+     0.32
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m15",
+   "sample_id": "F141",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable potassium",
+    "value": "505",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 505.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 505.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6555310431768043,
+     0.30725,
+     0.670973841790104,
+     0.32
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.30725,
+     0.3501418216199181,
+     0.32
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m16",
+   "sample_id": "H776",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable potassium",
+    "value": "277",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 277.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 277.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7544910179640718,
+     0.30775,
+     0.7699338165773716,
+     0.32
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.30725,
+     0.3501418216199181,
+     0.32
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m17",
+   "sample_id": "B855",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable sodium",
+    "value": "28",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 28.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 28.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4620233217774976,
+     0.322,
+     0.47147809643870153,
+     0.333
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.321,
+     0.3501418216199181,
+     0.3335
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m18",
+   "sample_id": "H239",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable sodium",
+    "value": "96",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 96.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 96.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5603529782540183,
+     0.322,
+     0.5732745036243303,
+     0.333
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.321,
+     0.3501418216199181,
+     0.3335
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m19",
+   "sample_id": "F141",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable sodium",
+    "value": "99",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 99.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 99.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.662779703750394,
+     0.3225,
+     0.6716041601008509,
+     0.333
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.321,
+     0.3501418216199181,
+     0.3335
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m20",
+   "sample_id": "H776",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable sodium",
+    "value": "195",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 195.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 195.0,
+    "unit": "mg/kg"
+   },
+   "method": "ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7551213362748188,
+     0.322,
+     0.7696186574219981,
+     0.3335
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.32429877087929404,
+     0.321,
+     0.3501418216199181,
+     0.3335
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '14', extracted '195'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m21",
+   "sample_id": "B855",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Available sulphur",
+    "value": "19.8",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 19.8,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 19.8,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45477466120390797,
+     0.336,
+     0.4711629372833281,
+     0.34775
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.334,
+     0.20832020170185944,
+     0.34725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3355,
+     0.3501418216199181,
+     0.34825
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '198', extracted '19.8'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m22",
+   "sample_id": "H239",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Available sulphur",
+    "value": "12.2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 12.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 12.2,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5549952726126693,
+     0.336,
+     0.5707532303813426,
+     0.34775
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.334,
+     0.20832020170185944,
+     0.34725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3355,
+     0.3501418216199181,
+     0.34825
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '122', extracted '12.2'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "sample_id": "F141",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Available sulphur",
+    "value": "38.8",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 38.8,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 38.8,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536400882445635,
+     0.336,
+     0.6697132051686101,
+     0.34775
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.334,
+     0.20832020170185944,
+     0.34725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3355,
+     0.3501418216199181,
+     0.34825
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m24",
+   "sample_id": "H776",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Available sulphur",
+    "value": "39.6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 39.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 39.6,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7529152221872045,
+     0.336,
+     0.7693034982666247,
+     0.34775
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.334,
+     0.20832020170185944,
+     0.34725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3355,
+     0.3501418216199181,
+     0.34825
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '6', extracted '39.6'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m25",
+   "sample_id": "B855",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Available iron",
+    "value": "34.1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 34.1,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 34.1,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4544595020485345,
+     0.35075,
+     0.47368421052631576,
+     0.36225
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.34925,
+     0.19098644815631893,
+     0.36075
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.34975,
+     0.3501418216199181,
+     0.36225
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '1', extracted '34.1'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m26",
+   "sample_id": "H239",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Available iron",
+    "value": "11.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 11.5,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 11.5,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5549952726126693,
+     0.35025,
+     0.5707532303813426,
+     0.36175
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.34925,
+     0.19098644815631893,
+     0.36075
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.34975,
+     0.3501418216199181,
+     0.36225
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '115', extracted '11.5'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m27",
+   "sample_id": "F141",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Available iron",
+    "value": "11.6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 11.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 11.6,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536400882445635,
+     0.35025,
+     0.6697132051686101,
+     0.36175
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.34925,
+     0.19098644815631893,
+     0.36075
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.34975,
+     0.3501418216199181,
+     0.36225
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '116', extracted '11.6'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m28",
+   "sample_id": "H776",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Available iron",
+    "value": "56.2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 56.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 56.2,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7529152221872045,
+     0.35025,
+     0.7693034982666247,
+     0.36175
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.34925,
+     0.19098644815631893,
+     0.36075
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.34975,
+     0.3501418216199181,
+     0.36225
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m29",
+   "sample_id": "B855",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Available manganese",
+    "value": "19.1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 19.1,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 19.1,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4544595020485345,
+     0.36475,
+     0.47368421052631576,
+     0.3765
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.36275,
+     0.2240781594705326,
+     0.3765
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.36425,
+     0.3514024582414119,
+     0.3775
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m30",
+   "sample_id": "H239",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Available manganese",
+    "value": "7.6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.6,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5606681374093917,
+     0.36425,
+     0.5713835486920895,
+     0.376
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.36275,
+     0.2240781594705326,
+     0.3765
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.36425,
+     0.3514024582414119,
+     0.3775
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '76', extracted '7.6'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m31",
+   "sample_id": "F141",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Available manganese",
+    "value": "28.4",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 28.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 28.4,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536400882445635,
+     0.36475,
+     0.6697132051686101,
+     0.3765
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.36275,
+     0.2240781594705326,
+     0.3765
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.36425,
+     0.3514024582414119,
+     0.3775
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '4', extracted '28.4'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m32",
+   "sample_id": "H776",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Available manganese",
+    "value": "32.7",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 32.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 32.7,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "label_bbox": [
+     0.13614875512133628,
+     0.36275,
+     0.2240781594705326,
+     0.3765
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.36425,
+     0.3514024582414119,
+     0.3775
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "ungrounded",
+      "severity": "error",
+      "message": "no location given for the value"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m33",
+   "sample_id": "B855",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Available zinc",
+    "value": "6.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.5,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.5,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4598172076898834,
+     0.3795,
+     0.4727387330601954,
+     0.3895
+    ],
+    "label_bbox": [
+     0.13709423258745668,
+     0.378,
+     0.19098644815631893,
+     0.39
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.379,
+     0.3501418216199181,
+     0.3915
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '65', extracted '6.5'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m34",
+   "sample_id": "H239",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Available zinc",
+    "value": "4.0",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 4.0,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5594075007878979,
+     0.3795,
+     0.5726441853135834,
+     0.39
+    ],
+    "label_bbox": [
+     0.13709423258745668,
+     0.378,
+     0.19098644815631893,
+     0.39
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.379,
+     0.3501418216199181,
+     0.3915
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m35",
+   "sample_id": "F141",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Available zinc",
+    "value": "7.4",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.4,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6577371572644185,
+     0.379,
+     0.6684525685471163,
+     0.3905
+    ],
+    "label_bbox": [
+     0.13709423258745668,
+     0.378,
+     0.19098644815631893,
+     0.39
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.379,
+     0.3501418216199181,
+     0.3915
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "value_text_mismatch",
+      "severity": "error",
+      "message": "value '7.4' but the page says '7.A'"
+     },
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '74', extracted '7.4'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m36",
+   "sample_id": "H776",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Available zinc",
+    "value": "0.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.3,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7563819728963126,
+     0.379,
+     0.770879294043492,
+     0.3905
+    ],
+    "label_bbox": [
+     0.13709423258745668,
+     0.378,
+     0.19098644815631893,
+     0.39
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.379,
+     0.3501418216199181,
+     0.3915
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m37",
+   "sample_id": "B855",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Available copper",
+    "value": "6.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.3,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4604475260006303,
+     0.3925,
+     0.4721084147494485,
+     0.4045
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.3925,
+     0.20579892845887174,
+     0.404
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3925,
+     0.3514024582414119,
+     0.4055
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '63', extracted '6.3'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m38",
+   "sample_id": "H239",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Available copper",
+    "value": "1.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1.3,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5572013867002836,
+     0.39175,
+     0.5735896627797038,
+     0.405
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.3925,
+     0.20579892845887174,
+     0.404
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3925,
+     0.3514024582414119,
+     0.4055
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '13', extracted '1.3'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m39",
+   "sample_id": "F141",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Available copper",
+    "value": "4.6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 4.6,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.658052316419792,
+     0.3935,
+     0.6712890009454775,
+     0.404
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.3925,
+     0.20579892845887174,
+     0.404
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3925,
+     0.3514024582414119,
+     0.4055
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '46', extracted '4.6'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m40",
+   "sample_id": "H776",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Available copper",
+    "value": "6.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.5,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.5,
+    "unit": "mg/kg"
+   },
+   "method": "DTPA",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.75795776867318,
+     0.3935,
+     0.7680428616451308,
+     0.404
+    ],
+    "label_bbox": [
+     0.13646391427670973,
+     0.3925,
+     0.20579892845887174,
+     0.404
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.3925,
+     0.3514024582414119,
+     0.4055
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.65,
+    "reasons": [
+     {
+      "rule": "reread_mismatch",
+      "severity": "warn",
+      "message": "page re-read gives '65', extracted '6.5'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m41",
+   "sample_id": "B855",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Available boron",
+    "value": "0.21",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.21,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.21,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4538291837377876,
+     0.40675,
+     0.47305389221556887,
+     0.41825
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.4055,
+     0.2007563819728963,
+     0.41725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.40625,
+     0.3501418216199181,
+     0.41875
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m42",
+   "sample_id": "H239",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Available boron",
+    "value": "1.07",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.07,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1.07,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5549952726126693,
+     0.40675,
+     0.5707532303813426,
+     0.41825
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.4055,
+     0.2007563819728963,
+     0.41725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.40625,
+     0.3501418216199181,
+     0.41875
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m43",
+   "sample_id": "F141",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Available boron",
+    "value": "1.80",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.8,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1.8,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536400882445635,
+     0.40675,
+     0.6697132051686101,
+     0.41825
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.4055,
+     0.2007563819728963,
+     0.41725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.40625,
+     0.3501418216199181,
+     0.41875
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m44",
+   "sample_id": "H776",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Available boron",
+    "value": "0.75",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.75,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.75,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7519697447210841,
+     0.40675,
+     0.7711944531988655,
+     0.41825
+    ],
+    "label_bbox": [
+     0.1367790734320832,
+     0.4055,
+     0.2007563819728963,
+     0.41725
+    ],
+    "unit_bbox": [
+     0.32429877087929404,
+     0.40625,
+     0.3501418216199181,
+     0.41875
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  }
+ ],
+ "lab_advice": [],
+ "warnings": []
+}

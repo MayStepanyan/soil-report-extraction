@@ -1,0 +1,11 @@
+.git
+.venv
+.env
+.idea
+**/__pycache__
+.*_cache
+runs
+out
+data
+parsed_examples
+tests

@@ -1,0 +1,2144 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "read_locate",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:27:55.924257Z"
+ },
+ "lab_name": {
+  "raw": "Центр агрохимического анализа «Нива»",
+  "value": "Центр агрохимического анализа «Нива»",
+  "evidence": null
+ },
+ "report_id": {
+  "raw": "243090",
+  "value": "243090",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.5680933852140078,
+    0.1465,
+    0.6158471878316236,
+    0.16025
+   ],
+   "word_ids": [
+    "p1_w20"
+   ],
+   "source_text": "243090"
+  }
+ },
+ "report_date": {
+  "raw": "11.11.2021",
+  "value": "2021-11-11",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.4948708878669968,
+    0.16475,
+    0.5695083126989742,
+    0.17775
+   ],
+   "word_ids": [
+    "p1_w25"
+   ],
+   "source_text": "11.11.2021"
+  }
+ },
+ "languages": [
+  "ru"
+ ],
+ "samples": [
+  {
+   "sample_id": "D399",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5224619738238415,
+     0.2115,
+     0.5366112486735055,
+     0.22675
+    ],
+    "word_ids": [
+     "p1_w33"
+    ],
+    "source_text": "39"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": {
+    "raw": "C5",
+    "value": "C5",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.5270604881499823,
+      0.22975,
+      0.5507605235231694,
+      0.2465
+     ],
+     "word_ids": [
+      "p1_w37"
+     ],
+     "source_text": "C5"
+    }
+   }
+  },
+  {
+   "sample_id": "M127",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.64379200565971,
+     0.2115,
+     0.6766890696851786,
+     0.22675
+    ],
+    "word_ids": [
+     "p1_w34"
+    ],
+    "source_text": "M127"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": {
+    "raw": "J4",
+    "value": "J4",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6614785992217899,
+      0.23025,
+      0.6766890696851786,
+      0.2465
+     ],
+     "word_ids": [
+      "p1_w38"
+     ],
+     "source_text": "J4"
+    }
+   }
+  },
+  {
+   "sample_id": "D763",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7750265298903432,
+     0.2115,
+     0.8079235939158118,
+     0.22675
+    ],
+    "word_ids": [
+     "p1_w35"
+    ],
+    "source_text": "D763"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": {
+    "raw": "F73",
+    "value": "F73",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7828086310576583,
+      0.22975,
+      0.8058012026883622,
+      0.246
+     ],
+     "word_ids": [
+      "p1_w39"
+     ],
+     "source_text": "F73"
+    }
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "D399",
+   "parameter": "organic_matter",
+   "raw_label": "Органическое вещество",
+   "operator": "=",
+   "raw_value": "1,08",
+   "value": 1.08,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 1.08,
+   "method": "по Тюрину (ГОСТ 26213)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5214007782101168,
+     0.24875,
+     0.5461620091970286,
+     0.2645
+    ],
+    "word_ids": [
+     "p1_w42"
+    ],
+    "source_text": "1,08"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3222497347010966,
+     0.24875,
+     0.3402900601344181,
+     0.263
+    ],
+    "word_ids": [
+     "p1_w41"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,08'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m2",
+   "sample_id": "M127",
+   "parameter": "organic_matter",
+   "raw_label": "Органическое вещество",
+   "operator": "=",
+   "raw_value": "4,65",
+   "value": 4.65,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 4.65,
+   "method": "по Тюрину (ГОСТ 26213)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6515741068270251,
+     0.24875,
+     0.6759816059426954,
+     0.2645
+    ],
+    "word_ids": [
+     "p1_w43"
+    ],
+    "source_text": "4,65"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3222497347010966,
+     0.24875,
+     0.3402900601344181,
+     0.263
+    ],
+    "word_ids": [
+     "p1_w41"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '4,65'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m3",
+   "sample_id": "D763",
+   "parameter": "organic_matter",
+   "raw_label": "Органическое вещество",
+   "operator": "=",
+   "raw_value": "1,27",
+   "value": 1.27,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 1.27,
+   "method": "по Тюрину (ГОСТ 26213)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7813937035726919,
+     0.24875,
+     0.8058012026883622,
+     0.2645
+    ],
+    "word_ids": [
+     "p1_w44"
+    ],
+    "source_text": "1,27"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3222497347010966,
+     0.24875,
+     0.3402900601344181,
+     0.263
+    ],
+    "word_ids": [
+     "p1_w41"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,27'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m4",
+   "sample_id": "D399",
+   "parameter": "total_nitrogen",
+   "raw_label": "Азот общий",
+   "operator": "=",
+   "raw_value": "1,37",
+   "value": 1.37,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 1.37,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5210470463388751,
+     0.267,
+     0.5482844004244782,
+     0.2845
+    ],
+    "word_ids": [
+     "p1_w48"
+    ],
+    "source_text": "1,37"
+   },
+   "label_evidence": null,
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,37'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m5",
+   "sample_id": "M127",
+   "parameter": "total_nitrogen",
+   "raw_label": "Азот общий",
+   "operator": "=",
+   "raw_value": "1,04",
+   "value": 1.04,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 1.04,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6512203749557836,
+     0.267,
+     0.678103997170145,
+     0.2845
+    ],
+    "word_ids": [
+     "p1_w49"
+    ],
+    "source_text": "1,04"
+   },
+   "label_evidence": null,
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,04'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m6",
+   "sample_id": "D763",
+   "parameter": "total_nitrogen",
+   "raw_label": "Азот общий",
+   "operator": "=",
+   "raw_value": "2,49",
+   "value": 2.49,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 2.49,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7810399717014503,
+     0.267,
+     0.8079235939158118,
+     0.2845
+    ],
+    "word_ids": [
+     "p1_w50"
+    ],
+    "source_text": "2,49"
+   },
+   "label_evidence": null,
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2,49'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m7",
+   "sample_id": "D399",
+   "parameter": "p_available",
+   "raw_label": "Фосфор подвижный",
+   "operator": "=",
+   "raw_value": "20",
+   "value": 20.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 20.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5302440749911567,
+     0.28625,
+     0.5461620091970286,
+     0.303
+    ],
+    "word_ids": [
+     "p1_w53"
+    ],
+    "source_text": "20"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.28575,
+     0.36222143615139724,
+     0.303
+    ],
+    "word_ids": [
+     "p1_w52"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '20'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m8",
+   "sample_id": "M127",
+   "parameter": "p_available",
+   "raw_label": "Фосфор подвижный",
+   "operator": "=",
+   "raw_value": "77",
+   "value": 77.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 77.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.658648744251857,
+     0.28575,
+     0.6809338521400778,
+     0.303
+    ],
+    "word_ids": [
+     "p1_w54"
+    ],
+    "source_text": "77"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.28575,
+     0.36222143615139724,
+     0.303
+    ],
+    "word_ids": [
+     "p1_w52"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '77'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m9",
+   "sample_id": "D763",
+   "parameter": "p_available",
+   "raw_label": "Фосфор подвижный",
+   "operator": "=",
+   "raw_value": "59",
+   "value": 59.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 59.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7877608772550406,
+     0.28575,
+     0.8107534488857446,
+     0.3025
+    ],
+    "word_ids": [
+     "p1_w55"
+    ],
+    "source_text": "59"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.28575,
+     0.36222143615139724,
+     0.303
+    ],
+    "word_ids": [
+     "p1_w52"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '59'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m10",
+   "sample_id": "D399",
+   "parameter": "k_exchangeable",
+   "raw_label": "Калий обменный",
+   "operator": "=",
+   "raw_value": "457",
+   "value": 457.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 457.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5242306331800495,
+     0.30475,
+     0.547576936681995,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w58"
+    ],
+    "source_text": "457"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.30375,
+     0.36222143615139724,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w57"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '457'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m11",
+   "sample_id": "M127",
+   "parameter": "k_exchangeable",
+   "raw_label": "Калий обменный",
+   "operator": "=",
+   "raw_value": "569",
+   "value": 569.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 569.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536964980544747,
+     0.30475,
+     0.6766890696851786,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w59"
+    ],
+    "source_text": "699"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.30375,
+     0.36222143615139724,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w57"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "value_text_mismatch",
+     "severity": "error",
+     "message": "value '569' but the page says '699'",
+     "word_ids": [
+      "p1_w59"
+     ]
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.0
+  },
+  {
+   "id": "m12",
+   "sample_id": "D763",
+   "parameter": "k_exchangeable",
+   "raw_label": "Калий обменный",
+   "operator": "=",
+   "raw_value": "488",
+   "value": 488.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 488.0,
+   "method": "по Мачигину (ГОСТ 26205)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7842235585426247,
+     0.30475,
+     0.8072161301733286,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w60"
+    ],
+    "source_text": "488"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.30375,
+     0.36222143615139724,
+     0.32125
+    ],
+    "word_ids": [
+     "p1_w57"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m13",
+   "sample_id": "D399",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Кальций обменный",
+   "operator": "=",
+   "raw_value": "1629",
+   "value": 1629.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1629.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5178634594977007,
+     0.324,
+     0.5465157410682703,
+     0.339
+    ],
+    "word_ids": [
+     "p1_w63"
+    ],
+    "source_text": "1629"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3225,
+     0.36222143615139724,
+     0.33975
+    ],
+    "word_ids": [
+     "p1_w62"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1629'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m14",
+   "sample_id": "M127",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Кальций обменный",
+   "operator": "=",
+   "raw_value": "5908",
+   "value": 5908.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 5908.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6476830562433675,
+     0.323,
+     0.6788114609126282,
+     0.33975
+    ],
+    "word_ids": [
+     "p1_w64"
+    ],
+    "source_text": "5908"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3225,
+     0.36222143615139724,
+     0.33975
+    ],
+    "word_ids": [
+     "p1_w62"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m15",
+   "sample_id": "D763",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Кальций обменный",
+   "operator": "=",
+   "raw_value": "3814",
+   "value": 3814.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 3814.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7775026529890343,
+     0.323,
+     0.808631057658295,
+     0.33975
+    ],
+    "word_ids": [
+     "p1_w65"
+    ],
+    "source_text": "3814"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3225,
+     0.36222143615139724,
+     0.33975
+    ],
+    "word_ids": [
+     "p1_w62"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3814'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m16",
+   "sample_id": "D399",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Магний обменный",
+   "operator": "=",
+   "raw_value": "140",
+   "value": 140.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 140.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5242306331800495,
+     0.342,
+     0.547576936681995,
+     0.3585
+    ],
+    "word_ids": [
+     "p1_w68"
+    ],
+    "source_text": "140"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3415,
+     0.36222143615139724,
+     0.359
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '140'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m17",
+   "sample_id": "M127",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Магний обменный",
+   "operator": "=",
+   "raw_value": "672",
+   "value": 672.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 672.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6536964980544747,
+     0.342,
+     0.6766890696851786,
+     0.3585
+    ],
+    "word_ids": [
+     "p1_w69"
+    ],
+    "source_text": "672"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3415,
+     0.36222143615139724,
+     0.359
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '672'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m18",
+   "sample_id": "D763",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Магний обменный",
+   "operator": "=",
+   "raw_value": "156",
+   "value": 156.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 156.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7835160948001415,
+     0.342,
+     0.8065086664308454,
+     0.3585
+    ],
+    "word_ids": [
+     "p1_w70"
+    ],
+    "source_text": "156"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3415,
+     0.36222143615139724,
+     0.359
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '156'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m19",
+   "sample_id": "D399",
+   "parameter": "na_exchangeable",
+   "raw_label": "Натрий обменный",
+   "operator": "=",
+   "raw_value": "170",
+   "value": 170.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 170.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5242306331800495,
+     0.36075,
+     0.547576936681995,
+     0.37725
+    ],
+    "word_ids": [
+     "p1_w73"
+    ],
+    "source_text": "170"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.35975,
+     0.36222143615139724,
+     0.37725
+    ],
+    "word_ids": [
+     "p1_w72"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '170'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m20",
+   "sample_id": "M127",
+   "parameter": "na_exchangeable",
+   "raw_label": "Натрий обменный",
+   "operator": "=",
+   "raw_value": "16",
+   "value": 16.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 16.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6604174036080651,
+     0.36075,
+     0.6759816059426954,
+     0.37775
+    ],
+    "word_ids": [
+     "p1_w74"
+    ],
+    "source_text": "16"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.35975,
+     0.36222143615139724,
+     0.37725
+    ],
+    "word_ids": [
+     "p1_w72"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '16'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m21",
+   "sample_id": "D763",
+   "parameter": "na_exchangeable",
+   "raw_label": "Натрий обменный",
+   "operator": "=",
+   "raw_value": "259",
+   "value": 259.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 259.0,
+   "method": "ГОСТ 26487",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7842235585426247,
+     0.36075,
+     0.8072161301733286,
+     0.37725
+    ],
+    "word_ids": [
+     "p1_w75"
+    ],
+    "source_text": "259"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.35975,
+     0.36222143615139724,
+     0.37725
+    ],
+    "word_ids": [
+     "p1_w72"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '259'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m22",
+   "sample_id": "D399",
+   "parameter": "s_available",
+   "raw_label": "Сера подвижная",
+   "operator": "=",
+   "raw_value": "18,9",
+   "value": 18.9,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 18.9,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5221082419526,
+     0.38,
+     0.5468694729395118,
+     0.3955
+    ],
+    "word_ids": [
+     "p1_w78"
+    ],
+    "source_text": "18,9"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3785,
+     0.36222143615139724,
+     0.39575
+    ],
+    "word_ids": [
+     "p1_w77"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '18,9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m23",
+   "sample_id": "M127",
+   "parameter": "s_available",
+   "raw_label": "Сера подвижная",
+   "operator": "=",
+   "raw_value": "33,6",
+   "value": 33.6,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 33.6,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6515741068270251,
+     0.38,
+     0.6759816059426954,
+     0.3955
+    ],
+    "word_ids": [
+     "p1_w79"
+    ],
+    "source_text": "33,6"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3785,
+     0.36222143615139724,
+     0.39575
+    ],
+    "word_ids": [
+     "p1_w77"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '33,6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m24",
+   "sample_id": "D763",
+   "parameter": "s_available",
+   "raw_label": "Сера подвижная",
+   "operator": "=",
+   "raw_value": "6,1",
+   "value": 6.1,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 6.1,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7877608772550406,
+     0.3795,
+     0.805093738945879,
+     0.39625
+    ],
+    "word_ids": [
+     "p1_w80"
+    ],
+    "source_text": "6,1"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.3785,
+     0.36222143615139724,
+     0.39575
+    ],
+    "word_ids": [
+     "p1_w77"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.1'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m25",
+   "sample_id": "D399",
+   "parameter": "fe_available",
+   "raw_label": "Железо подвижное",
+   "operator": "=",
+   "raw_value": "35,5",
+   "value": 35.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 35.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5217545100813583,
+     0.398,
+     0.5489918641669614,
+     0.4155
+    ],
+    "word_ids": [
+     "p1_w83"
+    ],
+    "source_text": "35,5"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.397,
+     0.3657587548638132,
+     0.416
+    ],
+    "word_ids": [
+     "p1_w82"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '35,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m26",
+   "sample_id": "M127",
+   "parameter": "fe_available",
+   "raw_label": "Железо подвижное",
+   "operator": "=",
+   "raw_value": "19,8",
+   "value": 19.8,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 19.8,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6515741068270251,
+     0.3985,
+     0.6759816059426954,
+     0.41425
+    ],
+    "word_ids": [
+     "p1_w84"
+    ],
+    "source_text": "19,8"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.397,
+     0.3657587548638132,
+     0.416
+    ],
+    "word_ids": [
+     "p1_w82"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '19.8'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m27",
+   "sample_id": "D763",
+   "parameter": "fe_available",
+   "raw_label": "Железо подвижное",
+   "operator": "=",
+   "raw_value": "22,5",
+   "value": 22.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 22.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7810399717014503,
+     0.398,
+     0.8079235939158118,
+     0.4155
+    ],
+    "word_ids": [
+     "p1_w85"
+    ],
+    "source_text": "22,5"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.397,
+     0.3657587548638132,
+     0.416
+    ],
+    "word_ids": [
+     "p1_w82"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '22,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m28",
+   "sample_id": "D399",
+   "parameter": "mn_available",
+   "raw_label": "Марганец подвижный",
+   "operator": "=",
+   "raw_value": "35,4",
+   "value": 35.4,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 35.4,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5221082419526,
+     0.41775,
+     0.5468694729395118,
+     0.43325
+    ],
+    "word_ids": [
+     "p1_w88"
+    ],
+    "source_text": "35,4"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.41675,
+     0.36222143615139724,
+     0.434
+    ],
+    "word_ids": [
+     "p1_w87"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '35,4'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m29",
+   "sample_id": "M127",
+   "parameter": "mn_available",
+   "raw_label": "Марганец подвижный",
+   "operator": "=",
+   "raw_value": "33,6",
+   "value": 33.6,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 33.6,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6512203749557836,
+     0.41675,
+     0.678103997170145,
+     0.434
+    ],
+    "word_ids": [
+     "p1_w89"
+    ],
+    "source_text": "33,6"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.41675,
+     0.36222143615139724,
+     0.434
+    ],
+    "word_ids": [
+     "p1_w87"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '33,6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m30",
+   "sample_id": "D763",
+   "parameter": "mn_available",
+   "raw_label": "Марганец подвижный",
+   "operator": "=",
+   "raw_value": "10,9",
+   "value": 10.9,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 10.9,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7817474354439335,
+     0.41675,
+     0.808631057658295,
+     0.434
+    ],
+    "word_ids": [
+     "p1_w90"
+    ],
+    "source_text": "10,9"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.41675,
+     0.36222143615139724,
+     0.434
+    ],
+    "word_ids": [
+     "p1_w87"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '10,9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m31",
+   "sample_id": "D399",
+   "parameter": "zn_available",
+   "raw_label": "Цинк подвижный",
+   "operator": "=",
+   "raw_value": "1,5",
+   "value": 1.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5284754156349487,
+     0.43525,
+     0.5461620091970286,
+     0.45225
+    ],
+    "word_ids": [
+     "p1_w93"
+    ],
+    "source_text": "1,5"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.43425,
+     0.3657587548638132,
+     0.45325
+    ],
+    "word_ids": [
+     "p1_w92"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_mismatch",
+     "severity": "warn",
+     "message": "page re-read gives '15', extracted '1,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.65
+  },
+  {
+   "id": "m32",
+   "sample_id": "M127",
+   "parameter": "zn_available",
+   "raw_label": "Цинк подвижный",
+   "operator": "=",
+   "raw_value": "0,5",
+   "value": 0.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.657941280509374,
+     0.43525,
+     0.6752741422002122,
+     0.45225
+    ],
+    "word_ids": [
+     "p1_w94"
+    ],
+    "source_text": "0,5"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.43425,
+     0.3657587548638132,
+     0.45325
+    ],
+    "word_ids": [
+     "p1_w92"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_mismatch",
+     "severity": "warn",
+     "message": "page re-read gives '05', extracted '0,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.65
+  },
+  {
+   "id": "m33",
+   "sample_id": "D763",
+   "parameter": "zn_available",
+   "raw_label": "Цинк подвижный",
+   "operator": "=",
+   "raw_value": "6,5",
+   "value": 6.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 6.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7877608772550406,
+     0.43525,
+     0.805093738945879,
+     0.45225
+    ],
+    "word_ids": [
+     "p1_w95"
+    ],
+    "source_text": "6,5"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32720198089847896,
+     0.43425,
+     0.3657587548638132,
+     0.45325
+    ],
+    "word_ids": [
+     "p1_w92"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_mismatch",
+     "severity": "warn",
+     "message": "page re-read gives '65', extracted '6,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.65
+  },
+  {
+   "id": "m34",
+   "sample_id": "D399",
+   "parameter": "cu_available",
+   "raw_label": "Медь подвижная",
+   "operator": "=",
+   "raw_value": "1,1",
+   "value": 1.1,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1.1,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5284754156349487,
+     0.4545,
+     0.5461620091970286,
+     0.4715
+    ],
+    "word_ids": [
+     "p1_w98"
+    ],
+    "source_text": "1,1"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32790944464096217,
+     0.453,
+     0.3661124867350548,
+     0.472
+    ],
+    "word_ids": [
+     "p1_w97"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_mismatch",
+     "severity": "warn",
+     "message": "page re-read gives '11', extracted '1,1'",
+     "word_ids": []
+    }
+   ],
+   "status": "needs_review",
+   "confidence": 0.65
+  },
+  {
+   "id": "m35",
+   "sample_id": "M127",
+   "parameter": "cu_available",
+   "raw_label": "Медь подвижная",
+   "operator": "=",
+   "raw_value": "6,2",
+   "value": 6.2,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 6.2,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6572338167668907,
+     0.45375,
+     0.6766890696851786,
+     0.47175
+    ],
+    "word_ids": [
+     "p1_w99"
+    ],
+    "source_text": "6,2"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32790944464096217,
+     0.453,
+     0.3661124867350548,
+     0.472
+    ],
+    "word_ids": [
+     "p1_w97"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6,2'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m36",
+   "sample_id": "D763",
+   "parameter": "cu_available",
+   "raw_label": "Медь подвижная",
+   "operator": "=",
+   "raw_value": "5,6",
+   "value": 5.6,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 5.6,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7877608772550406,
+     0.454,
+     0.805093738945879,
+     0.471
+    ],
+    "word_ids": [
+     "p1_w100"
+    ],
+    "source_text": "5,6"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32790944464096217,
+     0.453,
+     0.3661124867350548,
+     0.472
+    ],
+    "word_ids": [
+     "p1_w97"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '5,6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m37",
+   "sample_id": "D399",
+   "parameter": "b_available",
+   "raw_label": "Бор подвижный",
+   "operator": "=",
+   "raw_value": "1,18",
+   "value": 1.18,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1.18,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5221082419526,
+     0.47375,
+     0.5468694729395118,
+     0.48925
+    ],
+    "word_ids": [
+     "p1_w103"
+    ],
+    "source_text": "1,18"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32755571276972056,
+     0.47325,
+     0.36186770428015563,
+     0.49
+    ],
+    "word_ids": [
+     "p1_w102"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1,18'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m38",
+   "sample_id": "M127",
+   "parameter": "b_available",
+   "raw_label": "Бор подвижный",
+   "operator": "=",
+   "raw_value": "0,40",
+   "value": 0.4,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.4,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6508666430845419,
+     0.47375,
+     0.6791651927838698,
+     0.48875
+    ],
+    "word_ids": [
+     "p1_w104"
+    ],
+    "source_text": "0,40"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32755571276972056,
+     0.47325,
+     0.36186770428015563,
+     0.49
+    ],
+    "word_ids": [
+     "p1_w102"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0,40'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m39",
+   "sample_id": "D763",
+   "parameter": "b_available",
+   "raw_label": "Бор подвижный",
+   "operator": "=",
+   "raw_value": "0,56",
+   "value": 0.56,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.56,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7810399717014503,
+     0.47275,
+     0.8079235939158118,
+     0.49
+    ],
+    "word_ids": [
+     "p1_w105"
+    ],
+    "source_text": "0,56"
+   },
+   "label_evidence": null,
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.32755571276972056,
+     0.47325,
+     0.36186770428015563,
+     0.49
+    ],
+    "word_ids": [
+     "p1_w102"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0,56'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [],
+ "warnings": [
+  "The 'Среднее' (average) column was not extracted as measurements; only the three sample columns were recorded. Page has no sample-specific sampling dates or depths. Total nitrogen unit printed as ‰ (per mille) is kept as printed. Sample 'Образец 1/2/3' mapped to D399/M127/D763 in header order."
+ ]
+}

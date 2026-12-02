@@ -1,0 +1,334 @@
+{
+ "gold": "protocol_style_en_scan",
+ "tags": {
+  "source": "synthetic",
+  "input": "scan",
+  "augmented": "true",
+  "language": "en",
+  "template": "protocol_style",
+  "split": "dev",
+  "blanks": "false"
+ },
+ "counts": {
+  "gold": 14,
+  "gold_core": 13,
+  "predicted": 14,
+  "matched": 12,
+  "matched_core": 11,
+  "proposed": 13,
+  "proposed_wrong": 2,
+  "needs_review": 1,
+  "advice_leaks": 0,
+  "grounding_checked": 12,
+  "grounding_ok": 10,
+  "metadata_total": 4,
+  "metadata_correct": 4
+ },
+ "metrics": {
+  "precision": 0.8571428571428571,
+  "recall": 0.8571428571428571,
+  "f1": 0.8571428571428571,
+  "recall_core": 0.8461538461538461,
+  "critical_error_rate": 0.15384615384615385,
+  "review_rate": 0.07142857142857142,
+  "grounding_accuracy": 0.8333333333333334,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "organic_matter",
+   "iou": 0.7219390195301467
+  },
+  {
+   "id": "m2",
+   "gold_id": "g2",
+   "parameter": "total_nitrogen",
+   "iou": 0.65118796931818
+  },
+  {
+   "id": "m3",
+   "gold_id": "g3",
+   "parameter": "p_available",
+   "iou": 0.0
+  },
+  {
+   "id": "m4",
+   "gold_id": "g4",
+   "parameter": "k_exchangeable",
+   "iou": 0.6869734707399632
+  },
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "ca_exchangeable",
+   "iou": 0.7391554277826858
+  },
+  {
+   "id": "m6",
+   "gold_id": "g6",
+   "parameter": "mg_exchangeable",
+   "iou": 0.6740117071411043
+  },
+  {
+   "id": "m7",
+   "gold_id": "g7",
+   "parameter": "na_exchangeable",
+   "iou": 0.6869734707399597
+  },
+  {
+   "id": "m8",
+   "gold_id": "g8",
+   "parameter": "s_available",
+   "iou": 0.7776720833162437
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "fe_available",
+   "iou": 0.7203610330462831
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "mn_available",
+   "iou": 0.7871217216647876
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "cu_available",
+   "iou": 0.0
+  },
+  {
+   "id": "m14",
+   "gold_id": "g14",
+   "parameter": "ph",
+   "iou": 0.7902914862186011
+  }
+ ],
+ "missed": [
+  {
+   "gold_id": "g11",
+   "parameter": "zn_available",
+   "raw_value": "4.4",
+   "raw_unit": "ppm",
+   "page": 1,
+   "bbox": [
+    0.8987206989481084,
+    0.5799299147166274,
+    0.9160874089736355,
+    0.5898930928452136
+   ]
+  },
+  {
+   "gold_id": "g13",
+   "parameter": "b_available",
+   "raw_value": "1.54",
+   "raw_unit": "ppm",
+   "page": 1,
+   "bbox": [
+    0.8930476411777029,
+    0.6162423066221387,
+    0.9172533864660096,
+    0.6263151704583686
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "id": "m11",
+   "parameter": "zn_available",
+   "raw_value": "1.54",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (4.4 ppm)"
+  },
+  {
+   "id": "m13",
+   "parameter": "b_available",
+   "raw_value": "4.4",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (1.54 ppm)"
+  }
+ ],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "P-5132",
+   "predicted": "P-5132",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2019-05-13",
+   "predicted": "2019-05-13",
+   "correct": true
+  },
+  {
+   "field": "6151-91.sample_id",
+   "gold": "6151-91",
+   "predicted": "6151-91",
+   "correct": true
+  },
+  {
+   "field": "6151-91.sampling_date",
+   "gold": "2019-04-25",
+   "predicted": "2019-04-25",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.0,
+   "rules": [
+    "ungrounded"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m7",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "s_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "zn_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "b_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "label_value_misaligned"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned"
+   ]
+  }
+ ]
+}

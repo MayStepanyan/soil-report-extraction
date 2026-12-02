@@ -1,0 +1,1729 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "read_locate",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:25:32.762586Z"
+ },
+ "lab_name": {
+  "raw": "Oregon State University Central Analytical Laboratory",
+  "value": "Oregon State University Central Analytical Laboratory",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.38439394247652303,
+    0.093333331588047,
+    0.5990311593720408,
+    0.14588235094656352
+   ],
+   "word_ids": [
+    "p1_w1",
+    "p1_w2",
+    "p1_w3",
+    "p1_w4",
+    "p1_w5",
+    "p1_w6"
+   ],
+   "source_text": "Oregon State University Central Analytical Laboratory"
+  }
+ },
+ "report_id": {
+  "raw": "215264",
+  "value": "215264",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.19333332716816604,
+    0.308285208309398,
+    0.22697965063229955,
+    0.32259894975649767
+   ],
+   "word_ids": [
+    "p1_w41"
+   ],
+   "source_text": "215264"
+  }
+ },
+ "report_date": {
+  "raw": "5/28/2020",
+  "value": "2020-05-28",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.19333332716816604,
+    0.28946122312857436,
+    0.241126243514244,
+    0.30377496457567404
+   ],
+   "word_ids": [
+    "p1_w38"
+   ],
+   "source_text": "5/28/2020"
+  }
+ },
+ "languages": [
+  "en"
+ ],
+ "samples": [
+  {
+   "sample_id": "Field 1 Right",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.10045469650114426,
+     0.3853459576376123,
+     0.15577982892893782,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w62",
+     "p1_w63",
+     "p1_w64"
+    ],
+    "source_text": "Field 1 Right"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": null
+  },
+  {
+   "sample_id": "Field 2",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.11333365392203283,
+     0.4045621335896012,
+     0.14289863663490374,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w73",
+     "p1_w74"
+    ],
+    "source_text": "Field 2"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": null
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "Field 1 Right",
+   "parameter": "organic_matter",
+   "raw_label": "C",
+   "operator": "=",
+   "raw_value": "3.1",
+   "value": 3.1,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 3.1,
+   "method": "Dry combustion",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.2660419194385259,
+     0.3853459576376123,
+     0.2800446327286537,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w66"
+    ],
+    "source_text": "3.1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2699850063131313,
+     0.3661297816856235,
+     0.27588029341264203,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w55"
+    ],
+    "source_text": "C"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3.1'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m2",
+   "sample_id": "Field 1 Right",
+   "parameter": "total_nitrogen",
+   "raw_label": "N",
+   "operator": "=",
+   "raw_value": "0.22",
+   "value": 0.22,
+   "raw_unit": "%",
+   "unit": "g/kg",
+   "value_in_unit": 2.2,
+   "method": "Dry combustion",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3231621944543087,
+     0.3853459576376123,
+     0.34277266685408775,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "0.22"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.329074127505524,
+     0.3661297816856235,
+     0.3362192481455177,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w56"
+    ],
+    "source_text": "N"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.22'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m3",
+   "sample_id": "Field 1 Right",
+   "parameter": "ph",
+   "raw_label": "pH",
+   "operator": "=",
+   "raw_value": "6.67",
+   "value": 6.67,
+   "raw_unit": "pH units",
+   "unit": "pH",
+   "value_in_unit": 6.67,
+   "method": "1:1 soil:water",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3831626429702296,
+     0.3853459576376123,
+     0.4027730768377131,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w68"
+    ],
+    "source_text": "6.67"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3866556340997869,
+     0.3661297816856235,
+     0.39935322000522805,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w57"
+    ],
+    "source_text": "pH"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.67'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m4",
+   "sample_id": "Field 1 Right",
+   "parameter": "ph",
+   "raw_label": "BpH",
+   "operator": "=",
+   "raw_value": "6.82",
+   "value": 6.82,
+   "raw_unit": "pH units",
+   "unit": "pH",
+   "value_in_unit": 6.82,
+   "method": "Sikora buffer",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4431630914861506,
+     0.3853459576376123,
+     0.462773525353634,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w69"
+    ],
+    "source_text": "6.82"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.44362108635179925,
+     0.3661297816856235,
+     0.462335644346295,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w58"
+    ],
+    "source_text": "BpH"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.82'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m5",
+   "sample_id": "Field 1 Right",
+   "parameter": "p_available",
+   "raw_label": "PO4-P",
+   "operator": "=",
+   "raw_value": "22",
+   "value": 22.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 22.0,
+   "method": "Bray P1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.511799667820786,
+     0.3853459576376123,
+     0.5230151089754972,
+     0.399659699084712
+    ],
+    "word_ids": [
+     "p1_w70"
+    ],
+    "source_text": "22"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5036171421860204,
+     0.3661297816856235,
+     0.5313682556152344,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w59"
+    ],
+    "source_text": "PO4‐P"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '22'",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label 'PO4-P' but the cited words say 'PO4‐P'",
+     "word_ids": [
+      "p1_w59"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m6",
+   "sample_id": "Field 1 Right",
+   "parameter": "other",
+   "raw_label": "NO3-N",
+   "operator": "=",
+   "raw_value": "BQL",
+   "value": null,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "2M KCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5789398039230192,
+     0.38514986225202974,
+     0.5970460140343868,
+     0.39946360369912937
+    ],
+    "word_ids": [
+     "p1_w71"
+    ],
+    "source_text": "BQL"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.572413049563013,
+     0.3661297816856235,
+     0.6030177877406881,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w60"
+    ],
+    "source_text": "NO3‐N"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "not_a_number",
+     "severity": "warn",
+     "message": "'BQL' is not a number (below detection or not determined)",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label 'NO3-N' but the cited words say 'NO3‐N'",
+     "word_ids": [
+      "p1_w60"
+     ]
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.7
+  },
+  {
+   "id": "m7",
+   "sample_id": "Field 1 Right",
+   "parameter": "other",
+   "raw_label": "NH4-N",
+   "operator": "=",
+   "raw_value": "3.0",
+   "value": 3.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "2M KCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6531796696210148,
+     0.38514986225202974,
+     0.6671823829111426,
+     0.39946360369912937
+    ],
+    "word_ids": [
+     "p1_w72"
+    ],
+    "source_text": "3.0"
+   },
+   "label_evidence": null,
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3.0'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m8",
+   "sample_id": "Field 1 Right",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Ca",
+   "operator": "=",
+   "raw_value": "2841",
+   "value": 2841.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 2841.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.26179912836864744,
+     0.4818175571416718,
+     0.28423001067806974,
+     0.4961312985887714
+    ],
+    "word_ids": [
+     "p1_w105"
+    ],
+    "source_text": "2841"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.26741012419113,
+     0.4626014061223448,
+     0.2786034478081597,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w93"
+    ],
+    "source_text": "Ca"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2841'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m9",
+   "sample_id": "Field 1 Right",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Mg",
+   "operator": "=",
+   "raw_value": "809",
+   "value": 809.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 809.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.324545889189749,
+     0.4816214368234273,
+     0.34136908945411143,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w106"
+    ],
+    "source_text": "809"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3252870193635575,
+     0.4626014061223448,
+     0.3399533358487216,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w94"
+    ],
+    "source_text": "Mg"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '809'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m10",
+   "sample_id": "Field 1 Right",
+   "parameter": "k_exchangeable",
+   "raw_label": "K",
+   "operator": "=",
+   "raw_value": "268",
+   "value": 268.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 268.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.38455188635623816,
+     0.4816214368234273,
+     0.40137504808830493,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w107"
+    ],
+    "source_text": "268"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3896840413411458,
+     0.4626014061223448,
+     0.3954355644457268,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w95"
+    ],
+    "source_text": "K"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '268'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m11",
+   "sample_id": "Field 1 Right",
+   "parameter": "b_available",
+   "raw_label": "B",
+   "operator": "=",
+   "raw_value": "0.3",
+   "value": 0.3,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 0.3,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4460720486111111,
+     0.4816214368234273,
+     0.46007476190123897,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w108"
+    ],
+    "source_text": "0.3"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4495374120847143,
+     0.4626014061223448,
+     0.4555543841737689,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w96"
+    ],
+    "source_text": "B"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.3'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m12",
+   "sample_id": "Field 1 Right",
+   "parameter": "cu_available",
+   "raw_label": "Cu",
+   "operator": "=",
+   "raw_value": "2.5",
+   "value": 2.5,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 2.5,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5104646779069997,
+     0.4816214368234273,
+     0.5244673911971275,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w109"
+    ],
+    "source_text": "2.5"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5112047291765309,
+     0.4626014061223448,
+     0.5229068332248263,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w97"
+    ],
+    "source_text": "Cu"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2.5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m13",
+   "sample_id": "Field 1 Right",
+   "parameter": "fe_available",
+   "raw_label": "Fe",
+   "operator": "=",
+   "raw_value": "35.8",
+   "value": 35.8,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 35.8,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5781909672900883,
+     0.4816214368234273,
+     0.5978014011575719,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w110"
+    ],
+    "source_text": "35.8"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.582726989129577,
+     0.4616209042617698,
+     0.5933120033957742,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w98"
+    ],
+    "source_text": "Fe"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '35.8'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m14",
+   "sample_id": "Field 1 Right",
+   "parameter": "mn_available",
+   "raw_label": "Mn",
+   "operator": "=",
+   "raw_value": "27.0",
+   "value": 27.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 27.0,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6503127126982717,
+     0.4816214368234273,
+     0.6699232621626421,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w111"
+    ],
+    "source_text": "27.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.6525747125799005,
+     0.4616209042617698,
+     0.6678383567116477,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w99"
+    ],
+    "source_text": "Mn"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '27.0'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m15",
+   "sample_id": "Field 1 Right",
+   "parameter": "zn_available",
+   "raw_label": "Zn",
+   "operator": "=",
+   "raw_value": "1.9",
+   "value": 1.9,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 1.9,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7192524611347854,
+     0.4816214368234273,
+     0.7332552514895044,
+     0.49593517827052697
+    ],
+    "word_ids": [
+     "p1_w112"
+    ],
+    "source_text": "1.9"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.7207522922092013,
+     0.4616209042617698,
+     0.7317354606859612,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w100"
+    ],
+    "source_text": "Zn"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1.9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m16",
+   "sample_id": "Field 2",
+   "parameter": "organic_matter",
+   "raw_label": "C",
+   "operator": "=",
+   "raw_value": "2.0",
+   "value": 2.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.0,
+   "method": "Dry combustion",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.2660485469933712,
+     0.4045621335896012,
+     0.280051260283499,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w76"
+    ],
+    "source_text": "2.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2699850063131313,
+     0.3661297816856235,
+     0.27588029341264203,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w55"
+    ],
+    "source_text": "C"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2.0'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m17",
+   "sample_id": "Field 2",
+   "parameter": "total_nitrogen",
+   "raw_label": "N",
+   "operator": "=",
+   "raw_value": "0.14",
+   "value": 0.14,
+   "raw_unit": "%",
+   "unit": "g/kg",
+   "value_in_unit": 1.4000000000000001,
+   "method": "Dry combustion",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.32316882200915403,
+     0.4045621335896012,
+     0.34277929440893307,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w77"
+    ],
+    "source_text": "0.14"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.329074127505524,
+     0.3661297816856235,
+     0.3362192481455177,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w56"
+    ],
+    "source_text": "N"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.14'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m18",
+   "sample_id": "Field 2",
+   "parameter": "ph",
+   "raw_label": "pH",
+   "operator": "=",
+   "raw_value": "6.58",
+   "value": 6.58,
+   "raw_unit": "pH units",
+   "unit": "pH",
+   "value_in_unit": 6.58,
+   "method": "1:1 soil:water",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.383169270525075,
+     0.4045621335896012,
+     0.4027797043925584,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w78"
+    ],
+    "source_text": "6.58"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3866556340997869,
+     0.3661297816856235,
+     0.39935322000522805,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w57"
+    ],
+    "source_text": "pH"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.58'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m19",
+   "sample_id": "Field 2",
+   "parameter": "ph",
+   "raw_label": "BpH",
+   "operator": "=",
+   "raw_value": "6.78",
+   "value": 6.78,
+   "raw_unit": "pH units",
+   "unit": "pH",
+   "value_in_unit": 6.78,
+   "method": "Sikora buffer",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4431697190409959,
+     0.4045621335896012,
+     0.46278015290847935,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w79"
+    ],
+    "source_text": "6.78"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.44362108635179925,
+     0.3661297816856235,
+     0.462335644346295,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w58"
+    ],
+    "source_text": "BpH"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.78'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m20",
+   "sample_id": "Field 2",
+   "parameter": "p_available",
+   "raw_label": "PO4-P",
+   "operator": "=",
+   "raw_value": "13",
+   "value": 13.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 13.0,
+   "method": "Bray P1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5118062953756313,
+     0.4045621335896012,
+     0.5230217365303425,
+     0.418875850104039
+    ],
+    "word_ids": [
+     "p1_w80"
+    ],
+    "source_text": "13"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5036171421860204,
+     0.3661297816856235,
+     0.5313682556152344,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w59"
+    ],
+    "source_text": "PO4‐P"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '13'",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label 'PO4-P' but the cited words say 'PO4‐P'",
+     "word_ids": [
+      "p1_w59"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m21",
+   "sample_id": "Field 2",
+   "parameter": "other",
+   "raw_label": "NO3-N",
+   "operator": "=",
+   "raw_value": "BQL",
+   "value": null,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "2M KCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5789398039230192,
+     0.4035816317290262,
+     0.5970460140343868,
+     0.4178953731761259
+    ],
+    "word_ids": [
+     "p1_w81"
+    ],
+    "source_text": "BQL"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.572413049563013,
+     0.3661297816856235,
+     0.6030177877406881,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w60"
+    ],
+    "source_text": "NO3‐N"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "not_a_number",
+     "severity": "warn",
+     "message": "'BQL' is not a number (below detection or not determined)",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label 'NO3-N' but the cited words say 'NO3‐N'",
+     "word_ids": [
+      "p1_w60"
+     ]
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.7
+  },
+  {
+   "id": "m22",
+   "sample_id": "Field 2",
+   "parameter": "other",
+   "raw_label": "NH4-N",
+   "operator": "=",
+   "raw_value": "2.5",
+   "value": 2.5,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "2M KCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6531796696210148,
+     0.4035816317290262,
+     0.6671823829111426,
+     0.4178953731761259
+    ],
+    "word_ids": [
+     "p1_w82"
+    ],
+    "source_text": "2.5"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.6446952434501263,
+     0.3661297816856235,
+     0.6748684969815341,
+     0.3804435231327231
+    ],
+    "word_ids": [
+     "p1_w61"
+    ],
+    "source_text": "NH4‐N"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2.5'",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label 'NH4-N' but the cited words say 'NH4‐N'",
+     "word_ids": [
+      "p1_w61"
+     ]
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m23",
+   "sample_id": "Field 2",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Ca",
+   "operator": "=",
+   "raw_value": "2540",
+   "value": 2540.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 2540.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.2618056788589015,
+     0.5010337081609988,
+     0.28423663823291506,
+     0.5153474496080984
+    ],
+    "word_ids": [
+     "p1_w116"
+    ],
+    "source_text": "2540"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.26741012419113,
+     0.4626014061223448,
+     0.2786034478081597,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w93"
+    ],
+    "source_text": "Ca"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2540'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m24",
+   "sample_id": "Field 2",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Mg",
+   "operator": "=",
+   "raw_value": "645",
+   "value": 645.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 645.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.324545889189749,
+     0.5000532063004238,
+     0.34136908945411143,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w117"
+    ],
+    "source_text": "645"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3252870193635575,
+     0.4626014061223448,
+     0.3399533358487216,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w94"
+    ],
+    "source_text": "Mg"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '645'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m25",
+   "sample_id": "Field 2",
+   "parameter": "k_exchangeable",
+   "raw_label": "K",
+   "operator": "=",
+   "raw_value": "297",
+   "value": 297.0,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 297.0,
+   "method": "1M ammonium acetate",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.38455188635623816,
+     0.5000532063004238,
+     0.40137504808830493,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w118"
+    ],
+    "source_text": "297"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3896840413411458,
+     0.4626014061223448,
+     0.3954355644457268,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w95"
+    ],
+    "source_text": "K"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '297'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m26",
+   "sample_id": "Field 2",
+   "parameter": "b_available",
+   "raw_label": "B",
+   "operator": "=",
+   "raw_value": "0.2",
+   "value": 0.2,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 0.2,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4460720486111111,
+     0.5000532063004238,
+     0.46007476190123897,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w119"
+    ],
+    "source_text": "0.2"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4495374120847143,
+     0.4626014061223448,
+     0.4555543841737689,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w96"
+    ],
+    "source_text": "B"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.2'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m27",
+   "sample_id": "Field 2",
+   "parameter": "cu_available",
+   "raw_label": "Cu",
+   "operator": "=",
+   "raw_value": "1.9",
+   "value": 1.9,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 1.9,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5104646779069997,
+     0.5000532063004238,
+     0.5244673911971275,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w120"
+    ],
+    "source_text": "1.9"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5112047291765309,
+     0.4626014061223448,
+     0.5229068332248263,
+     0.4769151475694444
+    ],
+    "word_ids": [
+     "p1_w97"
+    ],
+    "source_text": "Cu"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1.9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m28",
+   "sample_id": "Field 2",
+   "parameter": "fe_available",
+   "raw_label": "Fe",
+   "operator": "=",
+   "raw_value": "31.4",
+   "value": 31.4,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 31.4,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5781909672900883,
+     0.5000532063004238,
+     0.5978014011575719,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w121"
+    ],
+    "source_text": "31.4"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.582726989129577,
+     0.4616209042617698,
+     0.5933120033957742,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w98"
+    ],
+    "source_text": "Fe"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '31.4'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m29",
+   "sample_id": "Field 2",
+   "parameter": "mn_available",
+   "raw_label": "Mn",
+   "operator": "=",
+   "raw_value": "16.6",
+   "value": 16.6,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 16.6,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6503127126982717,
+     0.5000532063004238,
+     0.6699232621626421,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w122"
+    ],
+    "source_text": "16.6"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.6525747125799005,
+     0.4616209042617698,
+     0.6678383567116477,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w99"
+    ],
+    "source_text": "Mn"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '16.6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m30",
+   "sample_id": "Field 2",
+   "parameter": "zn_available",
+   "raw_label": "Zn",
+   "operator": "=",
+   "raw_value": "1.3",
+   "value": 1.3,
+   "raw_unit": "ppm (mg nutrient/kg soil)",
+   "unit": "mg/kg",
+   "value_in_unit": 1.3,
+   "method": "DTPA-sorbitol",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7192524611347854,
+     0.5000532063004238,
+     0.7332552514895044,
+     0.5143669477475235
+    ],
+    "word_ids": [
+     "p1_w123"
+    ],
+    "source_text": "1.3"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.7207522922092013,
+     0.4616209042617698,
+     0.7317354606859612,
+     0.4759346457088695
+    ],
+    "word_ids": [
+     "p1_w100"
+    ],
+    "source_text": "Zn"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1.3'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [],
+ "warnings": [
+  "C and N are printed in % with C labelled 'C' (likely total carbon); mapped C to organic_matter per the single-letter label is uncertain—verify whether it is organic carbon. NO3-N and NH4-N mapped to 'other' since no nitrate/ammonium key exists. BpH is a buffer pH, mapped to ph with method 'Sikora buffer'."
+ ]
+}

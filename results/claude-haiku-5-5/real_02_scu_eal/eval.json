@@ -1,0 +1,1007 @@
+{
+ "gold": "real_02_scu_eal",
+ "tags": {
+  "source": "real",
+  "input": "digital",
+  "language": "en",
+  "split": "dev",
+  "status": "Published sample",
+  "url": "https://www.scu.edu.au/media/scu-dep/services/environmental-analysis-laboratory/documents/Example-EAL-Soil-RA-PACK-003-Report.pdf"
+ },
+ "counts": {
+  "gold": 34,
+  "gold_core": 25,
+  "predicted": 53,
+  "matched": 31,
+  "matched_core": 23,
+  "proposed": 48,
+  "proposed_wrong": 21,
+  "needs_review": 5,
+  "advice_leaks": 0,
+  "grounding_checked": 31,
+  "grounding_ok": 31,
+  "metadata_total": 3,
+  "metadata_correct": 3
+ },
+ "metrics": {
+  "precision": 0.5849056603773585,
+  "recall": 0.9117647058823529,
+  "f1": 0.7126436781609194,
+  "recall_core": 0.92,
+  "critical_error_rate": 0.4375,
+  "review_rate": 0.09433962264150944,
+  "grounding_accuracy": 1.0,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m6",
+   "gold_id": "g6",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m7",
+   "gold_id": "g7",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "ph",
+   "iou": 1.0
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "ec",
+   "iou": 1.0
+  },
+  {
+   "id": "m13",
+   "gold_id": "g13",
+   "parameter": "organic_matter",
+   "iou": 1.0
+  },
+  {
+   "id": "m14",
+   "gold_id": "g14",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m15",
+   "gold_id": "g15",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m16",
+   "gold_id": "g16",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m17",
+   "gold_id": "g17",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m18",
+   "gold_id": "g18",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m19",
+   "gold_id": "g19",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m20",
+   "gold_id": "g20",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m21",
+   "gold_id": "g21",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m22",
+   "gold_id": "g22",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m23",
+   "gold_id": "g23",
+   "parameter": "na_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m24",
+   "gold_id": "g24",
+   "parameter": "na_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m25",
+   "gold_id": "g25",
+   "parameter": "na_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m29",
+   "gold_id": "g29",
+   "parameter": "cec",
+   "iou": 1.0
+  },
+  {
+   "id": "m30",
+   "gold_id": "g30",
+   "parameter": "ca_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m31",
+   "gold_id": "g31",
+   "parameter": "mg_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m32",
+   "gold_id": "g32",
+   "parameter": "k_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m33",
+   "gold_id": "g33",
+   "parameter": "na_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m34",
+   "gold_id": "g34",
+   "parameter": "al_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m35",
+   "gold_id": "g35",
+   "parameter": "h_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m39",
+   "gold_id": "g39",
+   "parameter": "fe_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m40",
+   "gold_id": "g40",
+   "parameter": "cu_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m41",
+   "gold_id": "g41",
+   "parameter": "b_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m42",
+   "gold_id": "g42",
+   "parameter": "si_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m44",
+   "gold_id": "g44",
+   "parameter": "total_nitrogen",
+   "iou": 1.0
+  },
+  {
+   "id": "m45",
+   "gold_id": "g45",
+   "parameter": "c_n_ratio",
+   "iou": 1.0
+  }
+ ],
+ "missed": [
+  {
+   "gold_id": "g10",
+   "parameter": "s_available",
+   "raw_value": "1.8",
+   "raw_unit": "mg/kg S",
+   "page": 1,
+   "bbox": [
+    0.6202520803243172,
+    0.4080974008011988,
+    0.6356749975380778,
+    0.41593588786000596
+   ]
+  },
+  {
+   "gold_id": "g37",
+   "parameter": "zn_available",
+   "raw_value": "2.5",
+   "raw_unit": "mg/kg",
+   "page": 1,
+   "bbox": [
+    0.6202520803243172,
+    0.7333943056663821,
+    0.6356749975380778,
+    0.7412327564810347
+   ]
+  },
+  {
+   "gold_id": "g38",
+   "parameter": "mn_available",
+   "raw_value": "1.5",
+   "raw_unit": "mg/kg",
+   "page": 1,
+   "bbox": [
+    0.6202520803243172,
+    0.7451520543766701,
+    0.6356749975380778,
+    0.7529905051913227
+   ]
+  }
+ ],
+ "wrong": [
+  {
+   "id": "m1",
+   "parameter": "ca_exchangeable",
+   "raw_value": "298",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (2.44 cmol+/kg, 1095 kg/ha, 489 mg/kg)"
+  },
+  {
+   "id": "m2",
+   "parameter": "mg_exchangeable",
+   "raw_value": "64",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (0.57 cmol+/kg, 155 kg/ha, 69 mg/kg)"
+  },
+  {
+   "id": "m3",
+   "parameter": "k_exchangeable",
+   "raw_value": "<25",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (<0.12 cmol+/kg, <112 kg/ha, <50 mg/kg)"
+  },
+  {
+   "id": "m4",
+   "parameter": "p_available",
+   "raw_value": "3.3",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (6.3 mg/kg P, 19 mg/kg P, 14 mg/kg P)"
+  },
+  {
+   "id": "m36",
+   "parameter": "mg_k_ratio",
+   "raw_value": "4.3",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m43",
+   "parameter": "organic_carbon",
+   "raw_value": "2.08",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m46",
+   "parameter": "sand",
+   "raw_value": "Sandy Soil",
+   "status": "needs_review",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m49",
+   "parameter": "ca_exchangeable",
+   "raw_value": "770",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (2.44 cmol+/kg, 1095 kg/ha, 489 mg/kg)"
+  },
+  {
+   "id": "m50",
+   "parameter": "mg_exchangeable",
+   "raw_value": "141",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (0.57 cmol+/kg, 155 kg/ha, 69 mg/kg)"
+  },
+  {
+   "id": "m51",
+   "parameter": "k_exchangeable",
+   "raw_value": "102",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (<0.12 cmol+/kg, <112 kg/ha, <50 mg/kg)"
+  },
+  {
+   "id": "m52",
+   "parameter": "na_exchangeable",
+   "raw_value": "<50",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (0.13 cmol+/kg, 69 kg/ha, 31 mg/kg)"
+  },
+  {
+   "id": "m53",
+   "parameter": "s_available",
+   "raw_value": "180",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (1.8 mg/kg S)"
+  },
+  {
+   "id": "m54",
+   "parameter": "p_available",
+   "raw_value": "78",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (6.3 mg/kg P, 19 mg/kg P, 14 mg/kg P)"
+  },
+  {
+   "id": "m56",
+   "parameter": "mn_available",
+   "raw_value": "6.4",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (1.5 mg/kg)"
+  },
+  {
+   "id": "m57",
+   "parameter": "fe_available",
+   "raw_value": "585",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (36 mg/kg)"
+  },
+  {
+   "id": "m58",
+   "parameter": "cu_available",
+   "raw_value": "1.7",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (0.3 mg/kg)"
+  },
+  {
+   "id": "m59",
+   "parameter": "b_available",
+   "raw_value": "2.7",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (0.51 mg/kg)"
+  },
+  {
+   "id": "m60",
+   "parameter": "si_available",
+   "raw_value": "473",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (7.2 mg/kg Si)"
+  },
+  {
+   "id": "m62",
+   "parameter": "mo_available",
+   "raw_value": "<0.2",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m63",
+   "parameter": "co_available",
+   "raw_value": "0.1",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m64",
+   "parameter": "se_available",
+   "raw_value": "0.6",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m72",
+   "parameter": "p_available",
+   "raw_value": "1",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (6.3 mg/kg P, 19 mg/kg P, 14 mg/kg P)"
+  }
+ ],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "K4654/1",
+   "predicted": "K4654/1",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2021-03-19",
+   "predicted": "2021-03-19",
+   "correct": true
+  },
+  {
+   "field": "Native Pasture.sample_id",
+   "gold": "Native Pasture",
+   "predicted": "Native Pasture",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "ca_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "mg_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "k_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "p_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m7",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "ec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.4,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch",
+    "unit_mismatch",
+    "label_value_misaligned",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m15",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "area_based",
+    "area_with_concentration"
+   ]
+  },
+  {
+   "id": "m16",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m17",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.4,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch",
+    "unit_mismatch",
+    "label_value_misaligned",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m18",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "area_based",
+    "area_with_concentration"
+   ]
+  },
+  {
+   "id": "m19",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.7,
+   "rules": [
+    "reread_agrees",
+    "label_value_misaligned",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m20",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.4,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch",
+    "unit_mismatch",
+    "label_value_misaligned",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m21",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "area_based",
+    "area_with_concentration"
+   ]
+  },
+  {
+   "id": "m22",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m23",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.4,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch",
+    "unit_mismatch",
+    "label_value_misaligned",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m24",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "area_based",
+    "area_with_concentration"
+   ]
+  },
+  {
+   "id": "m25",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m29",
+   "parameter": "cec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m30",
+   "parameter": "ca_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m31",
+   "parameter": "mg_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m32",
+   "parameter": "k_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m33",
+   "parameter": "na_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m34",
+   "parameter": "al_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m35",
+   "parameter": "h_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m36",
+   "parameter": "mg_k_ratio",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m39",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m40",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m41",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m42",
+   "parameter": "si_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m43",
+   "parameter": "organic_carbon",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m44",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m45",
+   "parameter": "c_n_ratio",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m46",
+   "parameter": "sand",
+   "correct": false,
+   "status": "needs_review",
+   "confidence": 0.0,
+   "rules": [
+    "unparseable",
+    "missing_unit"
+   ]
+  },
+  {
+   "id": "m49",
+   "parameter": "ca_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m50",
+   "parameter": "mg_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m51",
+   "parameter": "k_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m52",
+   "parameter": "na_exchangeable",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m53",
+   "parameter": "s_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m54",
+   "parameter": "p_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m56",
+   "parameter": "mn_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m57",
+   "parameter": "fe_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "implausible"
+   ]
+  },
+  {
+   "id": "m58",
+   "parameter": "cu_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m59",
+   "parameter": "b_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m60",
+   "parameter": "si_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m62",
+   "parameter": "mo_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m63",
+   "parameter": "co_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m64",
+   "parameter": "se_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m72",
+   "parameter": "p_available",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "missing_unit"
+   ]
+  }
+ ]
+}

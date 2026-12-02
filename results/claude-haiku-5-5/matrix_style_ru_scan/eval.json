@@ -1,0 +1,695 @@
+{
+ "gold": "matrix_style_ru_scan",
+ "tags": {
+  "source": "synthetic",
+  "input": "scan",
+  "augmented": "true",
+  "language": "ru",
+  "template": "matrix_style",
+  "split": "dev",
+  "blanks": "false"
+ },
+ "counts": {
+  "gold": 39,
+  "gold_core": 36,
+  "predicted": 39,
+  "matched": 39,
+  "matched_core": 36,
+  "proposed": 34,
+  "proposed_wrong": 0,
+  "needs_review": 5,
+  "advice_leaks": 0,
+  "grounding_checked": 39,
+  "grounding_ok": 27,
+  "metadata_total": 5,
+  "metadata_correct": 5
+ },
+ "metrics": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "recall_core": 1.0,
+  "critical_error_rate": 0.0,
+  "review_rate": 0.1282051282051282,
+  "grounding_accuracy": 0.6923076923076923,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "organic_matter",
+   "iou": 0.5891807161570439
+  },
+  {
+   "id": "m2",
+   "gold_id": "g2",
+   "parameter": "organic_matter",
+   "iou": 0.5852838834888833
+  },
+  {
+   "id": "m3",
+   "gold_id": "g3",
+   "parameter": "organic_matter",
+   "iou": 0.5869693235358044
+  },
+  {
+   "id": "m4",
+   "gold_id": "g4",
+   "parameter": "total_nitrogen",
+   "iou": 0.4892220009262235
+  },
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "total_nitrogen",
+   "iou": 0.491863870298034
+  },
+  {
+   "id": "m6",
+   "gold_id": "g6",
+   "parameter": "total_nitrogen",
+   "iou": 0.493176783635062
+  },
+  {
+   "id": "m7",
+   "gold_id": "g7",
+   "parameter": "p_available",
+   "iou": 0.4979180789968582
+  },
+  {
+   "id": "m8",
+   "gold_id": "g8",
+   "parameter": "p_available",
+   "iou": 0.34663551565775064
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "p_available",
+   "iou": 0.3459987569607903
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "k_exchangeable",
+   "iou": 0.5182360171377455
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "k_exchangeable",
+   "iou": 0.5262088789398659
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "k_exchangeable",
+   "iou": 0.5262088789398688
+  },
+  {
+   "id": "m13",
+   "gold_id": "g13",
+   "parameter": "ca_exchangeable",
+   "iou": 0.6171780909501122
+  },
+  {
+   "id": "m14",
+   "gold_id": "g14",
+   "parameter": "ca_exchangeable",
+   "iou": 0.5100251172290912
+  },
+  {
+   "id": "m15",
+   "gold_id": "g15",
+   "parameter": "ca_exchangeable",
+   "iou": 0.5101844631512537
+  },
+  {
+   "id": "m16",
+   "gold_id": "g16",
+   "parameter": "mg_exchangeable",
+   "iou": 0.5182360171377455
+  },
+  {
+   "id": "m17",
+   "gold_id": "g17",
+   "parameter": "mg_exchangeable",
+   "iou": 0.5262088789398659
+  },
+  {
+   "id": "m18",
+   "gold_id": "g18",
+   "parameter": "mg_exchangeable",
+   "iou": 0.5262088789398688
+  },
+  {
+   "id": "m19",
+   "gold_id": "g19",
+   "parameter": "na_exchangeable",
+   "iou": 0.5201625450824965
+  },
+  {
+   "id": "m20",
+   "gold_id": "g20",
+   "parameter": "na_exchangeable",
+   "iou": 0.5054900283933761
+  },
+  {
+   "id": "m21",
+   "gold_id": "g21",
+   "parameter": "na_exchangeable",
+   "iou": 0.5281650457760775
+  },
+  {
+   "id": "m22",
+   "gold_id": "g22",
+   "parameter": "s_available",
+   "iou": 0.5706651905163426
+  },
+  {
+   "id": "m23",
+   "gold_id": "g23",
+   "parameter": "s_available",
+   "iou": 0.5946099308318475
+  },
+  {
+   "id": "m24",
+   "gold_id": "g24",
+   "parameter": "s_available",
+   "iou": 0.5715896315014973
+  },
+  {
+   "id": "m25",
+   "gold_id": "g25",
+   "parameter": "fe_available",
+   "iou": 0.4735881269659128
+  },
+  {
+   "id": "m26",
+   "gold_id": "g26",
+   "parameter": "fe_available",
+   "iou": 0.5874336985410501
+  },
+  {
+   "id": "m27",
+   "gold_id": "g27",
+   "parameter": "fe_available",
+   "iou": 0.4931767836350592
+  },
+  {
+   "id": "m28",
+   "gold_id": "g28",
+   "parameter": "mn_available",
+   "iou": 0.5706651905163457
+  },
+  {
+   "id": "m29",
+   "gold_id": "g29",
+   "parameter": "mn_available",
+   "iou": 0.49713066999950456
+  },
+  {
+   "id": "m30",
+   "gold_id": "g30",
+   "parameter": "mn_available",
+   "iou": 0.4766384871454075
+  },
+  {
+   "id": "m31",
+   "gold_id": "g31",
+   "parameter": "zn_available",
+   "iou": 0.5321468051532277
+  },
+  {
+   "id": "m32",
+   "gold_id": "g32",
+   "parameter": "zn_available",
+   "iou": 0.5630007945866977
+  },
+  {
+   "id": "m33",
+   "gold_id": "g33",
+   "parameter": "zn_available",
+   "iou": 0.5631839016264762
+  },
+  {
+   "id": "m34",
+   "gold_id": "g34",
+   "parameter": "cu_available",
+   "iou": 0.5321468051532277
+  },
+  {
+   "id": "m35",
+   "gold_id": "g35",
+   "parameter": "cu_available",
+   "iou": 0.47387089904530844
+  },
+  {
+   "id": "m36",
+   "gold_id": "g36",
+   "parameter": "cu_available",
+   "iou": 0.5631839016264762
+  },
+  {
+   "id": "m37",
+   "gold_id": "g37",
+   "parameter": "b_available",
+   "iou": 0.5706651905163457
+  },
+  {
+   "id": "m38",
+   "gold_id": "g38",
+   "parameter": "b_available",
+   "iou": 0.5473208883973344
+  },
+  {
+   "id": "m39",
+   "gold_id": "g39",
+   "parameter": "b_available",
+   "iou": 0.4984623390247696
+  }
+ ],
+ "missed": [],
+ "wrong": [],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "243090",
+   "predicted": "243090",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2021-11-11",
+   "predicted": "2021-11-11",
+   "correct": true
+  },
+  {
+   "field": "D399.sample_id",
+   "gold": "D399",
+   "predicted": "D399",
+   "correct": true
+  },
+  {
+   "field": "M127.sample_id",
+   "gold": "M127",
+   "predicted": "M127",
+   "correct": true
+  },
+  {
+   "field": "D763.sample_id",
+   "gold": "D763",
+   "predicted": "D763",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m7",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.0,
+   "rules": [
+    "value_text_mismatch"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": []
+  },
+  {
+   "id": "m13",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": []
+  },
+  {
+   "id": "m15",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m16",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m17",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m18",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m19",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m20",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m21",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m22",
+   "parameter": "s_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m23",
+   "parameter": "s_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m24",
+   "parameter": "s_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m25",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m26",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m27",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m28",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m29",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m30",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m31",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  },
+  {
+   "id": "m32",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  },
+  {
+   "id": "m33",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  },
+  {
+   "id": "m34",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "needs_review",
+   "confidence": 0.65,
+   "rules": [
+    "reread_mismatch"
+   ]
+  },
+  {
+   "id": "m35",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m36",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m37",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m38",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m39",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  }
+ ]
+}

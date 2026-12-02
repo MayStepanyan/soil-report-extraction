@@ -1,0 +1,14 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "gold",
+  "model": "hand"
+ },
+ "report_id": null,
+ "report_date": null,
+ "languages": [],
+ "samples": [],
+ "measurements": [],
+ "lab_interpretation": [],
+ "warnings": []
+}

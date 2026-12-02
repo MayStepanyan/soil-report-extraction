@@ -1,0 +1,1297 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "read_locate",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:24:15.648632Z"
+ },
+ "lab_name": {
+  "raw": "Agricultural Analytical Services Laboratory, The Pennsylvania State University",
+  "value": "Agricultural Analytical Services Laboratory, The Pennsylvania State University",
+  "evidence": null
+ },
+ "report_id": {
+  "raw": "S01-19627",
+  "value": "S01-19627",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.09274558771669475,
+    0.21358711550934145,
+    0.15725441228330525,
+    0.2261666577271741
+   ],
+   "word_ids": [
+    "p1_w40"
+   ],
+   "source_text": "S01-19627"
+  }
+ },
+ "report_date": {
+  "raw": "06/11/2014",
+  "value": "2014-06-11",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.007352941176470588,
+    0.21358711550934145,
+    0.07440588832680696,
+    0.2261666577271741
+   ],
+   "word_ids": [
+    "p1_w39"
+   ],
+   "source_text": "06/11/2014"
+  }
+ },
+ "languages": [
+  "en"
+ ],
+ "samples": [
+  {
+   "sample_id": "S01-19627",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.09274558771669475,
+     0.21358711550934145,
+     0.15725441228330525,
+     0.2261666577271741
+    ],
+    "word_ids": [
+     "p1_w40"
+    ],
+    "source_text": "S01-19627"
+   },
+   "depth_cm": null,
+   "sampling_date": null,
+   "field_or_plot": null
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "S01-19627",
+   "parameter": "ph",
+   "raw_label": "Soil pH",
+   "operator": "=",
+   "raw_value": "7.0",
+   "value": 7.0,
+   "raw_unit": null,
+   "unit": "pH",
+   "value_in_unit": 7.0,
+   "method": "1:1 soil:water pH",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.018333333769654916,
+     0.881530453460385,
+     0.03877446230720071,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w212"
+    ],
+    "source_text": "7.0"
+   },
+   "label_evidence": null,
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '7.0'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m2",
+   "sample_id": "S01-19627",
+   "parameter": "p_available",
+   "raw_label": "P lb/A",
+   "operator": "=",
+   "raw_value": "70",
+   "value": 70.0,
+   "raw_unit": "lb/A",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Mehlich 3 (ICP)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0825497496361826,
+     0.881530453460385,
+     0.09897142298081342,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w213"
+    ],
+    "source_text": "70"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06539215761072495,
+     0.8533257378472222,
+     0.11437065772760928,
+     0.8692477447818024
+    ],
+    "word_ids": [
+     "p1_w185",
+     "p1_w186"
+    ],
+    "source_text": "2P lb/A"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.08439742817598231,
+     0.8552425654247554,
+     0.11437065772760928,
+     0.8692477447818024
+    ],
+    "word_ids": [
+     "p1_w186"
+    ],
+    "source_text": "lb/A"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '70'",
+     "word_ids": []
+    },
+    {
+     "rule": "area_based",
+     "severity": "info",
+     "message": "area-based value in lb/A; not converted (needs bulk density and depth)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m3",
+   "sample_id": "S01-19627",
+   "parameter": "p_available",
+   "raw_label": "Phosphate (P2O5)",
+   "operator": "=",
+   "raw_value": "160",
+   "value": 160.0,
+   "raw_unit": "lb/A",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "P2O5",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.2944092798714686,
+     0.2157352921230341,
+     0.30841451702695905
+    ],
+    "word_ids": [
+     "p1_w59"
+    ],
+    "source_text": "160"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.2946366204155816,
+     0.15937362621033113,
+     0.30996971901017006
+    ],
+    "word_ids": [
+     "p1_w57",
+     "p1_w58"
+    ],
+    "source_text": "Phosphate (P2O5)"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2837255889294194,
+     0.2946369286739465,
+     0.3136742535759421,
+     0.30864216582943693
+    ],
+    "word_ids": [
+     "p1_w60"
+    ],
+    "source_text": "lb/A"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '160'",
+     "word_ids": []
+    },
+    {
+     "rule": "area_based",
+     "severity": "info",
+     "message": "area-based value in lb/A; not converted (needs bulk density and depth)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m4",
+   "sample_id": "S01-19627",
+   "parameter": "k_exchangeable",
+   "raw_label": "Potash (K2O)",
+   "operator": "=",
+   "raw_value": "240",
+   "value": 240.0,
+   "raw_unit": "lb/A",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "K2O",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.3133486738108625,
+     0.2157352921230341,
+     0.3273538917002052
+    ],
+    "word_ids": [
+     "p1_w63"
+    ],
+    "source_text": "240"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.016372493669098497,
+     0.3135759372903843,
+     0.15565071853936888,
+     0.3289090936834162
+    ],
+    "word_ids": [
+     "p1_w61",
+     "p1_w62"
+    ],
+    "source_text": "Potash (K2O)"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.28460808049619585,
+     0.3135762455487492,
+     0.31455674514271853,
+     0.32758146343809186
+    ],
+    "word_ids": [
+     "p1_w64"
+    ],
+    "source_text": "lb/A"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '240'",
+     "word_ids": []
+    },
+    {
+     "rule": "area_based",
+     "severity": "info",
+     "message": "area-based value in lb/A; not converted (needs bulk density and depth)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m5",
+   "sample_id": "S01-19627",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Magnesium (MgO)",
+   "operator": "=",
+   "raw_value": "332",
+   "value": 332.0,
+   "raw_unit": "lb/A",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "MgO",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.3322880677502565,
+     0.2157352921230341,
+     0.3462932856395991
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "332"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.3325154082943695,
+     0.1616428848964716,
+     0.3465206261837121
+    ],
+    "word_ids": [
+     "p1_w65",
+     "p1_w66"
+    ],
+    "source_text": "Magnesium (MgO)"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.28460808049619585,
+     0.3325155624235519,
+     0.31455674514271853,
+     0.34652078031289457
+    ],
+    "word_ids": [
+     "p1_w68"
+    ],
+    "source_text": "lb/A"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '332'",
+     "word_ids": []
+    },
+    {
+     "rule": "area_based",
+     "severity": "info",
+     "message": "area-based value in lb/A; not converted (needs bulk density and depth)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m6",
+   "sample_id": "S01-19627",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Calcium (CaO)",
+   "operator": "=",
+   "raw_value": "4448",
+   "value": 4448.0,
+   "raw_unit": "lb/A",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "CaO",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.35122750022194604,
+     0.2238724403132021,
+     0.36523271811128866
+    ],
+    "word_ids": [
+     "p1_w71"
+    ],
+    "source_text": "4448"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.3514544939753985,
+     0.15800205554837496,
+     0.36545998159081045
+    ],
+    "word_ids": [
+     "p1_w69",
+     "p1_w70"
+    ],
+    "source_text": "Calcium (CaO)"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.28460808049619585,
+     0.35145522608901514,
+     0.31455674514271853,
+     0.3654604439783578
+    ],
+    "word_ids": [
+     "p1_w72"
+    ],
+    "source_text": "lb/A"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '4448'",
+     "word_ids": []
+    },
+    {
+     "rule": "area_based",
+     "severity": "info",
+     "message": "area-based value in lb/A; not converted (needs bulk density and depth)",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m7",
+   "sample_id": "S01-19627",
+   "parameter": "other",
+   "raw_label": "Acidity",
+   "operator": "=",
+   "raw_value": "0.0",
+   "value": 0.0,
+   "raw_unit": "meq/100g",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Mehlich Buffer pH",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.1523541219873366,
+     0.881530453460385,
+     0.17279525208317376,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w214"
+    ],
+    "source_text": "0.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.13225490595001022,
+     0.8646893742108586,
+     0.18799364177230138,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w187"
+    ],
+    "source_text": "3Acidity"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30974900488759954,
+     0.8512386745876737,
+     0.37999897377163755,
+     0.8638181590070628
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "(meq/100g)"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.0'",
+     "word_ids": []
+    },
+    {
+     "rule": "other_parameter",
+     "severity": "info",
+     "message": "not in the field list; kept, not scored",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m8",
+   "sample_id": "S01-19627",
+   "parameter": "k_exchangeable",
+   "raw_label": "K",
+   "operator": "=",
+   "raw_value": "0.3",
+   "value": 0.3,
+   "raw_unit": "meq/100g",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Mehlich 3 (ICP)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.21284415051828023,
+     0.881530453460385,
+     0.23328526814778647,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w215"
+    ],
+    "source_text": "0.3"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2150980382183798,
+     0.8646893742108586,
+     0.23273784662383834,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w189"
+    ],
+    "source_text": "2K"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30974900488759954,
+     0.8512386745876737,
+     0.37999897377163755,
+     0.8638181590070628
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "(meq/100g)"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.3'",
+     "word_ids": []
+    },
+    {
+     "rule": "unit_mismatch",
+     "severity": "warn",
+     "message": "unit 'meq/100g' cannot be converted to mg/kg by a pure unit change",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m9",
+   "sample_id": "S01-19627",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Mg",
+   "operator": "=",
+   "raw_value": "0.8",
+   "value": 0.8,
+   "raw_unit": "meq/100g",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Mehlich 3 (ICP)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.27166743060342624,
+     0.881530453460385,
+     0.2921085482329325,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w216"
+    ],
+    "source_text": "0.8"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2716666576909084,
+     0.8646893742108586,
+     0.3002482395546109,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w191"
+    ],
+    "source_text": "2Mg"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30974900488759954,
+     0.8512386745876737,
+     0.37999897377163755,
+     0.8638181590070628
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "(meq/100g)"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.8'",
+     "word_ids": []
+    },
+    {
+     "rule": "unit_mismatch",
+     "severity": "warn",
+     "message": "unit 'meq/100g' cannot be converted to mg/kg by a pure unit change",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m10",
+   "sample_id": "S01-19627",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Ca",
+   "operator": "=",
+   "raw_value": "8.0",
+   "value": 8.0,
+   "raw_unit": "meq/100g",
+   "unit": null,
+   "value_in_unit": null,
+   "method": "Mehlich 3 (ICP)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.33205919951395274,
+     0.881530453460385,
+     0.3525003171434589,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w217"
+    ],
+    "source_text": "8.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.33235293120340587,
+     0.8646893742108586,
+     0.35730142531052134,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w193"
+    ],
+    "source_text": "2Ca"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30974900488759954,
+     0.8512386745876737,
+     0.37999897377163755,
+     0.8638181590070628
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "(meq/100g)"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '8.0'",
+     "word_ids": []
+    },
+    {
+     "rule": "unit_mismatch",
+     "severity": "warn",
+     "message": "unit 'meq/100g' cannot be converted to mg/kg by a pure unit change",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m11",
+   "sample_id": "S01-19627",
+   "parameter": "cec",
+   "raw_label": "CEC",
+   "operator": "=",
+   "raw_value": "9.1",
+   "value": 9.1,
+   "raw_unit": "meq/100g",
+   "unit": "cmol(+)/kg",
+   "value_in_unit": 9.1,
+   "method": "Summation of Cations",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3942159266253702,
+     0.881530453460385,
+     0.41465704425487643,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w218"
+    ],
+    "source_text": "9.1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3871568667343239,
+     0.8645378652245107,
+     0.42662457235498363,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w194"
+    ],
+    "source_text": "4CEC"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30974900488759954,
+     0.8512386745876737,
+     0.37999897377163755,
+     0.8638181590070628
+    ],
+    "word_ids": [
+     "p1_w192"
+    ],
+    "source_text": "(meq/100g)"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '9.1'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m12",
+   "sample_id": "S01-19627",
+   "parameter": "k_saturation",
+   "raw_label": "% Saturation of the CEC K",
+   "operator": "=",
+   "raw_value": "2.8",
+   "value": 2.8,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.8,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45460769553589664,
+     0.881530453460385,
+     0.47504883809806475,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w219"
+    ],
+    "source_text": "2.8"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4444122314453125,
+     0.8525261927132655,
+     0.5457519830441943,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w195",
+     "p1_w196",
+     "p1_w197",
+     "p1_w198",
+     "p1_w199"
+    ],
+    "source_text": "% K Saturation Mg of"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '2.8'",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label '% Saturation of the CEC K' but the cited words say '% K Saturation Mg of'",
+     "word_ids": [
+      "p1_w195",
+      "p1_w196",
+      "p1_w197",
+      "p1_w198",
+      "p1_w199"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m13",
+   "sample_id": "S01-19627",
+   "parameter": "mg_saturation",
+   "raw_label": "% Saturation of the CEC Mg",
+   "operator": "=",
+   "raw_value": "9.2",
+   "value": 9.2,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 9.2,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5167644725126379,
+     0.881530453460385,
+     0.5372056150748059,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w220"
+    ],
+    "source_text": "9.2"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4444122314453125,
+     0.8525261927132655,
+     0.6038666270137613,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w195",
+     "p1_w196",
+     "p1_w197",
+     "p1_w198",
+     "p1_w199",
+     "p1_w200",
+     "p1_w201"
+    ],
+    "source_text": "% K Saturation Mg of the CEC"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '9.2'",
+     "word_ids": []
+    },
+    {
+     "rule": "label_text_mismatch",
+     "severity": "warn",
+     "message": "label '% Saturation of the CEC Mg' but the cited words say '% K Saturation Mg of the CEC'",
+     "word_ids": [
+      "p1_w195",
+      "p1_w196",
+      "p1_w197",
+      "p1_w198",
+      "p1_w199",
+      "p1_w200",
+      "p1_w201"
+     ]
+    }
+   ],
+   "status": "proposed",
+   "confidence": 0.85
+  },
+  {
+   "id": "m14",
+   "sample_id": "S01-19627",
+   "parameter": "ca_saturation",
+   "raw_label": "% Saturation of the CEC Ca",
+   "operator": "=",
+   "raw_value": "88.0",
+   "value": 88.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 88.0,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5747052859636693,
+     0.881530453460385,
+     0.6033818363364226,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w221"
+    ],
+    "source_text": "88.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5334990258310356,
+     0.8525261927132655,
+     0.6038666270137613,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w199",
+     "p1_w200",
+     "p1_w201",
+     "p1_w202"
+    ],
+    "source_text": "of the CEC Ca"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '88.0'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [
+  {
+   "id": "i1",
+   "kind": "recommendation",
+   "sample_id": "S01-19627",
+   "related_measurement_id": "m3",
+   "text": "Phosphate (P2O5): 100 lb/A",
+   "crop": "Apples-Maintain",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0032352996028326697,
+     0.48309091124871767,
+     0.2685843075022978,
+     0.5021418176516138
+    ],
+    "word_ids": [
+     "p1_w81",
+     "p1_w82",
+     "p1_w83",
+     "p1_w84"
+    ],
+    "source_text": "Phosphate (P2O5): 100 lb/A"
+   }
+  },
+  {
+   "id": "i2",
+   "kind": "recommendation",
+   "sample_id": "S01-19627",
+   "related_measurement_id": "m4",
+   "text": "Potash (K2O): 80 lb/A",
+   "crop": "Apples-Maintain",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0032352996028326697,
+     0.5234697129991319,
+     0.2587745267581316,
+     0.5425206194020281
+    ],
+    "word_ids": [
+     "p1_w85",
+     "p1_w86",
+     "p1_w87",
+     "p1_w88"
+    ],
+    "source_text": "Potash (K2O): 80 lb/A"
+   }
+  },
+  {
+   "id": "i3",
+   "kind": "recommendation",
+   "sample_id": "S01-19627",
+   "related_measurement_id": null,
+   "text": "Limestone: NONE",
+   "crop": "Apples-Maintain",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0032352996028326697,
+     0.4146818295873777,
+     0.25363530676349316,
+     0.4316818160240096
+    ],
+    "word_ids": [
+     "p1_w76",
+     "p1_w77"
+    ],
+    "source_text": "Limestone: NONE"
+   }
+  },
+  {
+   "id": "i4",
+   "kind": "recommendation",
+   "sample_id": "S01-19627",
+   "related_measurement_id": "m5",
+   "text": "Magnesium (Mg): NONE",
+   "crop": "Apples-Maintain",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0032352996028326697,
+     0.4474848737620344,
+     0.25363530676349316,
+     0.46448486019866636
+    ],
+    "word_ids": [
+     "p1_w78",
+     "p1_w79",
+     "p1_w80"
+    ],
+    "source_text": "Magnesium (Mg): NONE"
+   }
+  },
+  {
+   "id": "i5",
+   "kind": "note",
+   "sample_id": "S01-19627",
+   "related_measurement_id": null,
+   "text": "Nitrogen should be applied based on leaf analysis and shoot growth. In absence of a current season's leaf analysis, shoot growth on bearing trees should be 12 to 18 inches. Another general guideline is to apply 0.02 lb of actual N per tree per year of tree age. If following this guideline, do not exceed 0.30 lb of actual N per tree per year. If terminal growth was excessive, fruit color was inadequate or major renovative pruning was performed, a reduction in the rate of N application is in order.",
+   "crop": "Apples-Maintain",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0016666666355008393,
+     0.6075155855429293,
+     0.8696663052428002,
+     0.6972780323991872
+    ],
+    "word_ids": [
+     "p1_w90",
+     "p1_w91",
+     "p1_w92",
+     "p1_w93",
+     "p1_w94",
+     "p1_w95",
+     "p1_w96",
+     "p1_w97",
+     "p1_w98",
+     "p1_w99",
+     "p1_w100",
+     "p1_w101",
+     "p1_w102",
+     "p1_w103",
+     "p1_w104",
+     "p1_w105",
+     "p1_w106",
+     "p1_w107",
+     "p1_w108",
+     "p1_w109",
+     "p1_w110",
+     "p1_w111",
+     "p1_w112",
+     "p1_w113",
+     "p1_w114",
+     "p1_w115",
+     "p1_w116",
+     "p1_w117",
+     "p1_w118",
+     "p1_w119",
+     "p1_w120",
+     "p1_w121",
+     "p1_w122",
+     "p1_w123",
+     "p1_w124",
+     "p1_w125",
+     "p1_w126",
+     "p1_w127",
+     "p1_w128",
+     "p1_w129",
+     "p1_w130",
+     "p1_w131",
+     "p1_w132",
+     "p1_w133",
+     "p1_w134",
+     "p1_w135",
+     "p1_w136",
+     "p1_w137",
+     "p1_w138",
+     "p1_w139",
+     "p1_w140",
+     "p1_w141",
+     "p1_w142",
+     "p1_w143",
+     "p1_w144",
+     "p1_w145",
+     "p1_w146",
+     "p1_w147",
+     "p1_w148",
+     "p1_w149",
+     "p1_w150",
+     "p1_w151",
+     "p1_w152",
+     "p1_w153",
+     "p1_w154",
+     "p1_w155",
+     "p1_w156",
+     "p1_w157",
+     "p1_w158",
+     "p1_w159",
+     "p1_w160",
+     "p1_w161",
+     "p1_w162",
+     "p1_w163",
+     "p1_w164",
+     "p1_w165",
+     "p1_w166",
+     "p1_w167",
+     "p1_w168",
+     "p1_w169",
+     "p1_w170",
+     "p1_w171",
+     "p1_w172",
+     "p1_w173",
+     "p1_w174",
+     "p1_w175",
+     "p1_w176",
+     "p1_w177",
+     "p1_w178",
+     "p1_w179"
+    ],
+    "source_text": "Nitrogen should be applied based on leaf analysis and shoot growth. In absence of a current season's leaf analysis, shoot growth on bearing trees should be 12 to 18 inches. Another general guideline is to apply 0.02 lb of actual N per tree per year of tree age. If following this guideline, do not exceed 0.30 lb of actual N per tree per year. If terminal growth was excessive, fruit color was inadequate or major renovative pruning was performed, a reduction in the rate of N application is in order."
+   }
+  },
+  {
+   "id": "i6",
+   "kind": "note",
+   "sample_id": null,
+   "related_measurement_id": null,
+   "text": "TIME OF APPLICATION: lime and fertilizer materials, except for N, may be applied anytime during the year. Apply N four to six weeks before bloom. Additions of manganese, zinc, or copper may be applied as dormant sprays and boron sprays may be applied during bloom or petal fall or after the fruit has been harvested but while the leaves are still active.",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i7",
+   "kind": "note",
+   "sample_id": null,
+   "related_measurement_id": null,
+   "text": "If soil test is for a pre plant situation, the pH should be adjusted to a minimum of 18 inches. This means it will be necessary to take a soil sample at the 8 to 12 inch depth and one at the 12 to 18 inch depth.",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i8",
+   "kind": "note",
+   "sample_id": null,
+   "related_measurement_id": null,
+   "text": "To obtain the maximum benefit from a soil testing program in your orchard, it is best to take soil and leaf analysis from the same block during the same year. The comparison of both results will give the best picture of nutritional status of your orchard. Contact your local county Extension office for information on the proper method and timing of leaf analysis.",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  },
+  {
+   "id": "i9",
+   "kind": "note",
+   "sample_id": null,
+   "related_measurement_id": null,
+   "text": "Soil nutrient levels exceeding crop needs can be as bad as deficient levels. High soil nutrient levels not only might represent an economic loss, but they may also result in crop, animal or environmental problems. Very high P levels (above about 310 lbs P2O5/acre or 140 lbs P/acre) in the soil may lead to nutrient deficiencies, especially of iron and zinc. If K, Mg and/or Ca levels are high, serious nutrient imbalances can occur. When K levels are above about 5% saturation; Mg levels 15%; and Ca levels 80%, soil nutrition is beginning to get out of the optimum range. Use best management practices to avoid increasing nutrient levels that exceed crop needs.",
+   "crop": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "word_ids": [],
+    "source_text": ""
+   }
+  }
+ ],
+ "warnings": [
+  "page 1: Page 1 of 2. Lab results row shows Organic Matter, Nitrate-N and Soluble salts columns with no values printed. Sample label 'Tree Fruit-1' printed vertically. Soil nutrient level bar chart values extracted as measurements; ratings shown only graphically (no text ratings).",
+  "page 2: Page 2 contains only general interpretive text (application timing, pre-plant sampling, soil/leaf analysis advice, nutrient level guidance). No sample results, sample codes, or dates are printed on this page.",
+  "interpretation i6 has no location",
+  "interpretation i7 has no location",
+  "interpretation i8 has no location",
+  "interpretation i9 has no location"
+ ]
+}

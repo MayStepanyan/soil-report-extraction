@@ -1,0 +1,191 @@
+{
+ "name": "real_01_penn_state",
+ "source": "parsed_examples/01_penn_state_tree_fruit_US_en.pdf",
+ "url": "https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/tree-fruits/forms/sample-soil-test-report-for-tree-fruits",
+ "status": "Published sample",
+ "language": "en",
+ "split": "dev",
+ "note": "pH is printed twice (nutrient levels and laboratory results); gold keeps it once. The lb/A nutrient levels are oxides (P2O5, K2O, MgO, CaO) per acre; the laboratory results give P in lb/A and cations in meq/100g. No lab name is printed in the text layer. Per-area (lb/A) values are kept with basis calculated.",
+ "report_id": {
+  "raw": "S01-19627",
+  "page": 1
+ },
+ "report_date": {
+  "raw": "06/11/2014",
+  "page": 1,
+  "value": "2014-06-11"
+ },
+ "samples": [
+  {
+   "id": "S1"
+  }
+ ],
+ "values": [
+  [
+   "S1",
+   "ph",
+   "Soil pH",
+   "7.0",
+   null,
+   1,
+   {
+    "method": "1:1 soil:water"
+   }
+  ],
+  [
+   "S1",
+   "p_available",
+   "Phosphate (P2O5)",
+   "160",
+   "lb/A",
+   1,
+   {
+    "form": "P2O5",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "k_exchangeable",
+   "Potash (K2O)",
+   "240",
+   "lb/A",
+   1,
+   {
+    "form": "K2O",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "mg_exchangeable",
+   "Magnesium (MgO)",
+   "332",
+   "lb/A",
+   1,
+   {
+    "form": "MgO",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "ca_exchangeable",
+   "Calcium (CaO)",
+   "4448",
+   "lb/A",
+   1,
+   {
+    "form": "CaO",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "p_available",
+   "P lb/A",
+   "70",
+   "lb/A",
+   1,
+   {
+    "col": "2P",
+    "method": "Mehlich 3",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "S1",
+   "other",
+   "Acidity",
+   "0.0",
+   "meq/100g",
+   1,
+   {
+    "col": "3Acidity",
+    "method": "Mehlich buffer pH"
+   }
+  ],
+  [
+   "S1",
+   "k_exchangeable",
+   "K",
+   "0.3",
+   "meq/100g",
+   1,
+   {
+    "col": "2K",
+    "method": "Mehlich 3"
+   }
+  ],
+  [
+   "S1",
+   "mg_exchangeable",
+   "Mg",
+   "0.8",
+   "meq/100g",
+   1,
+   {
+    "col": "2Mg",
+    "method": "Mehlich 3"
+   }
+  ],
+  [
+   "S1",
+   "ca_exchangeable",
+   "Ca",
+   "8.0",
+   "meq/100g",
+   1,
+   {
+    "col": "2Ca",
+    "method": "Mehlich 3"
+   }
+  ],
+  [
+   "S1",
+   "cec",
+   "CEC",
+   "9.1",
+   "meq/100g",
+   1,
+   {
+    "col": "4CEC",
+    "basis": "calculated",
+    "method": "summation of cations"
+   }
+  ],
+  [
+   "S1",
+   "k_saturation",
+   "% Saturation of the CEC K",
+   "2.8",
+   "%",
+   1,
+   {
+    "x": 0.465
+   }
+  ],
+  [
+   "S1",
+   "mg_saturation",
+   "% Saturation of the CEC Mg",
+   "9.2",
+   "%",
+   1,
+   {
+    "x": 0.527
+   }
+  ],
+  [
+   "S1",
+   "ca_saturation",
+   "% Saturation of the CEC Ca",
+   "88.0",
+   "%",
+   1,
+   {
+    "x": 0.589
+   }
+  ]
+ ]
+}

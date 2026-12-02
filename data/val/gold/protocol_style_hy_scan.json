@@ -1,0 +1,456 @@
+{
+ "run": {
+  "schema_version": "0.1",
+  "approach": "gold",
+  "model": "formfill"
+ },
+ "report_id": {
+  "raw": "263/46",
+  "value": "263/46",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.6178825622775801,
+    0.17563659226658285,
+    0.6723309608540926,
+    0.18968877711411505
+   ],
+   "word_ids": [],
+   "source_text": "263/46"
+  }
+ },
+ "report_date": {
+  "raw": "17.11.2022",
+  "value": "2022-11-17",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.5728202846975089,
+    0.19129204652624962,
+    0.6413256227758007,
+    0.20210625589437284
+   ],
+   "word_ids": [],
+   "source_text": "17.11.2022"
+  }
+ },
+ "languages": [],
+ "samples": [
+  {
+   "sample_id": "S04701",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.08919039145907473,
+     0.3031122288588494,
+     0.1363879003558719,
+     0.31389500157183275
+    ],
+    "word_ids": [],
+    "source_text": "S04701"
+   },
+   "sampling_date": {
+    "raw": "19.10.2022",
+    "value": "2022-10-19",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.38678825622775803,
+      0.3031122288588494,
+      0.4552935943060498,
+      0.31389500157183275
+     ],
+     "word_ids": [],
+     "source_text": "19.10.2022"
+    }
+   },
+   "field_or_plot": {
+    "raw": "Բյուրեղավան",
+    "value": "Բյուրեղավան",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.40778469750889684,
+      0.24696636277900033,
+      0.5061387900355871,
+      0.25822068531908204
+     ],
+     "word_ids": [],
+     "source_text": "Բյուրեղավան"
+    }
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "g1",
+   "sample_id": "S04701",
+   "parameter": "organic_matter",
+   "raw_label": "p1.results.organic_matter",
+   "operator": "=",
+   "raw_value": "2.67",
+   "value": 2.67,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.67,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.3662684690348947,
+     0.7980871886120996,
+     0.37544797233574345
+    ],
+    "word_ids": [],
+    "source_text": "2.67"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g2",
+   "sample_id": "S04701",
+   "parameter": "total_nitrogen",
+   "raw_label": "p1.results.total_n",
+   "operator": "=",
+   "raw_value": "1.17",
+   "value": 1.17,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 1.17,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.3812951901917636,
+     0.7980871886120996,
+     0.3904746934926124
+    ],
+    "word_ids": [],
+    "source_text": "1.17"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g3",
+   "sample_id": "S04701",
+   "parameter": "p_available",
+   "raw_label": "p1.results.p_avail",
+   "operator": "=",
+   "raw_value": "83",
+   "value": 83.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 83.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.3962904746934926,
+     0.7883896797153025,
+     0.40546997799434137
+    ],
+    "word_ids": [],
+    "source_text": "83"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g4",
+   "sample_id": "S04701",
+   "parameter": "k_exchangeable",
+   "raw_label": "p1.results.k_exch",
+   "operator": "=",
+   "raw_value": "398",
+   "value": 398.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 398.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.4112857591952216,
+     0.7948843416370107,
+     0.4204652624960704
+    ],
+    "word_ids": [],
+    "source_text": "398"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g5",
+   "sample_id": "S04701",
+   "parameter": "ca_exchangeable",
+   "raw_label": "p1.results.ca_exch",
+   "operator": "=",
+   "raw_value": "4858",
+   "value": 4858.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 4858.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.42628104369695063,
+     0.8013345195729538,
+     0.43546054699779946
+    ],
+    "word_ids": [],
+    "source_text": "4858"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g6",
+   "sample_id": "S04701",
+   "parameter": "na_exchangeable",
+   "raw_label": "p1.results.na_exch",
+   "operator": "=",
+   "raw_value": "57",
+   "value": 57.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 57.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.44130776485381956,
+     0.7883896797153025,
+     0.45048726815466833
+    ],
+    "word_ids": [],
+    "source_text": "57"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g7",
+   "sample_id": "S04701",
+   "parameter": "s_available",
+   "raw_label": "p1.results.s_avail",
+   "operator": "=",
+   "raw_value": "33.4",
+   "value": 33.4,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 33.4,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.45630304935554855,
+     0.7980871886120996,
+     0.4654825526563974
+    ],
+    "word_ids": [],
+    "source_text": "33.4"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g8",
+   "sample_id": "S04701",
+   "parameter": "fe_available",
+   "raw_label": "p1.results.fe_avail",
+   "operator": "=",
+   "raw_value": "15.8",
+   "value": 15.8,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 15.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.4712983338572776,
+     0.7980871886120996,
+     0.4804778371581264
+    ],
+    "word_ids": [],
+    "source_text": "15.8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g9",
+   "sample_id": "S04701",
+   "parameter": "mn_available",
+   "raw_label": "p1.results.mn_avail",
+   "operator": "=",
+   "raw_value": "17.8",
+   "value": 17.8,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 17.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.48629361835900664,
+     0.7980871886120996,
+     0.49547312165985535
+    ],
+    "word_ids": [],
+    "source_text": "17.8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g10",
+   "sample_id": "S04701",
+   "parameter": "zn_available",
+   "raw_label": "p1.results.zn_avail",
+   "operator": "=",
+   "raw_value": "3.5",
+   "value": 3.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 3.5,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.5013203395158755,
+     0.7916370106761565,
+     0.5104998428167243
+    ],
+    "word_ids": [],
+    "source_text": "3.5"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g11",
+   "sample_id": "S04701",
+   "parameter": "cu_available",
+   "raw_label": "p1.results.cu_avail",
+   "operator": "<",
+   "raw_value": "< 0.1",
+   "value": 0.1,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.1,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.5163156240176046,
+     0.8016459074733095,
+     0.5254951273184533
+    ],
+    "word_ids": [],
+    "source_text": "< 0.1"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g12",
+   "sample_id": "S04701",
+   "parameter": "b_available",
+   "raw_label": "p1.results.b_avail",
+   "operator": "=",
+   "raw_value": "0.51",
+   "value": 0.51,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.51,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.5313109085193335,
+     0.7980871886120996,
+     0.5404904118201823
+    ],
+    "word_ids": [],
+    "source_text": "0.51"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g13",
+   "sample_id": "S04701",
+   "parameter": "ph",
+   "raw_label": "p1.results.ph",
+   "operator": "=",
+   "raw_value": "4.8",
+   "value": 4.8,
+   "unit": "pH",
+   "value_in_unit": 4.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7754448398576512,
+     0.5463376296762025,
+     0.7916370106761565,
+     0.5555171329770512
+    ],
+    "word_ids": [],
+    "source_text": "4.8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [
+  {
+   "id": "gi1",
+   "kind": "note",
+   "sample_id": "S04701",
+   "text": "Տերևային անալիզի բացակայության դեպքում պտղաբերող ծառերի ընձյուղների աճը պետք է լինի 30–45 սմ։ Թեթև հողերում կալիումական պարարտանյութերը տվեք մասերով՝ լվացումը նվազեցնելու համար։",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.08727758007117437,
+     0.5925180760767054,
+     0.871396797153025,
+     0.6142408047783716
+    ],
+    "word_ids": [],
+    "source_text": "Տերևային անալիզի բացակայության դեպքում պտղաբերող ծառերի ընձյուղների աճը պետք է լինի 30–45 սմ։ Թեթև հողերում կալիումական պարարտանյութերը տվեք մասերով՝ լվացումը նվազեցնելու համար։"
+   }
+  }
+ ],
+ "warnings": []
+}

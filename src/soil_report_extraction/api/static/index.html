@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soil report extraction</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #f4f2ee; --panel: #ffffff; --ink: #1f2421; --muted: #6b716c; --faint: #9aa09b;
+    --line: #e6e3dd; --soft: #f7f5f1; --hover: #fbf3f7;
+    --accent: #2e6b4c; --accent-soft: #e5efe8; --brand: #5b4632;
+    --ok: #2e7d32; --warn: #c26a05; --err: #c0392b; --label: #3b6db3;
+    --advice: #7b3fa0; --gold: #1565c0; --focus: #e0277f; --meta: #0f766e;
+    --radius: 10px; --shadow: 0 1px 2px rgba(31,36,33,.05), 0 2px 8px rgba(31,36,33,.04);
+    --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body, #root { height: 100%; }
+  body { margin: 0; font: 13px/1.45 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--panel); border-radius: 7px; padding: 4px 10px; cursor: pointer; color: var(--ink); transition: background .12s, border-color .12s; }
+  button:hover { background: var(--soft); border-color: #d6d2ca; }
+  button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; padding: 5px 16px; }
+  button.primary:hover { background: #245a3f; }
+  button:disabled { opacity: .5; cursor: default; }
+  select, input[type=text] { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); color: var(--ink); }
+  input[type=text]:focus, select:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+  input[type=file] { font-size: 12px; max-width: 100%; }
+  .app { display: grid; grid-template-columns: auto 1fr; height: 100%; }
+  .chip { display: inline-flex; gap: 4px; align-items: center; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #eceae5; color: #4a504b; white-space: nowrap; }
+  .chip.ok { background: #e4f2e5; color: var(--ok); } .chip.warn { background: #fcefdc; color: #8f4e05; }
+  .chip.err { background: #fbe5e2; color: var(--err); } .chip.info { background: #e7eef9; color: var(--label); }
+  .chip.cost { background: #f1ebe3; color: var(--brand); font-variant-numeric: tabular-nums; }
+  .chip.click { cursor: pointer; border: 1px solid transparent; } .chip.click.on { border-color: currentColor; }
+  .muted { color: var(--muted); } .mono { font-family: var(--mono); font-size: 12px; }
+
+  aside { width: 288px; background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+  aside.closed { width: 48px; }
+  aside .top { display: flex; align-items: center; gap: 10px; padding: 12px 12px 10px; }
+  aside .top b { font-size: 14px; flex: 1; letter-spacing: -.01em; }
+  .logo { width: 22px; height: 22px; border-radius: 6px; flex: none;
+    background: linear-gradient(180deg, #7a9a5b 0 28%, #6b4f36 28% 58%, #9c7a55 58% 80%, #c9ad85 80%); }
+  .spend { margin: 0 12px 10px; padding: 9px 11px; border-radius: var(--radius); background: var(--soft); border: 1px solid var(--line); display: grid; gap: 2px; }
+  .spend .big { font-size: 18px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .spend .small { font-size: 11px; color: var(--muted); }
+  .spend details { font-size: 11px; color: var(--muted); } .spend summary { cursor: pointer; }
+  .spend table td { border: 0; padding: 1px 4px 1px 0; font-size: 11px; }
+  .upload { margin: 0 12px 12px; padding: 10px; border: 1px dashed #d3cec5; border-radius: var(--radius); display: grid; gap: 8px; font-size: 12px; background: #fcfbf9; }
+  .upload .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .runs { overflow: auto; flex: 1; border-top: 1px solid var(--line); }
+  .runs .filter { padding: 8px 12px; position: sticky; top: 0; background: var(--panel); z-index: 1; border-bottom: 1px solid var(--line); }
+  .runs .filter input { width: 100%; }
+  .run { margin: 6px 8px; padding: 8px 10px; border-radius: 8px; cursor: pointer; display: grid; gap: 4px; border: 1px solid transparent; }
+  .run:hover { background: var(--soft); } .run.active { background: var(--accent-soft); border-color: #cfe0d4; }
+  .run .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .run .sub { color: var(--muted); font-size: 11px; display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+
+  main { min-width: 0; display: flex; flex-direction: column; min-height: 0; height: 100%; }
+  .head { background: var(--panel); border-bottom: 1px solid var(--line); padding: 12px 18px 0; }
+  .head .title { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 17px; font-weight: 700; letter-spacing: -.015em; }
+  .head .facts { color: var(--muted); font-size: 12px; display: flex; gap: 6px 16px; flex-wrap: wrap; margin: 4px 0 8px; }
+  .stats { display: flex; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .stat { padding: 5px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); min-width: 84px; }
+  .stat b { display: block; font-size: 14px; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .head .error { color: var(--err); font: 12px var(--mono); white-space: pre-wrap; margin-bottom: 8px; background: #fdf1ef; border: 1px solid #f4d3ce; border-radius: 8px; padding: 6px 10px; }
+  .tabs { display: flex; gap: 4px; }
+  .tabs button { border: none; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--muted); padding: 8px 12px; }
+  .tabs button:hover { color: var(--ink); background: none; }
+  .tabs button.on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; background: none; }
+  .body { flex: 1; min-height: 0; }
+  .empty { padding: 48px; color: var(--muted); text-align: center; }
+
+  .split { display: grid; grid-template-columns: minmax(400px, 1fr) minmax(440px, 48%); height: 100%; }
+  .left { overflow: auto; padding: 14px 16px 48px; min-width: 0; }
+  .right { overflow: hidden; border-left: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; min-height: 0; }
+  .notes { margin: 0 0 12px; font-size: 12px; color: var(--muted); }
+  .notes summary { cursor: pointer; }
+  .notes .warnings { margin-top: 6px; }
+  .warnings { background: #fff8eb; border: 1px solid #f0dcb4; border-radius: var(--radius); padding: 7px 12px 7px 26px; margin: 0 0 12px; font-size: 12px; }
+  .toolbar { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+  .toolbar .count { margin-left: auto; color: var(--muted); font-size: 12px; }
+  .rules { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 12px; }
+
+  /* document results: report card, then one block per sample */
+  .block { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 14px; overflow: hidden; box-shadow: var(--shadow); }
+  .block > .bhead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .block > .bhead h3 { margin: 0; font-size: 14px; letter-spacing: -.01em; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 4px 16px; padding: 10px 14px; }
+  .field { padding: 4px 6px; border-radius: 6px; margin: 0 -6px; }
+  .field b { display: block; font-size: 10.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .field.loc { cursor: pointer; } .field.loc:hover, .field.hover { background: var(--hover); } .field.sel { background: #fde2ef; }
+  .field .raw { color: var(--muted); font-size: 11px; margin-left: 4px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 6px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 10.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; background: var(--soft); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.nw { white-space: nowrap; }
+  tbody tr { cursor: pointer; transition: background .08s; }
+  tbody tr:hover td, tbody tr.hover td { background: var(--hover); }
+  tbody tr.sel td { background: #fde2ef; }
+  tr.other td { color: var(--muted); }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; vertical-align: 1px; }
+  h2 { font-size: 13px; margin: 16px 0 8px; }
+  .hint { font-size: 11px; color: var(--faint); margin-top: 8px; text-align: center; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; box-shadow: var(--shadow); }
+  .card b { display: block; font-size: 20px; letter-spacing: -.02em; } .card span { font-size: 11px; color: var(--muted); }
+  .plain { background: var(--panel); border: 1px solid var(--line); }
+
+  /* zoomed preview */
+  .preview { border-bottom: 1px solid var(--line); padding: 12px 14px; min-height: 120px; max-height: 50%; overflow: auto; }
+  .preview .crop { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; line-height: 0; box-shadow: var(--shadow); }
+  .preview .crop img { width: 100%; display: block; }
+  .preview .crop svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .preview .title { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; font-weight: 700; }
+  .preview .legend { display: flex; gap: 12px; font-size: 11px; color: var(--muted); margin-top: 6px; }
+  .preview .legend i { display: inline-block; width: 12px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+  .preview .facts { display: grid; grid-template-columns: 110px 1fr; gap: 3px 10px; font-size: 12px; margin-top: 10px; }
+  .preview .facts b { color: var(--muted); font-weight: 500; }
+  .preview ul { margin: 6px 0 0; padding-left: 18px; font-size: 12px; } .preview li { margin: 2px 0; }
+  .preview .none { color: var(--faint); padding: 4px 0; text-align: center; font-size: 12px; }
+  .preview:has(> .none) { min-height: 0; padding: 8px 14px; background: var(--soft); }
+  td.param { font-weight: 500; }
+
+  /* continuous page column */
+  .viewer { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  .viewer .bar { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; padding: 7px 14px; border-bottom: 1px solid var(--line); font-size: 12px; }
+  .viewer .bar label { display: inline-flex; gap: 3px; align-items: center; color: var(--muted); }
+  .viewer .scroll { flex: 1; overflow: auto; background: #e9e6e0; padding: 16px; position: relative; }
+  .viewer .pageno { font-size: 11px; color: var(--muted); margin: 0 auto 5px; }
+  .viewer .page { position: relative; line-height: 0; margin: 0 auto 18px; box-shadow: 0 2px 10px rgba(31,36,33,.14); background: #fff; border-radius: 2px; }
+  .viewer .page img { width: 100%; display: block; min-height: 200px; }
+  .viewer .page svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  svg rect { vector-effect: non-scaling-stroke; }
+  svg rect.hit { fill: transparent; pointer-events: all; cursor: pointer; }
+  pre.debug { flex: 1; margin: 0; overflow: auto; background: #1d211f; color: #e6ebe7; padding: 14px; border-radius: var(--radius); font: 12px/1.5 var(--mono); white-space: pre-wrap; word-break: break-word; }
+  .conf { display: inline-flex; align-items: center; gap: 6px; font: 11.5px var(--mono); }
+  .conf .bar { width: 46px; height: 6px; border-radius: 3px; background: #ebe8e2; overflow: hidden; position: relative; }
+  .conf .bar i { position: absolute; inset: 0 auto 0 0; border-radius: 3px; }
+  .conf .bar b { position: absolute; top: -2px; bottom: -2px; width: 1px; background: var(--ink); opacity: .45; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; } ::-webkit-scrollbar-thumb { background: #d3cfc7; border-radius: 10px; border: 2px solid transparent; background-clip: padding-box; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="/static/vendor/react.production.min.js"></script>
+<script src="/static/vendor/react-dom.production.min.js"></script>
+<script src="/static/vendor/htm.umd.js"></script>
+<script>
+"use strict";
+const { useState, useEffect, useMemo, useRef, useCallback } = React;
+const html = htm.bind(React.createElement);
+
+// ---------- helpers ----------
+async function api(path, options) {
+  const response = await fetch(path, options);
+  if (!response.ok) {
+    let detail = response.statusText;
+    try { detail = (await response.json()).detail || detail; } catch (_) { /* not json */ }
+    throw new Error(detail);
+  }
+  return path.includes("/files/") ? response.text() : response.json();
+}
+const fmt = (v, d = 4) => (v === null || v === undefined) ? "" : (typeof v === "number" ? String(+v.toFixed(d)) : String(v));
+const usd = (v) => v === null || v === undefined ? "–" : v === 0 ? "$0" : v < 0.01 ? "$" + v.toFixed(4) : "$" + v.toFixed(2);
+const num = (v) => v === null || v === undefined ? "–" : Number(v).toLocaleString();
+const pct = (v) => (v === null || v === undefined) ? "–" : (100 * v).toFixed(1) + "%";
+const hasBox = (e) => e && e.bbox && (e.bbox[2] > e.bbox[0] || e.bbox[3] > e.bbox[1]);
+const union = (boxes) => boxes.length ? [Math.min(...boxes.map((b) => b[0])), Math.min(...boxes.map((b) => b[1])),
+  Math.max(...boxes.map((b) => b[2])), Math.max(...boxes.map((b) => b[3]))] : null;
+const COLORS = { ok: "var(--ok)", warn: "var(--warn)", err: "var(--err)", advice: "var(--advice)", gold: "var(--gold)", meta: "var(--meta)" };
+const TINT = { value: ["rgba(255,45,149,.22)", "#ff2d95"], label: ["rgba(59,109,179,.18)", "#3b6db3"], other: ["rgba(15,118,110,.18)", "#0f766e"] };
+
+// ---------- confidence ----------
+const confColor = (c, t) => c <= 0 ? "var(--err)" : c >= t ? "var(--ok)" : "var(--warn)";
+function Conf({ c, t }) {
+  return html`<span className="conf" title=${`confidence ${fmt(c, 2)} · threshold ${fmt(t, 2)}`}>
+    <span className="bar"><i style=${{ width: `${Math.max(c, 0.02) * 100}%`, background: confColor(c, t) }}></i><b style=${{ left: `${t * 100}%` }}></b></span>${fmt(c, 2)}</span>`;
+}
+function level(m) {
+  if (m.checks.some((c) => c.severity === "error")) return "err";
+  if (m.status === "needs_review" || m.checks.some((c) => c.severity === "warn")) return "warn";
+  return "ok";
+}
+const sevClass = (s) => s === "error" ? "err" : s === "warn" ? "warn" : "info";
+const spaced = (s) => s.replace(/_/g, " ");
+const showValue = (v) => v && typeof v === "object" && "top_cm" in v ? `${v.top_cm}–${v.bottom_cm} cm` : v;
+
+const flagged = (m) => m.checks.filter((c) => c.severity !== "info").length;
+function StatusChip({ m }) {
+  return m.status === "proposed"
+    ? html`<span className="chip ok">proposed</span>`
+    : html`<span className=${"chip " + level(m)}>review</span>`;
+}
+function RunStatus({ status }) {
+  const cls = { ok: "ok", dry_run: "info", failed: "err", rejected: "err" }[status] || "";
+  return html`<span className=${"chip " + cls}>${status}</span>`;
+}
+
+// ---------- focus: anything that can be zoomed into ----------
+// { key, page, box (outer, for the page), words: [{bbox, role}], color, title, rows, checks?, m? }
+function wordBoxes(evidence, role, wordIndex) {
+  if (!evidence) return [];
+  const fromIds = evidence.word_ids.map((id) => wordIndex.get(id)).filter(Boolean).map((w) => ({ bbox: w.bbox, role }));
+  return fromIds.length ? fromIds : (hasBox(evidence) ? [{ bbox: evidence.bbox, role }] : []);
+}
+
+function measurementFocus(m, wordIndex) {
+  const value = m.value_in_unit ?? m.value;
+  const sameLabelPage = m.label_evidence && m.label_evidence.page === m.evidence.page && hasBox(m.label_evidence);
+  const words = [...(sameLabelPage ? wordBoxes(m.label_evidence, "label", wordIndex) : []), ...wordBoxes(m.evidence, "value", wordIndex)];
+  return {
+    key: m.id, page: m.evidence.page, box: union(words.map((w) => w.bbox)), words, color: COLORS[level(m)], m,
+    title: `${m.parameter}`,
+    rows: [
+      ["label", m.raw_label],
+      ["printed", `${m.raw_value} ${m.raw_unit || ""}`],
+      ["parsed", `${m.operator === "=" ? "" : m.operator + " "}${fmt(value)} ${m.unit || (m.raw_unit ? "(not converted)" : "")}`],
+      ["method · basis", `${m.method || "–"} · ${m.basis}`],
+      ["sample", m.sample_id],
+      ["confidence", `${fmt(m.confidence, 2)}${m.checks.length ? " · " + m.checks.map((c) => c.rule).join(", ") : " · no checks fired"}`],
+      ["id", m.id],
+    ],
+    checks: m.checks,
+  };
+}
+function locatedFocus(key, name, located, wordIndex) {
+  const words = wordBoxes(located.evidence, "other", wordIndex);
+  return { key, page: located.evidence ? located.evidence.page : 1, box: union(words.map((w) => w.bbox)), words, color: COLORS.meta,
+    title: name, rows: [["printed", located.raw], ["read as", String(showValue(located.value) ?? "–")]] };
+}
+function interpretationFocus(i, wordIndex) {
+  const words = wordBoxes(i.evidence, "other", wordIndex);
+  return { key: i.id, page: i.evidence.page, box: union(words.map((w) => w.bbox)), words, color: COLORS.advice,
+    title: spaced(i.kind), rows: [["text", i.text], ["for", i.related_measurement_id || "–"], ["sample", i.sample_id || "–"]] };
+}
+function goldFocus(g) {
+  const words = g.bbox ? [{ bbox: g.bbox, role: "value" }] : [];
+  return { key: "gold:" + g.gold_id, page: g.page || 1, box: g.bbox, words, color: COLORS.gold,
+    title: `missed gold value · ${g.parameter}`, rows: [["printed", `${g.raw_value} ${g.raw_unit || ""}`], ["gold id", g.gold_id]] };
+}
+
+function useWordIndex(detail) {
+  return useMemo(() => {
+    const map = new Map();
+    (detail.words ? detail.words.pages : []).forEach((p) => p.words.forEach((w) => map.set(w.id, w)));
+    return map;
+  }, [detail]);
+}
+
+// ---------- preview: one box around label + value, word-level tints inside ----------
+function cropBox(box) {
+  let [x1, y1, x2, y2] = box;
+  const padX = 0.025, padY = Math.max(0.01, (y2 - y1) * 0.8);
+  x1 = Math.max(0, x1 - padX); x2 = Math.min(1, x2 + padX); y1 = Math.max(0, y1 - padY); y2 = Math.min(1, y2 + padY);
+  if (x2 - x1 < 0.2) { const c = (x1 + x2) / 2; x1 = Math.max(0, c - 0.1); x2 = Math.min(1, c + 0.1); }
+  return [x1, y1, x2, y2];
+}
+
+function Preview({ runId, focus }) {
+  if (!focus) return html`<div className="preview"><div className="none">Hover a value, a sample field or a box on the page to zoom in. Click to pin; ↑ ↓ to step.</div></div>`;
+  const crop = focus.box ? cropBox(focus.box) : null;
+  const rel = (b) => [(b[0] - crop[0]) / (crop[2] - crop[0]), (b[1] - crop[1]) / (crop[3] - crop[1]),
+    (b[2] - crop[0]) / (crop[2] - crop[0]), (b[3] - crop[1]) / (crop[3] - crop[1])];
+  const src = crop ? `/api/runs/${encodeURIComponent(runId)}/crop?page=${focus.page}&box=${crop.map((n) => n.toFixed(5)).join(",")}&width=1000` : null;
+  const roles = new Set(focus.words.map((w) => w.role));
+  const outer = crop ? rel(focus.box) : null;
+  const pad = 0.012;
+  return html`<div className="preview">
+    <div className="title">${focus.title} ${focus.m ? html`<${StatusChip} m=${focus.m} />` : null}<span className="muted" style=${{ fontWeight: 400 }}>page ${focus.page}</span></div>
+    ${src ? html`<div className="crop"><img src=${src} alt="zoomed crop" />
+      <svg viewBox="0 0 1 1" preserveAspectRatio="none">
+        ${focus.words.map((w, i) => { const b = rel(w.bbox); const [fill, stroke] = TINT[w.role];
+          return html`<rect key=${i} x=${b[0]} y=${b[1]} width=${b[2] - b[0]} height=${b[3] - b[1]} fill=${fill} stroke=${stroke} strokeWidth="1" strokeOpacity=".7" rx=".004" />`; })}
+        <rect x=${Math.max(0, outer[0] - pad)} y=${Math.max(0, outer[1] - pad * 3)} width=${Math.min(1, outer[2] - outer[0] + 2 * pad)} height=${Math.min(1, outer[3] - outer[1] + 6 * pad)}
+          fill="none" stroke=${focus.color} strokeWidth="2.5" rx=".01" />
+      </svg></div>
+      <div className="legend">
+        ${roles.has("label") ? html`<span><i style=${{ background: TINT.label[0], border: "1px solid " + TINT.label[1] }}></i>label words</span>` : null}
+        ${roles.has("value") ? html`<span><i style=${{ background: TINT.value[0], border: "1px solid " + TINT.value[1] }}></i>value words</span>` : null}
+        <span><i style=${{ border: "2px solid " + focus.color }}></i>${focus.m ? "status" : "item"}</span>
+      </div>` : html`<div className="none">No location on the page for this item.</div>`}
+    <div className="facts">${focus.rows.map(([k, val]) => html`<${React.Fragment} key=${k}><b>${k}</b><span className=${k === "printed" || k === "parsed" ? "mono" : ""}>${val}</span><//>`)}</div>
+    ${focus.checks && focus.checks.length ? html`<ul>${focus.checks.map((c, i) => html`<li key=${i}><span className=${"chip " + sevClass(c.severity)}>${c.rule}</span> ${c.message}</li>`)}</ul>` : null}
+  </div>`;
+}
+
+// ---------- page column: every page stacked, one scroll ----------
+function Box({ b, ...props }) {
+  return html`<rect x=${b[0]} y=${b[1]} width=${Math.max(b[2] - b[0], 0.002)} height=${Math.max(b[3] - b[1], 0.002)} ...${props} />`;
+}
+
+function PageColumn({ runId, pages, words, items, focus, onHover, onPick }) {
+  const [zoom, setZoom] = useState(1);
+  const [showAll, setShowAll] = useState(true);
+  const [showWords, setShowWords] = useState(false);
+  const [current, setCurrent] = useState(1);
+  const scrollRef = useRef(null);
+  const pageRefs = useRef({});
+  const focusKey = focus ? focus.key : null;
+
+  const scrollTo = (page, y = 0, x = null) => {
+    const s = scrollRef.current, p = pageRefs.current[page];
+    if (!s || !p) return;
+    const top = p.offsetTop + y * p.clientHeight;
+    if (y === 0 || top < s.scrollTop + 20 || top > s.scrollTop + s.clientHeight - 40) s.scrollTop = y === 0 ? p.offsetTop - 12 : top - s.clientHeight / 3;
+    if (x !== null) {
+      const left = p.offsetLeft + x * p.clientWidth;
+      if (left < s.scrollLeft || left > s.scrollLeft + s.clientWidth - 40) s.scrollLeft = left - 60;
+    }
+  };
+  useEffect(() => { if (focus && focus.box) scrollTo(focus.page, focus.box[1], focus.box[0]); }, [focusKey, zoom]);
+  useEffect(() => {
+    const s = scrollRef.current;
+    if (!s) return undefined;
+    const wheel = (e) => {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      setZoom((z) => Math.min(5, Math.max(0.5, +(z * (e.deltaY < 0 ? 1.15 : 1 / 1.15)).toFixed(2))));
+    };
+    const onScroll = () => {   // which page is in view, for the page counter
+      const mid = s.scrollTop + s.clientHeight / 3;
+      let page = 1;
+      for (let n = 1; n <= pages; n += 1) if (pageRefs.current[n] && pageRefs.current[n].offsetTop <= mid) page = n;
+      setCurrent(page);
+    };
+    s.addEventListener("wheel", wheel, { passive: false });
+    s.addEventListener("scroll", onScroll);
+    return () => { s.removeEventListener("wheel", wheel); s.removeEventListener("scroll", onScroll); };
+  }, [pages]);
+
+  const wordsOf = (n) => showWords && words ? ((words.pages.find((p) => p.number === n) || {}).words || []) : [];
+  return html`<div className="viewer">
+    <div className="bar">
+      <span className="muted">page ${current} / ${pages}</span>
+      <span style=${{ width: 8 }}></span>
+      <button title="zoom out" onClick=${() => setZoom((z) => Math.max(0.5, +(z / 1.25).toFixed(2)))}>−</button>
+      <span className="mono" style=${{ minWidth: 42, textAlign: "center" }}>${Math.round(zoom * 100)}%</span>
+      <button title="zoom in (or ctrl + scroll)" onClick=${() => setZoom((z) => Math.min(5, +(z * 1.25).toFixed(2)))}>+</button>
+      <button onClick=${() => setZoom(1)}>fit</button>
+      <span style=${{ flex: 1 }}></span>
+      <label><input type="checkbox" checked=${showAll} onChange=${(e) => setShowAll(e.target.checked)} /> all boxes</label>
+      <label><input type="checkbox" checked=${showWords} onChange=${(e) => setShowWords(e.target.checked)} /> words</label>
+    </div>
+    <div className="scroll" ref=${scrollRef}>
+      ${Array.from({ length: pages }, (_, i) => i + 1).map((n) => {
+        const onPage = items.filter((f) => f.box && f.page === n);
+        const focused = focus && focus.box && focus.page === n ? focus : null;
+        return html`<${React.Fragment} key=${n}>
+          <div className="pageno" style=${{ width: zoom * 100 + "%" }}>page ${n}</div>
+          <div className="page" ref=${(el) => { pageRefs.current[n] = el; }} style=${{ width: zoom * 100 + "%" }}>
+            <img src=${`/api/runs/${encodeURIComponent(runId)}/pages/${n}.png`} alt=${"page " + n} loading="lazy" />
+            <svg viewBox="0 0 1 1" preserveAspectRatio="none">
+              ${wordsOf(n).map((w) => html`<${Box} key=${w.id} b=${w.bbox} fill="none" stroke="#9aa5a0" strokeWidth="0.6" className="hit"><title>${w.id}: ${w.text}${w.conf != null ? ` (conf ${w.conf.toFixed(2)})` : ""}</title><//>`)}
+              ${showAll ? onPage.map((f) => html`<${Box} key=${f.key} b=${f.box} fill="none" stroke=${f.color} strokeWidth="1.2" strokeOpacity=${focused ? 0.3 : 0.8} />`) : null}
+              ${focused ? focused.words.map((w, i) => html`<${Box} key=${"w" + i} b=${w.bbox} fill=${TINT[w.role][0]} stroke="none" />`) : null}
+              ${focused ? html`<${Box} b=${focused.box} fill="none" stroke="var(--focus)" strokeWidth="2.5" />` : null}
+              ${onPage.map((f) => html`<${Box} key=${"hit" + f.key} b=${f.box} className="hit"
+                  onMouseEnter=${() => onHover(f.key)} onMouseLeave=${() => onHover(null)} onClick=${() => onPick(f.key)} />`)}
+            </svg>
+          </div>
+        <//>`;
+      })}
+    </div>
+  </div>`;
+}
+
+// ---------- hover / pin state with arrow-key stepping ----------
+function useFocus(keys) {
+  const [hover, setHover] = useState(null);
+  const [pinned, setPinned] = useState(null);
+  useEffect(() => {
+    const onKey = (e) => {
+      if (["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName) || !keys.length) return;
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+      e.preventDefault();
+      const i = keys.indexOf(pinned);
+      const next = keys[e.key === "ArrowDown" ? Math.min(keys.length - 1, i + 1) : Math.max(0, i - 1)];
+      setPinned(next);
+      setHover(null);
+      document.querySelector(`[data-key="${CSS.escape(next)}"]`)?.scrollIntoView({ block: "nearest" });
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [keys, pinned]);
+  const rowProps = (key, extra = "") => ({
+    key, "data-key": key, className: `${key === pinned ? "sel" : ""} ${key === hover ? "hover" : ""} ${extra}`,
+    onMouseEnter: () => setHover(key), onMouseLeave: () => setHover(null),
+    onClick: () => setPinned(key === pinned ? null : key),
+  });
+  const pick = (key) => setPinned(key === pinned ? null : key);
+  return { hover, pinned, setHover, rowProps, pick };
+}
+
+// ---------- report tab: report card, one block per sample, interpretation ----------
+function Field({ label, located, focusKey, f, fallback }) {
+  if (!located && !fallback) return null;
+  if (!located) return html`<div className="field"><b>${label}</b>${fallback}</div>`;
+  const value = showValue(located.value) ?? located.raw;
+  const clickable = located.evidence && hasBox(located.evidence);
+  const props = clickable ? f.rowProps(focusKey, "field loc") : { className: "field" };
+  return html`<div ...${props}><b>${label}</b>${value}${String(value) !== located.raw ? html`<span className="raw">“${located.raw}”</span>` : null}</div>`;
+}
+
+function ReportTab({ detail, config }) {
+  const ex = detail.extraction;
+  const measurements = ex ? ex.measurements : [];
+  const [showAdvice, setShowAdvice] = useState(false);
+  const interpretations = ex && showAdvice ? ex.lab_interpretation : [];
+  const samples = ex ? ex.samples : [];
+  const wordIndex = useWordIndex(detail);
+  const [status, setStatus] = useState("all");
+  const [rule, setRule] = useState(null);
+  const [query, setQuery] = useState("");
+  const [sort, setSort] = useState("page");
+  const t = config.propose_threshold;
+
+  const focusById = useMemo(() => {
+    const map = new Map();
+    if (!ex) return map;
+    [["lab", "lab", ex.lab_name], ["report_id", "report id", ex.report_id], ["report_date", "report date", ex.report_date]]
+      .forEach(([k, name, loc]) => { if (loc && loc.evidence) map.set("meta:" + k, locatedFocus("meta:" + k, name, loc, wordIndex)); });
+    samples.forEach((s) => {
+      if (s.evidence) map.set(`sample:${s.sample_id}:id`, locatedFocus(`sample:${s.sample_id}:id`, "sample id", { raw: s.sample_id, value: s.sample_id, evidence: s.evidence }, wordIndex));
+      [["depth_cm", "depth"], ["sampling_date", "sampling date"], ["field_or_plot", "field / plot"]].forEach(([k, name]) => {
+        if (s[k] && s[k].evidence) map.set(`sample:${s.sample_id}:${k}`, locatedFocus(`sample:${s.sample_id}:${k}`, name, s[k], wordIndex));
+      });
+    });
+    measurements.forEach((m) => map.set(m.id, measurementFocus(m, wordIndex)));
+    interpretations.forEach((i) => map.set(i.id, interpretationFocus(i, wordIndex)));
+    return map;
+  }, [detail, showAdvice]);
+  const items = useMemo(() => [...focusById.values()], [focusById]);
+  const rules = useMemo(() => {
+    const counts = new Map();
+    measurements.forEach((m) => m.checks.forEach((c) => {
+      const row = counts.get(c.rule) || { rule: c.rule, severity: c.severity, n: 0 };
+      row.n += 1; counts.set(c.rule, row);
+    }));
+    const order = { error: 0, warn: 1, info: 2 };
+    return [...counts.values()].sort((a, b) => order[a.severity] - order[b.severity] || b.n - a.n);
+  }, [detail]);
+  const q = query.toLowerCase();
+  const rows = useMemo(() => {
+    const kept = measurements.filter((m) =>
+      (status === "all" || (status === "review" ? m.status === "needs_review" : m.status === "proposed")) &&
+      (!rule || m.checks.some((c) => c.rule === rule)) &&
+      (!q || `${m.parameter} ${m.raw_label} ${m.raw_value}`.toLowerCase().includes(q)));
+    return sort === "conf" ? [...kept].sort((a, b) => a.confidence - b.confidence) : kept;
+  }, [detail, status, rule, q, sort]);
+  const groups = useMemo(() => {
+    const ids = samples.map((s) => s.sample_id);
+    rows.forEach((m) => { if (!ids.includes(m.sample_id)) ids.push(m.sample_id); });
+    return ids.map((id) => ({ sample: samples.find((s) => s.sample_id === id) || { sample_id: id }, rows: rows.filter((m) => m.sample_id === id) }));
+  }, [rows, detail]);
+  const keys = useMemo(() => [...focusById.keys()].filter((k) => k.startsWith("meta:") || k.startsWith("sample:") || rows.some((m) => m.id === k) || interpretations.some((i) => i.id === k)), [rows, focusById, interpretations]);
+  const f = useFocus(keys);
+  const focus = focusById.get(f.hover) || focusById.get(f.pinned) || null;
+  const review = measurements.filter((m) => m.status === "needs_review").length;
+
+  const right = html`<div className="right">
+    <${Preview} runId=${detail.meta.run_id} focus=${focus} />
+    <${PageColumn} runId=${detail.meta.run_id} pages=${detail.meta.pages} words=${detail.words}
+      items=${items} focus=${focus} onHover=${f.setHover} onPick=${f.pick} />
+  </div>`;
+  if (!ex) return html`<div className="split"><div className="left"><p className="muted">No extraction in this run (${detail.meta.status}). The pages and their words are on the right: turn on "words" and hover a box for its ID. The prompt is under Debug.</p></div>${right}</div>`;
+
+  return html`<div className="split">
+    <div className="left">
+      <div className="block">
+        <div className="bhead"><h3>Report</h3><span className="muted">${samples.length} sample(s) · ${measurements.length} values · ${review} need review</span></div>
+        <div className="fields">
+          <${Field} label="lab" located=${ex.lab_name} focusKey="meta:lab" f=${f} fallback="–" />
+          <${Field} label="report id" located=${ex.report_id} focusKey="meta:report_id" f=${f} fallback="–" />
+          <${Field} label="report date" located=${ex.report_date} focusKey="meta:report_date" f=${f} fallback="–" />
+          <div className="field"><b>languages</b>${ex.languages.join(", ") || "–"}</div>
+        </div>
+      </div>
+      ${ex.warnings.length ? html`<details className="notes"><summary>${ex.warnings.length} warning(s) and model notes</summary>
+        <ul className="warnings">${ex.warnings.map((w, i) => html`<li key=${i}>${w}</li>`)}</ul></details>` : null}
+      <div className="toolbar">
+        <select value=${status} onChange=${(e) => setStatus(e.target.value)}>
+          <option value="all">All values (${measurements.length})</option>
+          <option value="review">Needs review (${review})</option>
+          <option value="proposed">Proposed (${measurements.length - review})</option>
+        </select>
+        <select value=${sort} onChange=${(e) => setSort(e.target.value)}>
+          <option value="page">Order on page</option><option value="conf">Lowest confidence first</option>
+        </select>
+        ${ex.lab_interpretation.length ? html`<label title="lab ranges, ratings and advice, with their boxes on the page"><input type="checkbox" checked=${showAdvice} onChange=${(e) => setShowAdvice(e.target.checked)} /> lab interpretation (${ex.lab_interpretation.length})</label>` : null}
+        <input type="text" placeholder="Search parameter, label, value" value=${query} onInput=${(e) => setQuery(e.target.value)} />
+        <span className="count">${rows.length} shown</span>
+      </div>
+      ${rules.length ? html`<div className="rules">${rules.map((r) => html`<span key=${r.rule} title="show only values with this check"
+          className=${`chip click ${sevClass(r.severity)} ${rule === r.rule ? "on" : ""}`}
+          onClick=${() => setRule(rule === r.rule ? null : r.rule)}>${r.rule} ${r.n}</span>`)}</div>` : null}
+      ${groups.map(({ sample: s, rows: values }) => html`<div className="block" key=${s.sample_id}>
+        <div className="bhead">
+          <h3>Sample ${s.evidence ? html`<span ...${f.rowProps(`sample:${s.sample_id}:id`, "field loc")} style=${{ display: "inline", margin: 0, padding: "1px 4px" }}>${s.sample_id}</span>` : s.sample_id}</h3>
+          <span className="muted">${values.length} value(s)</span>
+        </div>
+        ${s.depth_cm || s.sampling_date || s.field_or_plot ? html`<div className="fields">
+          <${Field} label="depth" located=${s.depth_cm} focusKey=${`sample:${s.sample_id}:depth_cm`} f=${f} />
+          <${Field} label="sampling date" located=${s.sampling_date} focusKey=${`sample:${s.sample_id}:sampling_date`} f=${f} />
+          <${Field} label="field / plot" located=${s.field_or_plot} focusKey=${`sample:${s.sample_id}:field_or_plot`} f=${f} />
+        </div>` : null}
+        ${values.length ? html`<table><thead><tr><th>parameter</th><th>label</th><th className="num">printed</th><th className="num">value</th><th>unit</th><th>confidence</th><th>status</th></tr></thead>
+          <tbody>${values.map((m) => html`<tr ...${f.rowProps(m.id, m.parameter === "other" ? "other" : "")}>
+            <td className="nw param"><span className="dot" style=${{ background: COLORS[level(m)] }}></span>${m.parameter.replaceAll("_", " ")}</td>
+            <td>${m.raw_label}</td>
+            <td className="num mono">${m.raw_value} <span className="muted">${m.raw_unit || ""}</span></td>
+            <td className="num mono">${m.operator === "=" ? "" : m.operator + " "}${fmt(m.unit ? m.value_in_unit : m.value)}</td>
+            <td className="nw">${m.unit || html`<span className="muted" title="printed unit, not normalised">${m.raw_unit || ""}</span>`}</td>
+            <td className="nw"><${Conf} c=${m.confidence} t=${t} /></td>
+            <td className="nw"><${StatusChip} m=${m} />${flagged(m) ? html` <span className="muted" title=${m.checks.filter((c) => c.severity !== "info").map((c) => c.message).join("\n")}>⚑${flagged(m)}</span>` : null}</td>
+          </tr>`)}</tbody></table>` : html`<div className="fields muted">No values match the filter.</div>`}
+      </div>`)}
+      ${interpretations.length ? html`<div className="block">
+        <div className="bhead"><h3>Lab interpretation</h3><span className="muted">ranges, ratings, advice · kept apart from values</span></div>
+        <table><thead><tr><th>kind</th><th>text</th><th>for</th><th>sample</th></tr></thead><tbody>
+          ${interpretations.map((i) => html`<tr ...${f.rowProps(i.id)}><td className="nw">${spaced(i.kind)}</td><td>${i.text}</td><td className="mono">${i.related_measurement_id || ""}</td><td>${i.sample_id || ""}</td></tr>`)}
+        </tbody></table></div>` : null}
+      <div className="hint">Hover to zoom in · click to pin · ↑ ↓ to step · ctrl + scroll zooms the pages</div>
+    </div>
+    ${right}
+  </div>`;
+}
+
+// ---------- eval tab ----------
+function EvalTab({ detail, config, reload }) {
+  const ev = detail.eval;
+  const t = config.propose_threshold;
+  const [msg, setMsg] = useState("");
+  const wordIndex = useWordIndex(detail);
+  const measurements = detail.extraction ? detail.extraction.measurements : [];
+  const focusById = useMemo(() => {
+    const map = new Map();
+    measurements.forEach((m) => map.set(m.id, measurementFocus(m, wordIndex)));
+    (ev ? ev.missed : []).forEach((g) => map.set("gold:" + g.gold_id, goldFocus(g)));
+    return map;
+  }, [detail]);
+  const items = useMemo(() => [...focusById.values()], [focusById]);
+  const keys = useMemo(() => ev ? [...ev.wrong.map((w) => w.id), ...ev.missed.map((g) => "gold:" + g.gold_id), ...ev.matched.map((x) => x.id)] : [], [detail]);
+  const f = useFocus(keys);
+  const focus = focusById.get(f.hover) || focusById.get(f.pinned) || null;
+  const runEval = async () => {
+    setMsg("Evaluating…");
+    try { await api(`/api/runs/${encodeURIComponent(detail.meta.run_id)}/eval`, { method: "POST" }); setMsg(""); reload(); }
+    catch (err) { setMsg("Error: " + err.message); }
+  };
+  const button = config.gold && detail.extraction ? html`<button onClick=${runEval}>${ev ? "Re-run eval" : "Evaluate against gold"}</button>` : null;
+  if (!ev) return html`<div className="empty">${config.gold ? "No eval for this run yet. " : "Start the server with --gold-dir to evaluate runs. "}${button} <span>${msg}</span></div>`;
+  const m = ev.metrics;
+  const confOf = new Map((ev.values || []).map((v) => [v.id, v.confidence]));
+  const card = (v, t) => html`<div className="card"><b>${v}</b><span>${t}</span></div>`;
+  return html`<div className="split">
+    <div className="left">
+      <div className="toolbar">${button}<span className="muted">gold: ${ev.gold}</span><span>${msg}</span></div>
+      <div className="cards">
+        ${card(pct(m.critical_error_rate), "critical error rate")}${card(fmt(m.f1, 3), "value F1")}${card(pct(m.precision), "precision")}
+        ${card(pct(m.recall), "recall")}${card(pct(m.recall_core), "core recall")}${card(pct(m.review_rate), "review rate")}
+        ${card(ev.counts.advice_leaks, "advice leaks")}${card(pct(m.grounding_accuracy), "grounding IoU≥0.5")}${card(pct(m.metadata_accuracy), "metadata")}
+      </div>
+      <h2>Wrong or extra (${ev.wrong.length})</h2>
+      <table className="plain"><thead><tr><th>id</th><th>parameter</th><th className="num">printed</th><th>confidence</th><th>status</th><th>why</th></tr></thead><tbody>
+        ${ev.wrong.map((w) => html`<tr ...${f.rowProps(w.id)}><td className="mono">${w.id}</td><td>${w.parameter}</td><td className="num mono">${w.raw_value}</td><td className="nw">${confOf.has(w.id) ? html`<${Conf} c=${confOf.get(w.id)} t=${t} />` : "–"}</td><td>${w.status}</td><td>${w.reason}</td></tr>`)}
+      </tbody></table>
+      <h2>Missed gold values (${ev.missed.length})</h2>
+      <table className="plain"><thead><tr><th>gold</th><th>parameter</th><th className="num">printed</th><th>page</th></tr></thead><tbody>
+        ${ev.missed.map((g) => html`<tr ...${f.rowProps("gold:" + g.gold_id)}><td className="mono">${g.gold_id}</td><td>${g.parameter}</td><td className="num mono">${g.raw_value} ${g.raw_unit || ""}</td><td>${g.page ?? ""}</td></tr>`)}
+      </tbody></table>
+      <h2>Matched (${ev.matched.length})</h2>
+      <table className="plain"><thead><tr><th>pred</th><th>gold</th><th>parameter</th><th className="num">IoU</th></tr></thead><tbody>
+        ${ev.matched.map((x) => html`<tr ...${f.rowProps(x.id)}><td className="mono">${x.id}</td><td className="mono">${x.gold_id}</td><td>${x.parameter}</td><td className="num">${x.iou == null ? "–" : fmt(x.iou, 2)}</td></tr>`)}
+      </tbody></table>
+      ${ev.metadata.length ? html`<h2>Metadata</h2><table className="plain"><thead><tr><th>field</th><th>gold</th><th>predicted</th><th></th></tr></thead><tbody>
+        ${ev.metadata.map((x) => html`<tr key=${x.field}><td>${x.field}</td><td>${x.gold}</td><td>${x.predicted ?? "–"}</td><td>${x.correct ? "✓" : "✗"}</td></tr>`)}
+      </tbody></table>` : null}
+    </div>
+    <div className="right">
+      <${Preview} runId=${detail.meta.run_id} focus=${focus} />
+      <${PageColumn} runId=${detail.meta.run_id} pages=${detail.meta.pages} words=${detail.words}
+        items=${items} focus=${focus} onHover=${f.setHover} onPick=${f.pick} />
+    </div>
+  </div>`;
+}
+
+// ---------- debug tab ----------
+const DEBUG_FILES = ["classification.json", "prompt.txt", "response.json", "draft.json", "extraction.json", "meta.json", "response_schema.json", "eval.json"];
+function DebugTab({ runId }) {
+  const [file, setFile] = useState("prompt.txt");
+  const [text, setText] = useState("Loading…");
+  useEffect(() => {
+    let live = true;
+    setText("Loading…");
+    api(`/api/runs/${encodeURIComponent(runId)}/files/${file}`).then((raw) => {
+      let shown = raw;
+      if (file.endsWith(".json")) {
+        const parsed = JSON.parse(raw);
+        if (file === "response.json") {
+          for (const r of Array.isArray(parsed) ? parsed : [parsed]) {
+            if (typeof r.text === "string") { try { r.text = JSON.parse(r.text); } catch (_) { /* keep raw text */ } }
+          }
+        }
+        shown = JSON.stringify(parsed, null, 2);
+      }
+      if (live) setText(shown);
+    }).catch((e) => { if (live) setText(e.message); });
+    return () => { live = false; };
+  }, [runId, file]);
+  return html`<div style=${{ padding: "10px 14px", height: "100%", display: "flex", flexDirection: "column" }}>
+    <div className="toolbar">${DEBUG_FILES.map((name) => html`<button key=${name} className=${name === file ? "on" : ""} onClick=${() => setFile(name)}>${name}</button>`)}</div>
+    <pre className="debug">${text}</pre>
+  </div>`;
+}
+
+// ---------- run view ----------
+function RunView({ runId, config, onChanged }) {
+  const [detail, setDetail] = useState(null);
+  const [tab, setTab] = useState("report");
+  const [error, setError] = useState(null);
+  const load = useCallback(() => {
+    api(`/api/runs/${encodeURIComponent(runId)}`).then((d) => { setDetail(d); setError(null); }).catch((e) => setError(e.message));
+  }, [runId]);
+  useEffect(() => { setDetail(null); load(); }, [runId]);
+  if (error) return html`<main><div className="empty">${error}</div></main>`;
+  if (!detail) return html`<main><div className="empty">Loading…</div></main>`;
+  const meta = detail.meta, u = meta.usage;
+  const stats = u ? [
+    [u.calls ?? 0, u.cached ? "calls · cached" : `calls · ${u.live_calls ?? u.calls} live`],
+    [`${num(u.input_tokens)} / ${num(u.output_tokens)}`, "tokens in / out"],
+    [u.latency_s ? u.latency_s.toFixed(1) + " s" : "–", "time"],
+    [u.cost_usd === null || u.cost_usd === undefined ? "unknown" : usd(u.cost_usd), "cost (list price)"],
+  ] : [];
+  return html`<main>
+    <div className="head">
+      <div className="title">${meta.source} <${RunStatus} status=${meta.status} />
+</div>
+      <div className="facts"><span className="mono">${meta.run_id}</span><span>${meta.provider ? meta.provider + ":" : ""}${meta.model || "no model"}</span>
+        <span>prompt ${meta.prompt_version}</span><span>${meta.pages} page(s) · ${meta.kind}</span>${u ? null : html`<span>no model call</span>`}</div>
+      ${stats.length ? html`<div className="stats">${stats.map(([v, k]) => html`<div className="stat" key=${k}><b>${v}</b><span>${k}</span></div>`)}</div>` : null}
+      ${meta.error ? html`<div className="error">${meta.error}</div>` : null}
+      <div className="tabs">${[["report", "Report"], ["eval", "Eval"], ["debug", "Debug"]].map(([k, t]) => html`<button key=${k} className=${tab === k ? "on" : ""} onClick=${() => setTab(k)}>${t}</button>`)}</div>
+    </div>
+    <div className="body">
+      ${tab === "report" ? html`<${ReportTab} detail=${detail} config=${config} />` : null}
+      ${tab === "eval" ? html`<${EvalTab} detail=${detail} config=${config} reload=${() => { load(); onChanged(); }} />` : null}
+      ${tab === "debug" ? html`<${DebugTab} runId=${runId} />` : null}
+    </div>
+  </main>`;
+}
+
+// ---------- sidebar ----------
+function Upload({ config, onDone }) {
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState("");
+  const [model, setModel] = useState(() => { try { return localStorage.getItem("model") || ""; } catch (e) { return ""; } });
+  const chosen = model.trim() || config.model || "";
+  const pickModel = (v) => { setModel(v); try { localStorage.setItem("model", v); } catch (e) {} };
+  const [mode, label] = chosen ? ["warn", "live calls on"] : ["info", "dry run only"];
+  const submit = async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    if (!form.file.files[0]) { setMsg("Choose a file first."); return; }
+    const data = new FormData();
+    data.append("file", form.file.files[0]);
+    data.append("dry_run", form.dry_run.checked ? "true" : "false");
+    data.append("cache", form.cache.checked ? "true" : "false");
+    if (chosen) data.append("model", chosen);
+    setBusy(true);
+    setMsg(form.dry_run.checked ? "Preparing…" : `Extracting with ${chosen}…`);
+    try {
+      const result = await api("/api/extract", { method: "POST", body: data });
+      setMsg(result.error ? `${result.status}: ${result.error}` : result.status);
+      if (result.run_id) onDone(result.run_id);
+    } catch (err) { setMsg("Error: " + err.message); }
+    finally { setBusy(false); }
+  };
+  return html`<form className="upload" onSubmit=${submit}>
+    <input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png" />
+    <div className="row">
+      <input type="text" list="model-choices" style=${{ flex: 1, minWidth: 0 }} placeholder=${config.model || "provider:model"}
+        title="provider:model; empty uses the server's model" value=${model} onInput=${(e) => pickModel(e.target.value)} />
+      <datalist id="model-choices">${config.models.map((m) => html`<option key=${m} value=${m} />`)}</datalist>
+      <span className=${"chip " + mode}>${label}</span>
+    </div>
+    <div className="row">
+      <label><input type="checkbox" name="dry_run" /> dry run</label>
+      <label title="answer repeated requests from the response cache"><input type="checkbox" name="cache" /> use cache</label>
+    </div>
+    <div className="row"><button className="primary" disabled=${busy}>Run</button><span className="muted">${msg}</span></div>
+  </form>`;
+}
+
+function Spend({ costs }) {
+  if (!costs) return null;
+  const t = costs.total, models = Object.entries(costs.models);
+  return html`<div className="spend" title="List price of live model calls; cached answers and local models cost nothing">
+    <span className="small">spent on model calls</span>
+    <span className="big">${usd(t.cost_usd)}${t.unpriced_runs ? html`<span className="small"> + ${t.unpriced_runs} unpriced</span>` : null}</span>
+    <span className="small">${num(t.live_calls)} live of ${num(t.calls)} calls · ${num(t.input_tokens + t.output_tokens)} tokens · ${t.runs} runs</span>
+    ${models.length > 0 ? html`<details><summary>by model</summary><table><tbody>
+      ${models.map(([name, m]) => html`<tr key=${name}><td className="mono">${name}</td><td className="num">${usd(m.cost_usd)}</td><td className="num">${num(m.live_calls)} live</td></tr>`)}
+    </tbody></table></details>` : null}
+  </div>`;
+}
+
+function Sidebar({ runs, runId, setRunId, config, refresh, costs }) {
+  const [open, setOpen] = useState(true);
+  const [q, setQ] = useState("");
+  if (!open) return html`<aside className="closed"><div className="top"><button title="show runs" onClick=${() => setOpen(true)}>☰</button></div></aside>`;
+  const shown = runs.filter((r) => !q || `${r.source} ${r.model} ${r.status}`.toLowerCase().includes(q.toLowerCase()));
+  return html`<aside>
+    <div className="top"><span className="logo"></span><b>Soil report extraction</b><button title="hide the run list" onClick=${() => setOpen(false)}>⟨</button></div>
+    <${Spend} costs=${costs} />
+    ${config ? html`<${Upload} config=${config} onDone=${(id) => refresh(id)} />` : null}
+    <div className="runs">
+      <div className="filter"><input type="text" placeholder="Filter runs" value=${q} onInput=${(e) => setQ(e.target.value)} /></div>
+      ${shown.map((r) => html`<div key=${r.run_id} className=${"run" + (r.run_id === runId ? " active" : "")} onClick=${() => setRunId(r.run_id)}>
+        <div className="name" title=${r.source}>${r.source}</div>
+        <div className="sub"><${RunStatus} status=${r.status} />
+          ${r.eval ? html`<span className="chip info">F1 ${fmt(r.eval.f1, 2)}</span>` : null}
+          ${r.usage && r.usage.cost_usd ? html`<span className="chip cost">${usd(r.usage.cost_usd)}</span>` : null}
+          ${r.counts ? html`<span>${r.counts.measurements} values · ${r.counts.needs_review} review</span>` : null}</div>
+        <div className="sub">${(r.created_at || "").replace("T", " ").slice(0, 16)} · ${r.model || ""}</div>
+      </div>`)}
+      ${shown.length ? null : html`<div className="empty">No runs.</div>`}
+    </div>
+  </aside>`;
+}
+
+function App() {
+  const [config, setConfig] = useState(null);
+  const [runs, setRuns] = useState([]);
+  const [runId, setRunId] = useState(null);
+  const [costs, setCosts] = useState(null);
+  const refresh = useCallback((select) => {
+    api("/api/costs").then(setCosts).catch(() => setCosts(null));
+    api("/api/runs").then((list) => {
+      setRuns(list);
+      if (select) setRunId(select);
+      else setRunId((current) => current || (list[0] && list[0].run_id) || null);
+    }).catch(() => {});
+  }, []);
+  const [error, setError] = useState(null);
+  useEffect(() => { api("/api/config").then(setConfig).catch((e) => setError(e.message)); refresh(); }, []);
+  if (error) return html`<main><div className="empty">Cannot reach the server: ${error}</div></main>`;
+  return html`<div className="app">
+    <${Sidebar} runs=${runs} runId=${runId} setRunId=${setRunId} config=${config} refresh=${refresh} costs=${costs} />
+    ${runId && config ? html`<${RunView} key=${runId} runId=${runId} config=${config} onChanged=${() => refresh()} />`
+      : html`<main><div className="empty">Upload a report, or pick a run.</div></main>`}
+  </div>`;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+</script>
+</body>
+</html>

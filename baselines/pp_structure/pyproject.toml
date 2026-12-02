@@ -1,0 +1,22 @@
+[project]
+name = "pp-structure-baseline"
+version = "0.1.0"
+description = "Baseline: PP-StructureV3 parsing and OCR, then one text-only read call per page."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "paddleocr[doc-parser]>=3.3",
+  "paddlepaddle-gpu==3.2.1",
+  "soil-report-extraction[anthropic,gemini]",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+soil-report-extraction = { path = "../..", editable = true }
+paddlepaddle-gpu = { index = "paddle-cu126" }
+
+[[tool.uv.index]]
+name = "paddle-cu126"
+url = "https://www.paddlepaddle.org.cn/packages/stable/cu126/"
+explicit = true
