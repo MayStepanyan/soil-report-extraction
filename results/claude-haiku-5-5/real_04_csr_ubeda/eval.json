@@ -1,0 +1,514 @@
+{
+ "gold": "real_04_csr_ubeda",
+ "tags": {
+  "source": "real",
+  "input": "digital",
+  "language": "es",
+  "split": "dev",
+  "status": "Real report",
+  "url": "https://chaparrillo.castillalamancha.es/sites/default/files/2025-07/analisis%20suelo.pdf"
+ },
+ "counts": {
+  "gold": 27,
+  "gold_core": 15,
+  "predicted": 28,
+  "matched": 27,
+  "matched_core": 15,
+  "proposed": 28,
+  "proposed_wrong": 1,
+  "needs_review": 0,
+  "advice_leaks": 0,
+  "grounding_checked": 27,
+  "grounding_ok": 27,
+  "metadata_total": 3,
+  "metadata_correct": 3
+ },
+ "metrics": {
+  "precision": 0.9642857142857143,
+  "recall": 1.0,
+  "f1": 0.9818181818181818,
+  "recall_core": 1.0,
+  "critical_error_rate": 0.03571428571428571,
+  "review_rate": 0.0,
+  "grounding_accuracy": 1.0,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m1",
+   "gold_id": "g1",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m2",
+   "gold_id": "g2",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m3",
+   "gold_id": "g3",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m4",
+   "gold_id": "g4",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "na_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m6",
+   "gold_id": "g6",
+   "parameter": "cec",
+   "iou": 1.0
+  },
+  {
+   "id": "m8",
+   "gold_id": "g8",
+   "parameter": "base_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "k_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "ca_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "mg_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "na_saturation",
+   "iou": 1.0
+  },
+  {
+   "id": "m16",
+   "gold_id": "g16",
+   "parameter": "mg_k_ratio",
+   "iou": 1.0
+  },
+  {
+   "id": "m17",
+   "gold_id": "g17",
+   "parameter": "ph",
+   "iou": 1.0
+  },
+  {
+   "id": "m18",
+   "gold_id": "g18",
+   "parameter": "ph",
+   "iou": 1.0
+  },
+  {
+   "id": "m19",
+   "gold_id": "g19",
+   "parameter": "ec",
+   "iou": 1.0
+  },
+  {
+   "id": "m20",
+   "gold_id": "g20",
+   "parameter": "total_nitrogen",
+   "iou": 1.0
+  },
+  {
+   "id": "m21",
+   "gold_id": "g21",
+   "parameter": "organic_matter",
+   "iou": 1.0
+  },
+  {
+   "id": "m22",
+   "gold_id": "g22",
+   "parameter": "c_n_ratio",
+   "iou": 1.0
+  },
+  {
+   "id": "m23",
+   "gold_id": "g23",
+   "parameter": "carbonate_total",
+   "iou": 1.0
+  },
+  {
+   "id": "m24",
+   "gold_id": "g24",
+   "parameter": "carbonate_active",
+   "iou": 1.0
+  },
+  {
+   "id": "m26",
+   "gold_id": "g26",
+   "parameter": "sand",
+   "iou": 1.0
+  },
+  {
+   "id": "m27",
+   "gold_id": "g27",
+   "parameter": "silt",
+   "iou": 1.0
+  },
+  {
+   "id": "m28",
+   "gold_id": "g28",
+   "parameter": "clay",
+   "iou": 1.0
+  },
+  {
+   "id": "m30",
+   "gold_id": "g29",
+   "parameter": "bulk_density",
+   "iou": 1.0
+  },
+  {
+   "id": "m31",
+   "gold_id": "g30",
+   "parameter": "field_capacity",
+   "iou": 1.0
+  },
+  {
+   "id": "m32",
+   "gold_id": "g31",
+   "parameter": "wilting_point",
+   "iou": 1.0
+  },
+  {
+   "id": "m33",
+   "gold_id": "g32",
+   "parameter": "available_water",
+   "iou": 1.0
+  }
+ ],
+ "missed": [],
+ "wrong": [
+  {
+   "id": "m14",
+   "parameter": "c_n_ratio",
+   "raw_value": "40",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (9,4)"
+  }
+ ],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "23757",
+   "predicted": "23757",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2024-04-09",
+   "predicted": "2024-04-09",
+   "correct": true
+  },
+  {
+   "field": "23757.sample_id",
+   "gold": "23757",
+   "predicted": "23757",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "na_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m6",
+   "parameter": "cec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "base_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "k_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "ca_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "mg_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "na_saturation",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "c_n_ratio",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m16",
+   "parameter": "mg_k_ratio",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m17",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m18",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m19",
+   "parameter": "ec",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m20",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m21",
+   "parameter": "organic_matter",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m22",
+   "parameter": "c_n_ratio",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "duplicate_value"
+   ]
+  },
+  {
+   "id": "m23",
+   "parameter": "carbonate_total",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m24",
+   "parameter": "carbonate_active",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m26",
+   "parameter": "sand",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m27",
+   "parameter": "silt",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m28",
+   "parameter": "clay",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m30",
+   "parameter": "bulk_density",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m31",
+   "parameter": "field_capacity",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m32",
+   "parameter": "wilting_point",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m33",
+   "parameter": "available_water",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  }
+ ]
+}

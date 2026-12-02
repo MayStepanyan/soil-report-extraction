@@ -1,0 +1,821 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "d2bd8a80cb9154b4086df4756cd0f150ebd4350c3e789df356718697b5c2995c",
+  "kind": "pdf",
+  "languages": [
+   "en"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 595.058837890625,
+    "height": 841.9764404296875
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:28:43.927022Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "Prairie Ridge Analytical Services",
+   "value": "Prairie Ridge Analytical Services",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6756278740714539,
+     0.04525,
+     0.8652281570569509,
+     0.06075
+    ]
+   }
+  },
+  "report_id": {
+   "printed": "P-5132",
+   "value": "P-5132",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5461620091970286,
+     0.18375,
+     0.6070038910505836,
+     0.19925
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "13/05/2019",
+   "value": "2019-05-13",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4969932790944464,
+     0.202,
+     0.5666784577290414,
+     0.215
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "6151-91",
+   "printed": true,
+   "depth_cm": {
+    "printed": "0–30 cm",
+    "value": {
+     "top": 0.0,
+     "bottom": 30.0
+    },
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.1832331093031482,
+      0.33975,
+      0.23346303501945526,
+      0.35525
+     ]
+    }
+   },
+   "sampling_date": {
+    "printed": "25/04/2019",
+    "value": "2019-04-25",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6108949416342413,
+      0.3195,
+      0.6795189246551114,
+      0.33325
+     ]
+    }
+   },
+   "plot": {
+    "printed": "Edwardsbury",
+    "value": "Edwardsbury",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.26565263530244076,
+      0.2755,
+      0.35054828440042446,
+      0.28925
+     ]
+    }
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.14962858153519631,
+     0.327,
+     0.20198089847895295,
+     0.34125
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "6151-91",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Organic matter",
+    "value": "2.92",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.92,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 2.92,
+    "unit": "%"
+   },
+   "method": "EN 16170",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8864520693314467,
+     0.3965,
+     0.9112133003183587,
+     0.40975
+    ],
+    "label_bbox": [
+     0.16413158825610188,
+     0.40725,
+     0.24725857799787762,
+     0.42025
+    ],
+    "unit_bbox": [
+     0.6547576936681995,
+     0.4,
+     0.6731517509727627,
+     0.41275
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "6151-91",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total nitrogen",
+    "value": "1.49",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.49,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.49,
+    "unit": "g/kg"
+   },
+   "method": "ISO 11265",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8864520693314467,
+     0.41375,
+     0.9122744959320834,
+     0.42825
+    ],
+    "label_bbox": [
+     0.19419879731163778,
+     0.42575,
+     0.23629288998938805,
+     0.438
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "6151-91",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Available phosphorus",
+    "value": "53",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 53.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 53.0,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 11265",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "label_bbox": [
+     0.17085249380969225,
+     0.571,
+     0.2178988326848249,
+     0.6575
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "ungrounded",
+      "severity": "error",
+      "message": "no location given for the value"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "6151-91",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable potassium",
+    "value": "484",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 484.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 484.0,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 11261",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8903431199151044,
+     0.451,
+     0.9136894234170498,
+     0.464
+    ],
+    "label_bbox": [
+     0.16554651574106827,
+     0.4615,
+     0.24336752741422002,
+     0.4745
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "6151-91",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Exchangeable calcium",
+    "value": "3845",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3845.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 3845.0,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 23470",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8850371418464804,
+     0.46925,
+     0.9140431552882915,
+     0.48225
+    ],
+    "label_bbox": [
+     0.16554651574106827,
+     0.4615,
+     0.24336752741422002,
+     0.4745
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "6151-91",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Exchangeable magnesium",
+    "value": "796",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 796.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 796.0,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 11265",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8917580474000707,
+     0.48725,
+     0.9151043509020163,
+     0.5005
+    ],
+    "label_bbox": [
+     0.16554651574106827,
+     0.4615,
+     0.24336752741422002,
+     0.4745
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "6151-91",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable sodium",
+    "value": "287",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 287.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 287.0,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 23470",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8924655111425539,
+     0.5055,
+     0.9158118146444995,
+     0.5185
+    ],
+    "label_bbox": [
+     0.16625397948355147,
+     0.4785,
+     0.24372125928546162,
+     0.49225
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "6151-91",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Available sulphur",
+    "value": "7.3",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.3,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 11263",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8974177573399363,
+     0.524,
+     0.9147506190307747,
+     0.53625
+    ],
+    "label_bbox": [
+     0.16802263883975946,
+     0.53375,
+     0.2614078528475416,
+     0.54675
+    ],
+    "unit_bbox": [
+     0.6611248673505483,
+     0.52675,
+     0.6848249027237354,
+     0.5405
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "6151-91",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Available iron",
+    "value": "37.7",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 37.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 37.7,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 10390",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8914043155288291,
+     0.54175,
+     0.9161655465157411,
+     0.55475
+    ],
+    "label_bbox": [
+     0.17049876193845065,
+     0.55225,
+     0.24266006367173681,
+     0.61975
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "6151-91",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Available manganese",
+    "value": "13.0",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 13.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 13.0,
+    "unit": "mg/kg"
+   },
+   "method": "EN 13652",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8917580474000707,
+     0.56075,
+     0.9172267421294659,
+     0.5725
+    ],
+    "label_bbox": [
+     0.17085249380969225,
+     0.5705,
+     0.2865228157056951,
+     0.583
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "6151-91",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Available zinc",
+    "value": "1.54",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.54,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1.54,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 11260",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.894234170498762,
+     0.61525,
+     0.9161655465157411,
+     0.627
+    ],
+    "label_bbox": [
+     0.16873010258224266,
+     0.55275,
+     0.2171913689423417,
+     0.56525
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "6151-91",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Available copper",
+    "value": "4.4",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 4.4,
+    "unit": "mg/kg"
+   },
+   "method": "ISO 10390",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.899540148567386,
+     0.5785,
+     0.9175804740007074,
+     0.591
+    ],
+    "label_bbox": [
+     0.17226742129465866,
+     0.589,
+     0.26176158471878314,
+     0.61975
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "6151-91",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Available boron",
+    "value": "4.4",
+    "unit": "ppm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 4.4,
+    "unit": "mg/kg"
+   },
+   "method": "EN 16170",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.9002476123098692,
+     0.59675,
+     0.9175804740007074,
+     0.60875
+    ],
+    "label_bbox": [
+     0.17297488503714184,
+     0.6245,
+     0.2550406791651928,
+     0.6375
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "6151-91",
+   "parameter": "ph",
+   "printed": {
+    "label": "pH (water)",
+    "value": "5.9",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.9,
+    "unit": null
+   },
+   "canonical": {
+    "number": 5.9,
+    "unit": "pH"
+   },
+   "method": "ISO 10390",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.9009550760523524,
+     0.633,
+     0.9182879377431906,
+     0.645
+    ],
+    "label_bbox": [
+     0.19136894234170498,
+     0.6425,
+     0.23134064379200567,
+     0.65725
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  }
+ ],
+ "lab_advice": [],
+ "warnings": []
+}

@@ -1,0 +1,491 @@
+{
+ "gold": "real_03_oregon_state",
+ "tags": {
+  "source": "real",
+  "input": "digital",
+  "language": "en",
+  "split": "dev",
+  "status": "Published sample",
+  "url": "https://cropandsoil.oregonstate.edu/sites/agscid7/files/crop-soil/soilhealthlab/shl-example-soil-report.pdf"
+ },
+ "counts": {
+  "gold": 22,
+  "gold_core": 22,
+  "predicted": 26,
+  "matched": 22,
+  "matched_core": 22,
+  "proposed": 26,
+  "proposed_wrong": 4,
+  "needs_review": 0,
+  "advice_leaks": 0,
+  "grounding_checked": 22,
+  "grounding_ok": 22,
+  "metadata_total": 4,
+  "metadata_correct": 4
+ },
+ "metrics": {
+  "precision": 0.8461538461538461,
+  "recall": 1.0,
+  "f1": 0.9166666666666666,
+  "recall_core": 1.0,
+  "critical_error_rate": 0.15384615384615385,
+  "review_rate": 0.0,
+  "grounding_accuracy": 1.0,
+  "metadata_accuracy": 1.0
+ },
+ "matched": [
+  {
+   "id": "m2",
+   "gold_id": "g2",
+   "parameter": "total_nitrogen",
+   "iou": 1.0
+  },
+  {
+   "id": "m3",
+   "gold_id": "g3",
+   "parameter": "ph",
+   "iou": 1.0
+  },
+  {
+   "id": "m5",
+   "gold_id": "g5",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m8",
+   "gold_id": "g8",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m9",
+   "gold_id": "g9",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m10",
+   "gold_id": "g10",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m11",
+   "gold_id": "g11",
+   "parameter": "b_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m12",
+   "gold_id": "g12",
+   "parameter": "cu_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m13",
+   "gold_id": "g13",
+   "parameter": "fe_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m14",
+   "gold_id": "g14",
+   "parameter": "mn_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m15",
+   "gold_id": "g15",
+   "parameter": "zn_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m17",
+   "gold_id": "g17",
+   "parameter": "total_nitrogen",
+   "iou": 1.0
+  },
+  {
+   "id": "m18",
+   "gold_id": "g18",
+   "parameter": "ph",
+   "iou": 1.0
+  },
+  {
+   "id": "m20",
+   "gold_id": "g20",
+   "parameter": "p_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m23",
+   "gold_id": "g23",
+   "parameter": "ca_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m24",
+   "gold_id": "g24",
+   "parameter": "mg_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m25",
+   "gold_id": "g25",
+   "parameter": "k_exchangeable",
+   "iou": 1.0
+  },
+  {
+   "id": "m26",
+   "gold_id": "g26",
+   "parameter": "b_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m27",
+   "gold_id": "g27",
+   "parameter": "cu_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m28",
+   "gold_id": "g28",
+   "parameter": "fe_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m29",
+   "gold_id": "g29",
+   "parameter": "mn_available",
+   "iou": 1.0
+  },
+  {
+   "id": "m30",
+   "gold_id": "g30",
+   "parameter": "zn_available",
+   "iou": 1.0
+  }
+ ],
+ "missed": [],
+ "wrong": [
+  {
+   "id": "m1",
+   "parameter": "organic_matter",
+   "raw_value": "3.1",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m4",
+   "parameter": "ph",
+   "raw_value": "6.82",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (6.67)"
+  },
+  {
+   "id": "m16",
+   "parameter": "organic_matter",
+   "raw_value": "2.0",
+   "status": "proposed",
+   "reason": "not in gold (wrong parameter or extra value)"
+  },
+  {
+   "id": "m19",
+   "parameter": "ph",
+   "raw_value": "6.78",
+   "status": "proposed",
+   "reason": "value, unit or operator differs from gold (6.58)"
+  }
+ ],
+ "metadata": [
+  {
+   "field": "report_id",
+   "gold": "215264",
+   "predicted": "215264",
+   "correct": true
+  },
+  {
+   "field": "report_date",
+   "gold": "2020-05-28",
+   "predicted": "2020-05-28",
+   "correct": true
+  },
+  {
+   "field": "Field 1 Right.sample_id",
+   "gold": "Field 1 Right",
+   "predicted": "Field 1 Right",
+   "correct": true
+  },
+  {
+   "field": "Field 2.sample_id",
+   "gold": "Field 2",
+   "predicted": "Field 2",
+   "correct": true
+  }
+ ],
+ "values": [
+  {
+   "id": "m1",
+   "parameter": "organic_matter",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m2",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m3",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m4",
+   "parameter": "ph",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m5",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m8",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m9",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m10",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m11",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m12",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m13",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m14",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m15",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m16",
+   "parameter": "organic_matter",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m17",
+   "parameter": "total_nitrogen",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m18",
+   "parameter": "ph",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m19",
+   "parameter": "ph",
+   "correct": false,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m20",
+   "parameter": "p_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 0.85,
+   "rules": [
+    "reread_agrees",
+    "label_text_mismatch"
+   ]
+  },
+  {
+   "id": "m23",
+   "parameter": "ca_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m24",
+   "parameter": "mg_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m25",
+   "parameter": "k_exchangeable",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m26",
+   "parameter": "b_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m27",
+   "parameter": "cu_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m28",
+   "parameter": "fe_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m29",
+   "parameter": "mn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  },
+  {
+   "id": "m30",
+   "parameter": "zn_available",
+   "correct": true,
+   "status": "proposed",
+   "confidence": 1.0,
+   "rules": [
+    "reread_agrees"
+   ]
+  }
+ ]
+}

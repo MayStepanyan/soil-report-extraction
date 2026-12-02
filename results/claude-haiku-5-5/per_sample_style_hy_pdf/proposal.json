@@ -1,0 +1,1541 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "e1609e7393091988ed504db4ac77fa68359da02e7324df816dcd58ac9896852a",
+  "kind": "pdf",
+  "languages": [
+   "hy"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   },
+   {
+    "number": 2,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   },
+   {
+    "number": 3,
+    "width": 594.9599609375,
+    "height": 841.9199829101562
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:28:27.635051Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "«Շիրակ Հող» գիտաարտադրական կենտրոն",
+   "value": "«Շիրակ Հող» գիտաարտադրական կենտրոն",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.09156997500160036,
+     0.06487005380666125,
+     0.3933829232041941,
+     0.07506935343779843
+    ]
+   }
+  },
+  "report_id": {
+   "printed": "JG-7919",
+   "value": "JG-7919",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.40217832205423487,
+     0.1525110850595588,
+     0.4621398580852506,
+     0.16536332382365485
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "18.08.2024",
+   "value": "2024-08-18",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.09625857909416502,
+     0.1838561239992672,
+     0.1766033886126791,
+     0.1967083627633633
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "BC641",
+   "printed": true,
+   "depth_cm": {
+    "printed": "0–25 cm",
+    "value": {
+     "top": 0.0,
+     "bottom": 25.0
+    },
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7215882744702817,
+      0.2504989482034131,
+      0.779238012504124,
+      0.26237184933148916
+     ]
+    }
+   },
+   "sampling_date": {
+    "printed": "02.08.2024",
+    "value": "2024-08-02",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7111570746455824,
+      0.23733510695252877,
+      0.7947361380344988,
+      0.2501873457166248
+     ]
+    }
+   },
+   "plot": {
+    "printed": "Z1",
+    "value": "Z1",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.18340730454304469,
+      0.25085183670572536,
+      0.19896178880537851,
+      0.26370407546982144
+     ]
+    }
+   },
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.14928735633716816,
+     0.23733510695252877,
+     0.19524380518154616,
+     0.2501873457166248
+    ]
+   }
+  },
+  {
+   "id": "UX737",
+   "printed": true,
+   "depth_cm": {
+    "printed": "0–25 cm",
+    "value": {
+     "top": 0.0,
+     "bottom": 25.0
+    },
+    "evidence": {
+     "page": 2,
+     "bbox": [
+      0.7200913249972507,
+      0.14538206129512526,
+      0.7777410630310929,
+      0.15725497148510112
+     ]
+    }
+   },
+   "sampling_date": {
+    "printed": "04.08.2024",
+    "value": "2024-08-04",
+    "evidence": {
+     "page": 2,
+     "bbox": [
+      0.709661202336029,
+      0.13243789861937968,
+      0.7937817711932427,
+      0.14529012832157595
+     ]
+    }
+   },
+   "plot": {
+    "printed": "L1",
+    "value": "L1",
+    "evidence": {
+     "page": 2,
+     "bbox": [
+      0.18038188574188455,
+      0.1459546283725763,
+      0.19498865849444963,
+      0.15880685807477257
+     ]
+    }
+   },
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.14627874898028523,
+     0.13243789861937968,
+     0.19401026064894072,
+     0.14529012832157595
+    ]
+   }
+  },
+  {
+   "id": "NC146",
+   "printed": true,
+   "depth_cm": {
+    "printed": "0–25 cm",
+    "value": {
+     "top": 0.0,
+     "bottom": 25.0
+    },
+    "evidence": {
+     "page": 3,
+     "bbox": [
+      0.721982208542132,
+      0.14538206129512526,
+      0.7796319465759743,
+      0.15725497148510112
+     ]
+    }
+   },
+   "sampling_date": {
+    "printed": "04.08.2024",
+    "value": "2024-08-04",
+    "evidence": {
+     "page": 3,
+     "bbox": [
+      0.7115436737470845,
+      0.13243789861937968,
+      0.7956642426042981,
+      0.14529012832157595
+     ]
+    }
+   },
+   "plot": {
+    "printed": "R8",
+    "value": "R8",
+    "evidence": {
+     "page": 3,
+     "bbox": [
+      0.18416365283164735,
+      0.1459546283725763,
+      0.20313291202221131,
+      0.15880685807477257
+     ]
+    }
+   },
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.15006051607004806,
+     0.13243789861937968,
+     0.19750623318599106,
+     0.14529012832157595
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "BC641",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Փոխանակային նատրիում",
+    "value": "25",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 25.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 25.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8228461039099598,
+     0.29306477583723434,
+     0.8411384427950279,
+     0.3059170146013304
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.2930144641695019,
+     0.31262769516560823,
+     0.305385516053808
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.2932583561409269,
+     0.5668698470550966,
+     0.3051312391452033
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "BC641",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Ընդհանուր ազոտ",
+    "value": "1,60",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.6,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.6,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.817370215137245,
+     0.3121462370243563,
+     0.8466138699262522,
+     0.32499847578845237
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.3117217051421642,
+     0.24477003790794746,
+     0.3240927570264702
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.31196557898978955,
+     0.5409802228682011,
+     0.3238384801178656
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "BC641",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Փոխանակային մագնեզիում",
+    "value": "304",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 304.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 304.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8177558396622672,
+     0.33123349782735517,
+     0.8462172172989582,
+     0.3440857365914512
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.3304289461148264,
+     0.3269444801219226,
+     0.3427999979991325
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.33067281996245185,
+     0.5668698470550966,
+     0.3425457210905279
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "BC641",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Փոխանակային կալիում",
+    "value": "530",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 530.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 530.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8180423138538406,
+     0.35031495901447707,
+     0.8459320767383572,
+     0.36316719777857315
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.3500270080861869,
+     0.2925504451044664,
+     0.362398059970493
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.35027088193381234,
+     0.5668698470550966,
+     0.3621437830618884
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "BC641",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Մատչելի մանգան",
+    "value": "22,6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 22.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 22.6,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8160003196610854,
+     0.36939627521120205,
+     0.8479818675429511,
+     0.38224851397529813
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.3687342490588492,
+     0.24477891168326388,
+     0.38110530094315526
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.3689781229064746,
+     0.5668698470550966,
+     0.3808510240345506
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "BC641",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Մատչելի ծծումբ",
+    "value": "15,6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 15.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 15.6,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8175428177611742,
+     0.38848368100459785,
+     0.846440497899839,
+     0.4013359197686939
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.3883323110302097,
+     0.23085836900625206,
+     0.40070336291451575
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.3885761848778351,
+     0.5668698470550966,
+     0.4004490860059111
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "BC641",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Մատչելի պղինձ",
+    "value": "2,3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 2.3,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.820605809050307,
+     0.4075649972013229,
+     0.843380994568634,
+     0.4204172359654189
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.40703955200287195,
+     0.22939599135150573,
+     0.41941060388717805
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.40728342585049737,
+     0.5668698470550966,
+     0.4191563269785734
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "BC641",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Մատչելի ցինկ",
+    "value": "3,4",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 3.4,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8203340047994301,
+     0.4266463858932463,
+     0.8436506957860544,
+     0.4394986246573424
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.42663761397423244,
+     0.21513265422108566,
+     0.43900866585853854
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.42688148782185786,
+     0.5668698470550966,
+     0.43875438894993385
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "BC641",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Մատչելի երկաթ",
+    "value": "12,4",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 12.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 12.4,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8173334889920048,
+     0.44573371919144367,
+     0.8466373110552673,
+     0.4585859579555397
+    ],
+    "label_bbox": [
+     0.10248194879185345,
+     0.44534485494689474,
+     0.23134370809321136,
+     0.4577159068312008
+    ],
+    "unit_bbox": [
+     0.5259413793273248,
+     0.4455887287945201,
+     0.5668698470550966,
+     0.45746162992259615
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "UX737",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Փոխանակային նատրիում",
+    "value": "73",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 73.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 73.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8230023439077275,
+     0.18817364803885628,
+     0.8407832353148764,
+     0.20102588680295233
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.18789758632311385,
+     0.31162316328239,
+     0.20026865633121954
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.18814147829453887,
+     0.5663971261688763,
+     0.20001437942261488
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "UX737",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Ընդհանուր ազոտ",
+    "value": "2,27",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.27,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 2.27,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8163071573717375,
+     0.20725496423558126,
+     0.8474613411157198,
+     0.22010720299967731
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.20660482729577614,
+     0.2437655060247292,
+     0.2189758973038818
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.20684871926720114,
+     0.5405075019819808,
+     0.21872162039527718
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "UX737",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Փոխանակային մագնեզիում",
+    "value": "120",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 120.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 120.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8195133601099076,
+     0.22633642542270319,
+     0.8442591392704669,
+     0.23918866418679924
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.2262028892671366,
+     0.32593994823870437,
+     0.2385739592752423
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.22644678123856163,
+     0.5663971261688763,
+     0.23831968236663764
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "UX737",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Փոխանակային կալիում",
+    "value": "306",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 306.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 306.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8178496554718263,
+     0.24542368622570204,
+     0.8459350004677967,
+     0.2582759249897981
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.24491013023979888,
+     0.2915459132212481,
+     0.2572812002479046
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.2451540222112239,
+     0.5663971261688763,
+     0.25702692333929994
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "UX737",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Մատչելի մանգան",
+    "value": "19,8",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 19.8,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 19.8,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8173611874814317,
+     0.264505147412824,
+     0.8464243404476732,
+     0.27735738617692
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.2645081922111594,
+     0.24377437980004563,
+     0.27687926221926507
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.2647520841825844,
+     0.5663971261688763,
+     0.27662498531066043
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m15",
+   "sample_id": "UX737",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Մատչելի ծծումբ",
+    "value": "7,7",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.7,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.821224767702002,
+     0.283586463609549,
+     0.8425558360512049,
+     0.29643870237364506
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.28321543318382164,
+     0.2298538371230338,
+     0.29558650319192736
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.28345932515524663,
+     0.5663971261688763,
+     0.2953322262833227
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m16",
+   "sample_id": "UX737",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Մատչելի պղինձ",
+    "value": "2,3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 2.3,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8205049660313932,
+     0.30266792479667093,
+     0.8432801515497202,
+     0.31552016356076695
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.30192267415648394,
+     0.22839145946828748,
+     0.31429372604079
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.30216656612790893,
+     0.5663971261688763,
+     0.31403944913218534
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m17",
+   "sample_id": "UX737",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Մատչելի ցինկ",
+    "value": "5,7",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 5.7,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8209089536290356,
+     0.32175518559966976,
+     0.8428718040046681,
+     0.33460742436376584
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.32152073612784443,
+     0.2141281223378674,
+     0.33389178801215047
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.3217646099754698,
+     0.5663971261688763,
+     0.33363751110354584
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m18",
+   "sample_id": "UX737",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Մատչելի երկաթ",
+    "value": "53,2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 53.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 53.2,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.8159325609489871,
+     0.34083657429159325,
+     0.8478388612679096,
+     0.3536888130556893
+    ],
+    "label_bbox": [
+     0.1014774169086352,
+     0.3402279771005067,
+     0.2303391762099931,
+     0.35259902898481277
+    ],
+    "unit_bbox": [
+     0.5254686584411044,
+     0.3404718509481321,
+     0.5663971261688763,
+     0.35234475207620813
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m19",
+   "sample_id": "NC146",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Փոխանակային նատրիում",
+    "value": "61",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 61.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 61.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8242316439032957,
+     0.18817364803885628,
+     0.8396658064404938,
+     0.20102588680295233
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.18789758632311385,
+     0.3121352775757954,
+     0.20026865633121954
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.18814147829453887,
+     0.5666334866119864,
+     0.20001437942261488
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m20",
+   "sample_id": "NC146",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Ընդհանուր ազոտ",
+    "value": "1,01",
+    "unit": "‰"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.01,
+    "unit": "g/kg"
+   },
+   "canonical": {
+    "number": 1.01,
+    "unit": "g/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8189247159160855,
+     0.20725496423558126,
+     0.8449491394181922,
+     0.22010720299967731
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.20660482729577614,
+     0.2442776203181346,
+     0.2189758973038818
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.20684871926720114,
+     0.540743862425091,
+     0.21872162039527718
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m21",
+   "sample_id": "NC146",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Փոխանակային մագնեզիում",
+    "value": "617",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 617.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 617.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8199750528938561,
+     0.22633642542270319,
+     0.84390854820522,
+     0.23918866418679924
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.2262028892671366,
+     0.32645206253210973,
+     0.2385739592752423
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.22644678123856163,
+     0.5666334866119864,
+     0.23831968236663764
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m22",
+   "sample_id": "NC146",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Փոխանակային կալիում",
+    "value": "92",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 92.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 92.0,
+    "unit": "mg/kg"
+   },
+   "method": "Machigin",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8227038157439035,
+     0.24542368622570204,
+     0.8411917367404254,
+     0.2582759249897981
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.24491013023979888,
+     0.29205802751465354,
+     0.2572812002479046
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.2451540222112239,
+     0.5666334866119864,
+     0.25702692333929994
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m23",
+   "sample_id": "NC146",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Մատչելի մանգան",
+    "value": "8,9",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 8.9,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 8.9,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8204708558545989,
+     0.264505147412824,
+     0.8434265431956917,
+     0.27735738617692
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.2645081922111594,
+     0.24428649409345102,
+     0.27687926221926507
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.2647520841825844,
+     0.5666334866119864,
+     0.27662498531066043
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m24",
+   "sample_id": "NC146",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Մատչելի ծծումբ",
+    "value": "21,5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 21.5,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 21.5,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8175694903806224,
+     0.283586463609549,
+     0.8463016976917105,
+     0.29643870237364506
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.28321543318382164,
+     0.2303659514164392,
+     0.29558650319192736
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.28345932515524663,
+     0.5666334866119864,
+     0.2953322262833227
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m25",
+   "sample_id": "NC146",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Մատչելի պղինձ",
+    "value": "8,0",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 8.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 8.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8203900685937703,
+     0.30266792479667093,
+     0.8434961484737517,
+     0.31552016356076695
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.30192267415648394,
+     0.22890357376169287,
+     0.31429372604079
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.30216656612790893,
+     0.5666334866119864,
+     0.31403944913218534
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m26",
+   "sample_id": "NC146",
+   "parameter": "zn_available",
+   "printed": {
+    "label": "Մատչելի ցինկ",
+    "value": "6,9",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.9,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.9,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8204598277523271,
+     0.32175518559966976,
+     0.843445624377297,
+     0.33460742436376584
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.32152073612784443,
+     0.2146402366312728,
+     0.33389178801215047
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.3217646099754698,
+     0.5666334866119864,
+     0.33363751110354584
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m27",
+   "sample_id": "NC146",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Մատչելի երկաթ",
+    "value": "22,0",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 22.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 22.0,
+    "unit": "mg/kg"
+   },
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.8158690595973009,
+     0.34083657429159325,
+     0.8480010000180553,
+     0.3536888130556893
+    ],
+    "label_bbox": [
+     0.10198953120204057,
+     0.3402279771005067,
+     0.2308512905033985,
+     0.35259902898481277
+    ],
+    "unit_bbox": [
+     0.5257050188842146,
+     0.3404718509481321,
+     0.5666334866119864,
+     0.35234475207620813
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  }
+ ],
+ "lab_advice": [],
+ "warnings": []
+}

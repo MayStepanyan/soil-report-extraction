@@ -1,0 +1,2033 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "148758630eb49cb90fd96529a6dcc41b939dbf4023b2829e4befaa0a28377cb2",
+  "kind": "pdf",
+  "languages": [
+   "es"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 595.280029296875,
+    "height": 841.8900146484375
+   },
+   {
+    "number": 2,
+    "width": 595.280029296875,
+    "height": 841.8900146484375
+   },
+   {
+    "number": 3,
+    "width": 595.280029296875,
+    "height": 841.8900146484375
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:26:02.516214Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "CSR LABORATORIO",
+   "value": "CSR LABORATORIO",
+   "evidence": null
+  },
+  "report_id": {
+   "printed": "23757",
+   "value": "23757",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8476660882503844,
+     0.04840818529649344,
+     0.8849731182023954,
+     0.05792134839199201
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "9 de abril de 2024",
+   "value": "2024-04-09",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4644559024914007,
+     0.850317895511271,
+     0.5723103745406061,
+     0.8598310540756584
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "23757",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": {
+    "printed": "20/03/2024",
+    "value": "2024-03-20",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6485012715998699,
+      0.3896402558707614,
+      0.7158430044781806,
+      0.3991534144351488
+     ]
+    }
+   },
+   "plot": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.2963309852858608,
+     0.22971439644946476,
+     0.33363814340267084,
+     0.23922755501385215
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "23757",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Fosforo Disponible",
+    "value": "<7",
+    "unit": "mg/Kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 7.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.0,
+    "unit": "mg/kg"
+   },
+   "method": "Olsen",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44671394683190974,
+     0.5294474378777406,
+     0.4661036916793772,
+     0.538960596442128
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5291833647176218,
+     0.23166148846701365,
+     0.5386965232820092
+    ],
+    "unit_bbox": [
+     0.5247276036627654,
+     0.5306766014723139,
+     0.5586887121057702,
+     0.5390004339717053
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "23757",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Potasio Intercambiable",
+    "value": "164",
+    "unit": "mg/Kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 164.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 164.0,
+    "unit": "mg/kg"
+   },
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44348855149989724,
+     0.5478346145865821,
+     0.4693191926889057,
+     0.5573477731509695
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5475705776753529,
+     0.25644430552519476,
+     0.5570837362397403
+    ],
+    "unit_bbox": [
+     0.5247276036627654,
+     0.5490637781811554,
+     0.5586887121057702,
+     0.5573876106805468
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "23757",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Calcio Intercambiable",
+    "value": "3389",
+    "unit": "mg/Kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3389.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 3389.0,
+    "unit": "mg/kg"
+   },
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4392552681884306,
+     0.5662218275443132,
+     0.47374969599309674,
+     0.5757349861087006
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5659577543841945,
+     0.24817711206360912,
+     0.5754709129485818
+    ],
+    "unit_bbox": [
+     0.5247276036627654,
+     0.5674509911388864,
+     0.5586887121057702,
+     0.5757748236382778
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "23757",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Magnesio Intercambiable",
+    "value": "132",
+    "unit": "mg/Kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 132.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 132.0,
+    "unit": "mg/kg"
+   },
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44348855149989724,
+     0.5847515711356183,
+     0.4693191926889057,
+     0.5942647297000057
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5844874979754995,
+     0.2701521459708883,
+     0.5940006565398869
+    ],
+    "unit_bbox": [
+     0.5247276036627654,
+     0.5858382040966175,
+     0.5586887121057702,
+     0.5941620365960089
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "23757",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Sodio Intercambiable",
+    "value": "40",
+    "unit": "mg/Kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 40.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 40.0,
+    "unit": "mg/kg"
+   },
+   "method": "NH4Cl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6032812422291444,
+     0.4650903182465251,
+     0.6127943645446422
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.6030172053179151,
+     0.24536343333195257,
+     0.612530400131192
+    ],
+    "unit_bbox": [
+     0.524727654928685,
+     0.6043678751901436,
+     0.5586887633716898,
+     0.612691707689535
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "23757",
+   "parameter": "cec",
+   "printed": {
+    "label": "C.I.C. Efectiva",
+    "value": "20",
+    "unit": "meq/100g"
+   },
+   "value": {
+    "operator": "=",
+    "number": 20.0,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": {
+    "number": 20.0,
+    "unit": "cmol(+)/kg"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6216683826890963,
+     0.4650903182465251,
+     0.6311815412534837
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.6214044182756461,
+     0.19858663960919784,
+     0.6309175768400335
+    ],
+    "unit_bbox": [
+     0.5158578818480503,
+     0.6227550518989851,
+     0.5677525779580334,
+     0.6310788843983764
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Acidez Intercambiable Estimada",
+    "value": "1",
+    "unit": "meq/100g"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.0,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.6400556318957169,
+     0.46106297013411573,
+     0.6495687904601043
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.6397915949844877,
+     0.2505938900456759,
+     0.6493047535488751
+    ],
+    "unit_bbox": [
+     0.5158578305821306,
+     0.6412848317391797,
+     0.5677525266921137,
+     0.649608664238571
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "23757",
+   "parameter": "base_saturation",
+   "printed": {
+    "label": "Saturacion BASES",
+    "value": "93",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 93.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 93.0,
+    "unit": "%"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.6698457667749349,
+     0.4650903182465251,
+     0.6793589253393222
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.6695818023614847,
+     0.23172685251451133,
+     0.6790949609258721
+    ],
+    "unit_bbox": [
+     0.5364196168836308,
+     0.6710749666183976,
+     0.5468850929779224,
+     0.679398799117789
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "23757",
+   "parameter": "k_saturation",
+   "printed": {
+    "label": "Saturacion en K",
+    "value": "2",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 2.0,
+    "unit": "%"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.6882329434837764,
+     0.46106297013411573,
+     0.6977461020481638
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.6879689790703262,
+     0.21513714966408518,
+     0.6974821376347136
+    ],
+    "unit_bbox": [
+     0.5364196168836308,
+     0.6894621433272392,
+     0.5468850929779224,
+     0.6977859758266306
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "23757",
+   "parameter": "ca_saturation",
+   "printed": {
+    "label": "Saturacion en Ca",
+    "value": "85",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 85.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 85.0,
+    "unit": "%"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7067626508261919,
+     0.4650903182465251,
+     0.7162758093905793
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.7064986864127417,
+     0.22257755200722482,
+     0.7160118449771291
+    ],
+    "unit_bbox": [
+     0.5364196168836308,
+     0.7078493200360807,
+     0.5468850929779224,
+     0.7161731525354721
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "23757",
+   "parameter": "mg_saturation",
+   "printed": {
+    "label": "Saturacion en Mg",
+    "value": "6",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 6.0,
+    "unit": "%"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45255990217642283,
+     0.7252923581686075,
+     0.46106297013411573,
+     0.7348055167329949
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.7250283937551573,
+     0.22513400398725816,
+     0.7345415523195447
+    ],
+    "unit_bbox": [
+     0.5364196168836308,
+     0.7263790273784962,
+     0.5468850929779224,
+     0.7347028598778876
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "23757",
+   "parameter": "na_saturation",
+   "printed": {
+    "label": "Salinidad por Na [PSI]",
+    "value": "<1",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "<",
+    "number": 1.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 1.0,
+    "unit": "%"
+   },
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44671394683190974,
+     0.743679534877449,
+     0.4661036916793772,
+     0.7531926934418364
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.7434155704639989,
+     0.25002793992618527,
+     0.7529287290283863
+    ],
+    "unit_bbox": [
+     0.5364196168836308,
+     0.7447662040873377,
+     0.5468850929779224,
+     0.7530900365867291
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Relación (Ca+Mg)/K",
+    "value": "43",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 43.0,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7620667115862906,
+     0.4650903182465251,
+     0.771579870150678
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.7618027471728404,
+     0.23569424513394144,
+     0.7713159057372277
+    ],
+    "unit_bbox": [
+     0.5132372193037104,
+     0.7632959839275324,
+     0.5703692930265636,
+     0.7716198164269238
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "23757",
+   "parameter": "c_n_ratio",
+   "printed": {
+    "label": "Relación Ca/K",
+    "value": "40",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 40.0,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7804539607929111,
+     0.4650903182465251,
+     0.7899671193572985
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.780189996379461,
+     0.19920516292924442,
+     0.7897031549438482
+    ],
+    "unit_bbox": [
+     0.5132372193037104,
+     0.7816831606363739,
+     0.5703692930265636,
+     0.7900069931357653
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m14, m22)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m15",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Relación Ca/Mg",
+    "value": "15",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 15.0,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4479234636731744,
+     0.7988411375017527,
+     0.4650903182465251,
+     0.8083542960661401
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.7985771730883024,
+     0.20920201725241738,
+     0.8080903316526898
+    ],
+    "unit_bbox": [
+     0.5132372193037104,
+     0.8000703373452154,
+     0.5703692930265636,
+     0.8083941698446068
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m16",
+   "sample_id": "23757",
+   "parameter": "mg_k_ratio",
+   "printed": {
+    "label": "Relación Mg/K",
+    "value": "2,6",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.6,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.44570600758653584,
+     0.8172283142105942,
+     0.4673022376138462,
+     0.8267414727749816
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.8169643497971439,
+     0.20183214399817576,
+     0.8264775083615313
+    ],
+    "unit_bbox": [
+     0.5132372193037104,
+     0.818457586551836,
+     0.5703692930265636,
+     0.8267814190512274
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m17",
+   "sample_id": "23757",
+   "parameter": "ph",
+   "printed": {
+    "label": "PH en agua (1:2,5)",
+    "value": "8,78",
+    "unit": "U. pH"
+   },
+   "value": {
+    "operator": "=",
+    "number": 8.78,
+    "unit": "pH"
+   },
+   "canonical": {
+    "number": 8.78,
+    "unit": "pH"
+   },
+   "method": "Potenciometría (water 1:2.5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.1500156214589366,
+     0.471531214588066,
+     0.15952878908554635
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.14975160267215215,
+     0.22562067136207806,
+     0.15926475217431715
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.1512447759912875,
+     0.5566112632455756,
+     0.1595686084906789
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m18",
+   "sample_id": "23757",
+   "parameter": "ph",
+   "printed": {
+    "label": "PH en KCl (1:2,5)",
+    "value": "7,83",
+    "unit": "U. pH"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.83,
+    "unit": "pH"
+   },
+   "canonical": {
+    "number": 7.83,
+    "unit": "pH"
+   },
+   "method": "Potenciometría (KCl 1:2.5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.1684028072300005,
+     0.471531214588066,
+     0.1779159657943879
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.16813877031877128,
+     0.21735319593793462,
+     0.17765192888315867
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.16963195270012904,
+     0.5566112632455756,
+     0.1779557851995204
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m19",
+   "sample_id": "23757",
+   "parameter": "ec",
+   "printed": {
+    "label": "Cond. Elect. 25 ºC (1:5)",
+    "value": "0,261",
+    "unit": "mS/cm"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.261,
+    "unit": "dS/m"
+   },
+   "canonical": {
+    "number": 0.261,
+    "unit": "dS/m"
+   },
+   "method": "Potenciometría (1:5)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.437037812101792,
+     0.18678998393884202,
+     0.47596161536041787,
+     0.19630314250322942
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.1865259470276128,
+     0.25606142600461723,
+     0.1960391055920002
+    ],
+    "unit_bbox": [
+     0.5233165092256098,
+     0.1880192019067496,
+     0.5599356018024277,
+     0.19634303440614098
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m20",
+   "sample_id": "23757",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Nitrogeno Kjeldahl",
+    "value": "0,06",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.06,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 0.6,
+    "unit": "g/kg"
+   },
+   "method": "Kjeldahl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.2051772331454626,
+     0.471531214588066,
+     0.21469039170984996
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.2050557268678074,
+     0.2283158232876055,
+     0.2145688854321948
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.2064063786155911,
+     0.5566730386787009,
+     0.2147302111149825
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m21",
+   "sample_id": "23757",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Mat. Org. Oxidable",
+    "value": "0,99",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.99,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 0.99,
+    "unit": "%"
+   },
+   "method": "Dicromato",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.22384939862367317,
+     0.471531214588066,
+     0.23336255718806054
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.22358536171244395,
+     0.22823295192856238,
+     0.2330985202768313
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.22493601346022765,
+     0.5566730386787009,
+     0.23325984595961902
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m22",
+   "sample_id": "23757",
+   "parameter": "c_n_ratio",
+   "printed": {
+    "label": "Relacion C/N Oxid",
+    "value": "9,4",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 9.4,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.24223664783029372,
+     0.4673022376138462,
+     0.2517498063946811
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.24197253842128547,
+     0.2255351085422556,
+     0.25148569698567286
+    ],
+    "unit_bbox": [
+     0.51323727056963,
+     0.2433232626668482,
+     0.5703693442924831,
+     0.25164709516623956
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m14, m22)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "sample_id": "23757",
+   "parameter": "carbonate_total",
+   "printed": {
+    "label": "Caliza total (Carbonatos)",
+    "value": "26",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 26.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 26.0,
+    "unit": "%"
+   },
+   "method": "HCl",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.27573265168021577,
+     0.4650903182465251,
+     0.28524581024460316
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.27546861476898654,
+     0.267350796692897,
+     0.28498177333337393
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.2769617971503443,
+     0.5566730386787009,
+     0.2852856296497357
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m24",
+   "sample_id": "23757",
+   "parameter": "carbonate_active",
+   "printed": {
+    "label": "Caliza activa",
+    "value": "10",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 10.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 10.0,
+    "unit": "%"
+   },
+   "method": "Drouineau",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.2941199008868363,
+     0.4650903182465251,
+     0.3036330594512237
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.2938557914778281,
+     0.18950891914216123,
+     0.3033689500422155
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.29534904635696485,
+     0.5566730386787009,
+     0.30367287885635624
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m25",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Riesgo de Apelmazamiento [Ca/Na]",
+    "value": "97",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": 97.0,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Calculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.31250707759567786,
+     0.4650903182465251,
+     0.32202023616006525
+    ],
+    "label_bbox": null,
+    "unit_bbox": [
+     0.5132372193037104,
+     0.3137362411902511,
+     0.5703692930265636,
+     0.3220600736896425
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m26",
+   "sample_id": "23757",
+   "parameter": "sand",
+   "printed": {
+    "label": "Arena",
+    "value": "61",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 61.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 61.0,
+    "unit": "%"
+   },
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.376078350089745,
+     0.4650903182465251,
+     0.3855915086541324
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.37581424068073677,
+     0.14596560795023678,
+     0.3853273992451241
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.37716498305074425,
+     0.5566730386787009,
+     0.38548881555013564
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m27",
+   "sample_id": "23757",
+   "parameter": "silt",
+   "printed": {
+    "label": "Limo",
+    "value": "12",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 12.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 12.0,
+    "unit": "%"
+   },
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.4097168845732411,
+     0.4650903182465251,
+     0.41923004313762846
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.4094528476620119,
+     0.14086619974350634,
+     0.41896600622639923
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.4109460481678144,
+     0.5566730386787009,
+     0.4192698806672058
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m28",
+   "sample_id": "23757",
+   "parameter": "clay",
+   "printed": {
+    "label": "Arcilla",
+    "value": "27",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 27.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 27.0,
+    "unit": "%"
+   },
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4479234636731744,
+     0.4432129246720527,
+     0.4650903182465251,
+     0.45272608323644004
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.4429488515119339,
+     0.1491956300314937,
+     0.4524620100763213
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.44444208826662596,
+     0.5566730386787009,
+     0.45276592076601735
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m29",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Clasificacion USDA",
+    "value": "Fr-Arc-Aren",
+    "unit": "Sin Unidad"
+   },
+   "value": {
+    "operator": "=",
+    "number": null,
+    "unit": "SinUnidad"
+   },
+   "canonical": null,
+   "method": "Bouyoucos",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.4203062051858964,
+     0.47679723081683395,
+     0.4927276729742887,
+     0.48512109956511484
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.4767299891267831,
+     0.23367429100258502,
+     0.4862431476911705
+    ],
+    "unit_bbox": [
+     0.5132372193037104,
+     0.4780806589990116,
+     0.5703692930265636,
+     0.4864044914984029
+    ]
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "unparseable",
+      "severity": "error",
+      "message": "not a number: 'Fr-Arc-Aren'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m30",
+   "sample_id": "23757",
+   "parameter": "bulk_density",
+   "printed": {
+    "label": "Densidad aparente",
+    "value": "1,57",
+    "unit": "g/cc"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.57,
+    "unit": "g/cm3"
+   },
+   "canonical": {
+    "number": 1.57,
+    "unit": "g/cm3"
+   },
+   "method": "Gravimetría/Cálculo",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.4953812389957434,
+     0.471531214588066,
+     0.5048943975601308
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.49511720208451415,
+     0.22902172936762052,
+     0.5046303606489015
+    ],
+    "unit_bbox": [
+     0.5309767654649798,
+     0.4964678719567426,
+     0.5523851058969341,
+     0.504791704456134
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m31",
+   "sample_id": "23757",
+   "parameter": "field_capacity",
+   "printed": {
+    "label": "Capacidad de Campo",
+    "value": "25,9",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 25.9,
+    "unit": "%"
+   },
+   "canonical": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5137684519534744,
+     0.47153116332214645,
+     0.5232816105178618
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5135044150422452,
+     0.24568710071538516,
+     0.5230175736066326
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.5149976155480477,
+     0.5566730386787009,
+     0.5233214480474391
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m32",
+   "sample_id": "23757",
+   "parameter": "wilting_point",
+   "printed": {
+    "label": "Punto de marchitamiento",
+    "value": "16,6",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 16.6,
+    "unit": "%"
+   },
+   "canonical": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5321556286623159,
+     0.47153116332214645,
+     0.5416687872267033
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5318915555021972,
+     0.27069028432899267,
+     0.5414047140665845
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.5333847922568892,
+     0.5566730386787009,
+     0.5417086247562806
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m33",
+   "sample_id": "23757",
+   "parameter": "available_water",
+   "printed": {
+    "label": "Agua Útil",
+    "value": "9,3",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 9.3,
+    "unit": "%"
+   },
+   "canonical": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.5505428053711574,
+     0.4673022376138462,
+     0.5600559639355448
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5502787684599282,
+     0.1670268652899785,
+     0.5597919270243156
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.5517719689657308,
+     0.5566730386787009,
+     0.5600958014651222
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m34",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Grado de Saturación de Agua",
+    "value": "40,6",
+    "unit": "% p/p"
+   },
+   "value": {
+    "operator": "=",
+    "number": 40.6,
+    "unit": "%"
+   },
+   "canonical": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44127114667917827,
+     0.5690725489624625,
+     0.47153116332214645,
+     0.5785857075268499
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5688085120512333,
+     0.26088565157138244,
+     0.5783216706156207
+    ],
+    "unit_bbox": [
+     0.5267434821535131,
+     0.5703017125570358,
+     0.5566730386787009,
+     0.5786255450564272
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m35",
+   "sample_id": "23757",
+   "parameter": "other",
+   "printed": {
+    "label": "Permeabilidad",
+    "value": "7,7",
+    "unit": "mm/h"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.7,
+    "unit": "mm/h"
+   },
+   "canonical": null,
+   "method": "Gravimetría/Cálculo",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.44570600758653584,
+     0.5990052144752546,
+     0.4673022376138462,
+     0.608518373039642
+    ],
+    "label_bbox": [
+     0.10845310419244487,
+     0.5987411413151358,
+     0.20093520828522882,
+     0.6082543361284127
+    ],
+    "unit_bbox": [
+     0.526945059749404,
+     0.6000918474362538,
+     0.5566745253903694,
+     0.6084156436867556
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  }
+ ],
+ "lab_advice": [
+  {
+   "id": "i1",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m17",
+   "crop": null,
+   "text": "Muy Acido 5,50 Normal 8,50 MuyBasico",
+   "evidence": null
+  },
+  {
+   "id": "i2",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m18",
+   "crop": null,
+   "text": "Muy Acido 5,50 Normal 8,50 MuyBasico",
+   "evidence": null
+  },
+  {
+   "id": "i3",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m19",
+   "crop": null,
+   "text": "Bajo 0,100 Normal 0,850 Salino",
+   "evidence": null
+  },
+  {
+   "id": "i4",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m20",
+   "crop": null,
+   "text": "Pobre 0,10 Normal 0,40 Alto",
+   "evidence": null
+  },
+  {
+   "id": "i5",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m21",
+   "crop": null,
+   "text": "Pobre 1,50 Normal 3,50 Exceso",
+   "evidence": null
+  },
+  {
+   "id": "i6",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m22",
+   "crop": null,
+   "text": "Mineraliz 7,0 Normal 14,0 Fresca",
+   "evidence": null
+  },
+  {
+   "id": "i7",
+   "kind": "note",
+   "sample_id": "23757",
+   "measurement_id": "m22",
+   "crop": null,
+   "text": "Indica si está muy mineralizada o demasiado fresca.",
+   "evidence": null
+  },
+  {
+   "id": "i8",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m23",
+   "crop": null,
+   "text": "Bajo 10 Normal 35 Calizo",
+   "evidence": null
+  },
+  {
+   "id": "i9",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m24",
+   "crop": null,
+   "text": "Bajo 5 Normal 10 Calizo",
+   "evidence": null
+  },
+  {
+   "id": "i10",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m25",
+   "crop": null,
+   "text": "Riesgo+ 10 Riesgo 16 No Riesgo 100 Alto Ca",
+   "evidence": null
+  },
+  {
+   "id": "i11",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m26",
+   "crop": null,
+   "text": "Bajo 40 Normal 80 Exceso",
+   "evidence": null
+  },
+  {
+   "id": "i12",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m27",
+   "crop": null,
+   "text": "Bajo 10 Normal 40 Exceso",
+   "evidence": null
+  },
+  {
+   "id": "i13",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m28",
+   "crop": null,
+   "text": "Bajo 10 Normal 40 Exceso",
+   "evidence": null
+  },
+  {
+   "id": "i14",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m30",
+   "crop": null,
+   "text": "Poroso 1,40 Den.Media 1,55 Denso",
+   "evidence": null
+  },
+  {
+   "id": "i15",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m31",
+   "crop": null,
+   "text": "Bajo 20,0 Medio 30,0 Alto",
+   "evidence": null
+  },
+  {
+   "id": "i16",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m32",
+   "crop": null,
+   "text": "Bajo 8,0 Medio 13,0 Alto",
+   "evidence": null
+  },
+  {
+   "id": "i17",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m33",
+   "crop": null,
+   "text": "Bajo 13,0 Medio 27,0 Alto",
+   "evidence": null
+  },
+  {
+   "id": "i18",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m34",
+   "crop": null,
+   "text": "Bajo 40,0 Medio 50,0 Alto",
+   "evidence": null
+  },
+  {
+   "id": "i19",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": "m35",
+   "crop": null,
+   "text": "Lenta 5,0 Moderada 20,0 Rápida",
+   "evidence": null
+  },
+  {
+   "id": "i20",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Porosidad / Densidad: Suelo Denso (En función de la densidad aparente)",
+   "evidence": null
+  },
+  {
+   "id": "i21",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Velocidad de Infiltración: Moderada (En función de la permeabilidad)",
+   "evidence": null
+  },
+  {
+   "id": "i22",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Evaluación de la Salinidad: Suelo No Salino (En función de la Conductividad Eléctrica)",
+   "evidence": null
+  },
+  {
+   "id": "i23",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Sodificación del Suelo: Suelo No Sódico (Teniendo en cuenta el PSI(%))",
+   "evidence": null
+  },
+  {
+   "id": "i24",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Nivel de Materia Orgánica: Pobre en M.O. (Para considerar Enmiendas Orgánicas)",
+   "evidence": null
+  },
+  {
+   "id": "i25",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Estudio del pH del suelo: Alcalino-Ligero (Importante para la asimilación de nutrientes)",
+   "evidence": null
+  },
+  {
+   "id": "i26",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Niveles de Caliza: Exceso de Caliza (Para considerar Enmiendas Calizas)",
+   "evidence": null
+  },
+  {
+   "id": "i27",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Contenido en Yeso: No es Yesífero (Posibles problemas con el exceso de Yeso)",
+   "evidence": null
+  },
+  {
+   "id": "i28",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Nivel de Fertilidad: Bajo P y Mg (Teniendo en cuenta los niveles de P, K y Mg)",
+   "evidence": null
+  },
+  {
+   "id": "i29",
+   "kind": "rating",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Exceso de Nutrientes: Ninguno (Nutrientes que estarían en exceso)",
+   "evidence": null
+  },
+  {
+   "id": "i30",
+   "kind": "note",
+   "sample_id": "23757",
+   "measurement_id": null,
+   "crop": null,
+   "text": "Suelo con poca cantidad de materia orgánica, necesita de enmiendas orgánicas.",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.11712129967718876,
+     0.5685912724563683,
+     0.5340262161609044,
+     0.5769151049557597
+    ]
+   }
+  }
+ ],
+ "warnings": []
+}

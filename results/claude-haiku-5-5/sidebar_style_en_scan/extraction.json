@@ -1,0 +1,1124 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "read_locate",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:29:29.806245Z"
+ },
+ "lab_name": {
+  "raw": "Prairie Ridge Analytical Services",
+  "value": "Prairie Ridge Analytical Services",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.7113988001263025,
+    0.16225,
+    0.8433849068519104,
+    0.18625
+   ],
+   "word_ids": [
+    "p1_w19",
+    "p1_w20",
+    "p1_w21",
+    "p1_w22",
+    "p1_w23",
+    "p1_w24",
+    "p1_w25"
+   ],
+   "source_text": "Prairie County Ridge Line Analytical Rd Services"
+  }
+ },
+ "report_id": {
+  "raw": "LAB/736152",
+  "value": "LAB/736152",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.17366592990211557,
+    0.10275,
+    0.23555415219450584,
+    0.11575
+   ],
+   "word_ids": [
+    "p1_w5"
+   ],
+   "source_text": "LAB/736152"
+  }
+ },
+ "report_date": {
+  "raw": "01/08/2025",
+  "value": "2025-08-01",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.362488159141143,
+    0.106,
+    0.4215345753078623,
+    0.11925
+   ],
+   "word_ids": [
+    "p1_w8"
+   ],
+   "source_text": "01/08/2025"
+  }
+ },
+ "languages": [
+  "en"
+ ],
+ "samples": [
+  {
+   "sample_id": "S611584",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7113988001263025,
+     0.2795,
+     0.7533943795389959,
+     0.29175
+    ],
+    "word_ids": [
+     "p1_w51"
+    ],
+    "source_text": "S611584"
+   },
+   "depth_cm": {
+    "raw": "0-20 cm",
+    "value": {
+     "top_cm": 0.0,
+     "bottom_cm": 20.0
+    },
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7041364066940322,
+      0.41125,
+      0.7442374486896116,
+      0.42325
+     ],
+     "word_ids": [
+      "p1_w82",
+      "p1_w83"
+     ],
+     "source_text": "0-20 cm"
+    }
+   },
+   "sampling_date": {
+    "raw": "19/07/2025",
+    "value": "2025-07-19",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7098200189453742,
+      0.312,
+      0.7666561414587938,
+      0.325
+     ],
+     "word_ids": [
+      "p1_w60"
+     ],
+     "source_text": "19/07/2025"
+    }
+   },
+   "field_or_plot": {
+    "raw": "New Duncanberg",
+    "value": "New Duncanberg",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.7088727502368172,
+      0.379,
+      0.791916640353647,
+      0.392
+     ],
+     "word_ids": [
+      "p1_w72",
+      "p1_w73"
+     ],
+     "source_text": "New Duncanberg"
+    }
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "S611584",
+   "parameter": "organic_matter",
+   "raw_label": "Organic matter",
+   "operator": "=",
+   "raw_value": "3.78",
+   "value": 3.78,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 3.78,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.12819703189137985,
+     0.18575,
+     0.15693084938427534,
+     0.2005
+    ],
+    "word_ids": [
+     "p1_w26"
+    ],
+    "source_text": "3.78"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.12851278812756553,
+     0.16325,
+     0.19197979160088413,
+     0.17475
+    ],
+    "word_ids": [
+     "p1_w12",
+     "p1_w13"
+    ],
+    "source_text": "Organic matter"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.19766340385222608,
+     0.1875,
+     0.209977897063467,
+     0.199
+    ],
+    "word_ids": [
+     "p1_w27"
+    ],
+    "source_text": "%"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3.78'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m2",
+   "sample_id": "S611584",
+   "parameter": "total_nitrogen",
+   "raw_label": "Total nitrogen",
+   "operator": "=",
+   "raw_value": "0.57",
+   "value": 0.57,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 0.57,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.31954531101989264,
+     0.1885,
+     0.34922639722134513,
+     0.2035
+    ],
+    "word_ids": [
+     "p1_w28"
+    ],
+    "source_text": "0.57"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.31891379854752133,
+     0.16525,
+     0.37669718976949795,
+     0.17825
+    ],
+    "word_ids": [
+     "p1_w14",
+     "p1_w15"
+    ],
+    "source_text": "Total nitrogen"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.57'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m3",
+   "sample_id": "S611584",
+   "parameter": "p_available",
+   "raw_label": "Available phosphorus",
+   "operator": "=",
+   "raw_value": "35",
+   "value": 35.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 35.0,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5077360277865488,
+     0.1915,
+     0.5266814019576886,
+     0.206
+    ],
+    "word_ids": [
+     "p1_w29"
+    ],
+    "source_text": "35"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5080517840227344,
+     0.16825,
+     0.5980423113356489,
+     0.18125
+    ],
+    "word_ids": [
+     "p1_w16",
+     "p1_w17"
+    ],
+    "source_text": "Available phosphorus"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5794126934006947,
+     0.1935,
+     0.6059362172402905,
+     0.206
+    ],
+    "word_ids": [
+     "p1_w30"
+    ],
+    "source_text": "mg/kg"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '35'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m4",
+   "sample_id": "S611584",
+   "parameter": "k_exchangeable",
+   "raw_label": "Exchangeable potassium",
+   "operator": "=",
+   "raw_value": "88",
+   "value": 88.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 88.0,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.12282917587622355,
+     0.2625,
+     0.14366908746447743,
+     0.27875
+    ],
+    "word_ids": [
+     "p1_w43"
+    ],
+    "source_text": "88"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.12377644458478054,
+     0.24075,
+     0.22671297758130723,
+     0.25325
+    ],
+    "word_ids": [
+     "p1_w35",
+     "p1_w36"
+    ],
+    "source_text": "Exchangeable potassium"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '88'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m5",
+   "sample_id": "S611584",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Exchangeable calcium",
+   "operator": "=",
+   "raw_value": "5571",
+   "value": 5571.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 5571.0,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.31670350489422167,
+     0.265,
+     0.34827912851278814,
+     0.2815
+    ],
+    "word_ids": [
+     "p1_w45"
+    ],
+    "source_text": "5571"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.31607199242185036,
+     0.243,
+     0.4057467634985791,
+     0.256
+    ],
+    "word_ids": [
+     "p1_w37",
+     "p1_w38"
+    ],
+    "source_text": "Exchangeable calcium"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '5571'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m6",
+   "sample_id": "S611584",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Exchangeable magnesium",
+   "operator": "=",
+   "raw_value": "99",
+   "value": 99.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 99.0,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5052099778970635,
+     0.268,
+     0.5241553520682033,
+     0.28275
+    ],
+    "word_ids": [
+     "p1_w47"
+    ],
+    "source_text": "99"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5045784654246921,
+     0.24575,
+     0.6094095358383328,
+     0.2585
+    ],
+    "word_ids": [
+     "p1_w39",
+     "p1_w40"
+    ],
+    "source_text": "Exchangeable magnesium"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '99'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m7",
+   "sample_id": "S611584",
+   "parameter": "na_exchangeable",
+   "raw_label": "Exchangeable sodium",
+   "operator": "=",
+   "raw_value": "253",
+   "value": 253.0,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 253.0,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.12093463845910957,
+     0.3405,
+     0.14524786864540576,
+     0.35575
+    ],
+    "word_ids": [
+     "p1_w64"
+    ],
+    "source_text": "253"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.11998736975055257,
+     0.318,
+     0.21029365329965266,
+     0.3305
+    ],
+    "word_ids": [
+     "p1_w54",
+     "p1_w55"
+    ],
+    "source_text": "Exchangeable sodium"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '253'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m8",
+   "sample_id": "S611584",
+   "parameter": "fe_available",
+   "raw_label": "Available iron",
+   "operator": "=",
+   "raw_value": "3.5",
+   "value": 3.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 3.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3132301862961793,
+     0.342,
+     0.3334385854120619,
+     0.35775
+    ],
+    "word_ids": [
+     "p1_w66"
+    ],
+    "source_text": "3.5"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3129144300599937,
+     0.3195,
+     0.36785601515629934,
+     0.3325
+    ],
+    "word_ids": [
+     "p1_w56",
+     "p1_w57"
+    ],
+    "source_text": "Available iron"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '3.5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m9",
+   "sample_id": "S611584",
+   "parameter": "mn_available",
+   "raw_label": "Available manganese",
+   "operator": "=",
+   "raw_value": "29.9",
+   "value": 29.9,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 29.9,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5020524155352069,
+     0.34425,
+     0.5317335017366593,
+     0.35925
+    ],
+    "word_ids": [
+     "p1_w68"
+    ],
+    "source_text": "29.9"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.5014209030628355,
+     0.322,
+     0.5879381117777076,
+     0.334
+    ],
+    "word_ids": [
+     "p1_w58",
+     "p1_w59"
+    ],
+    "source_text": "Available manganese"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '29.9'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m10",
+   "sample_id": "S611584",
+   "parameter": "zn_available",
+   "raw_label": "Available zinc",
+   "operator": "=",
+   "raw_value": "0.3",
+   "value": 0.3,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 0.3,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.11746131986106725,
+     0.41825,
+     0.1367224502683928,
+     0.43325
+    ],
+    "word_ids": [
+     "p1_w84"
+    ],
+    "source_text": "0.3"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.11714556362488159,
+     0.3955,
+     0.17556046731922956,
+     0.40725
+    ],
+    "word_ids": [
+     "p1_w74",
+     "p1_w75"
+    ],
+    "source_text": "Available zinc"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '0.3'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m11",
+   "sample_id": "S611584",
+   "parameter": "cu_available",
+   "raw_label": "Available copper",
+   "operator": "=",
+   "raw_value": "6.5",
+   "value": 6.5,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 6.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.31038838017050835,
+     0.41875,
+     0.33091253552257655,
+     0.435
+    ],
+    "word_ids": [
+     "p1_w86"
+    ],
+    "source_text": "6.5"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.30912535522576573,
+     0.3965,
+     0.37953899589516893,
+     0.40925
+    ],
+    "word_ids": [
+     "p1_w76",
+     "p1_w77"
+    ],
+    "source_text": "Available copper"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '6.5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m12",
+   "sample_id": "S611584",
+   "parameter": "b_available",
+   "raw_label": "Available boron",
+   "operator": "=",
+   "raw_value": "1.87",
+   "value": 1.87,
+   "raw_unit": "mg/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1.87,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4995263656457215,
+     0.42075,
+     0.528260183138617,
+     0.43525
+    ],
+    "word_ids": [
+     "p1_w88"
+    ],
+    "source_text": "1.87"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4988948531733502,
+     0.399,
+     0.5629933691190401,
+     0.40925
+    ],
+    "word_ids": [
+     "p1_w78",
+     "p1_w79"
+    ],
+    "source_text": "Available boron"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '1.87'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m13",
+   "sample_id": "S611584",
+   "parameter": "ph",
+   "raw_label": "pH (water)",
+   "operator": "=",
+   "raw_value": "7.29",
+   "value": 7.29,
+   "raw_unit": null,
+   "unit": "pH",
+   "value_in_unit": 7.29,
+   "method": "water",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.16387748658035997,
+     0.5035,
+     0.1840858856962425,
+     0.5155
+    ],
+    "word_ids": [
+     "p1_w100"
+    ],
+    "source_text": "7.29"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.10262077676034102,
+     0.5035,
+     0.15882538680138933,
+     0.5155
+    ],
+    "word_ids": [
+     "p1_w98",
+     "p1_w99"
+    ],
+    "source_text": "pH (water):"
+   },
+   "unit_evidence": null,
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '7.29'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m14",
+   "sample_id": "S611584",
+   "parameter": "cec",
+   "raw_label": "C.E.C. (meq/100 g)",
+   "operator": "=",
+   "raw_value": "29.6",
+   "value": 29.6,
+   "raw_unit": "meq/100 g",
+   "unit": "cmol(+)/kg",
+   "value_in_unit": 29.6,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.20239974739501104,
+     0.51725,
+     0.2241869276918219,
+     0.5305
+    ],
+    "word_ids": [
+     "p1_w110"
+    ],
+    "source_text": "29.6"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.1000947268708557,
+     0.5165,
+     0.1992421850331544,
+     0.5305
+    ],
+    "word_ids": [
+     "p1_w107",
+     "p1_w108",
+     "p1_w109"
+    ],
+    "source_text": "C.E.C. (meq/100 g):"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.13040732554467951,
+     0.51675,
+     0.1992421850331544,
+     0.5305
+    ],
+    "word_ids": [
+     "p1_w108",
+     "p1_w109"
+    ],
+    "source_text": "(meq/100 g):"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '29.6'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m15",
+   "sample_id": "S611584",
+   "parameter": "silt",
+   "raw_label": "Silt %",
+   "operator": "=",
+   "raw_value": "34.5",
+   "value": 34.5,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 34.5,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4322702873381749,
+     0.503,
+     0.45500473634354277,
+     0.517
+    ],
+    "word_ids": [
+     "p1_w103"
+    ],
+    "source_text": "34.5"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.39785285759393746,
+     0.5025,
+     0.4287969687401326,
+     0.5165
+    ],
+    "word_ids": [
+     "p1_w101",
+     "p1_w102"
+    ],
+    "source_text": "Silt %:"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.41806125670982003,
+     0.50275,
+     0.4287969687401326,
+     0.5165
+    ],
+    "word_ids": [
+     "p1_w102"
+    ],
+    "source_text": "%:"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '34,5'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m16",
+   "sample_id": "S611584",
+   "parameter": "clay",
+   "raw_label": "Clay %",
+   "operator": "=",
+   "raw_value": "22.1",
+   "value": 22.1,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 22.1,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.43763814335333123,
+     0.518,
+     0.4584780549415851,
+     0.532
+    ],
+    "word_ids": [
+     "p1_w113"
+    ],
+    "source_text": "22.1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.39753710135775183,
+     0.517,
+     0.43574360593621725,
+     0.5315
+    ],
+    "word_ids": [
+     "p1_w111",
+     "p1_w112"
+    ],
+    "source_text": "Clay %:"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.4202715503631197,
+     0.51775,
+     0.43574360593621725,
+     0.5315
+    ],
+    "word_ids": [
+     "p1_w112"
+    ],
+    "source_text": "%:"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '22.1'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "m17",
+   "sample_id": "S611584",
+   "parameter": "sand",
+   "raw_label": "Sand %",
+   "operator": "=",
+   "raw_value": "43.4",
+   "value": 43.4,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 43.4,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.14524786864540576,
+     0.53325,
+     0.16671929270603095,
+     0.54575
+    ],
+    "word_ids": [
+     "p1_w116"
+    ],
+    "source_text": "43.4"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.09914745816229871,
+     0.53275,
+     0.14145879381117776,
+     0.54525
+    ],
+    "word_ids": [
+     "p1_w114",
+     "p1_w115"
+    ],
+    "source_text": "Sand %:"
+   },
+   "unit_evidence": {
+    "page": 1,
+    "bbox": [
+     0.12756551941900854,
+     0.533,
+     0.14145879381117776,
+     0.54525
+    ],
+    "word_ids": [
+     "p1_w115"
+    ],
+    "source_text": "%:"
+   },
+   "checks": [
+    {
+     "rule": "reread_agrees",
+     "severity": "info",
+     "message": "page re-read gives '43.4'",
+     "word_ids": []
+    }
+   ],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [],
+ "warnings": [
+  "The total nitrogen unit is printed as ‰ (per mille) on the page; copied as printed. The pH medium is printed as 'water', recorded in method."
+ ]
+}

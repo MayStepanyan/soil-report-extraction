@@ -1,0 +1,4091 @@
+{
+ "schema_version": "1.0",
+ "document": {
+  "sha256": "ff49c82b01256207798a340efbf2798723470e9a7e9fa3c5b3c35670b7824928",
+  "kind": "pdf",
+  "languages": [
+   "en"
+  ],
+  "pages": [
+   {
+    "number": 1,
+    "width": 595.0,
+    "height": 842.0
+   },
+   {
+    "number": 2,
+    "width": 595.0,
+    "height": 842.0
+   },
+   {
+    "number": 3,
+    "width": 595.0,
+    "height": 842.0
+   }
+  ]
+ },
+ "extractor": {
+  "pipeline_version": "0.1.0",
+  "model": "anthropic:claude-haiku-5-5",
+  "prompt_version": "c10",
+  "created_at": "2026-12-02T15:25:10.551330Z"
+ },
+ "report": {
+  "lab_name": {
+   "printed": "Environmental Analysis Laboratory",
+   "value": "Environmental Analysis Laboratory",
+   "evidence": null
+  },
+  "report_id": {
+   "printed": "K4654/1",
+   "value": "K4654/1",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6091596843815651,
+     0.28891330093782475,
+     0.6441119538635767,
+     0.2954453674461383
+    ]
+   }
+  },
+  "report_date": {
+   "printed": "19/03/2021",
+   "value": "2021-03-19",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.17045559923188025,
+     0.8376069057582393,
+     0.21929190499441964,
+     0.8441389722665529
+    ]
+   }
+  }
+ },
+ "samples": [
+  {
+   "id": "Native Pasture",
+   "printed": true,
+   "depth_cm": null,
+   "sampling_date": {
+    "printed": "XX/XX/2021",
+    "value": null,
+    "evidence": null
+   },
+   "plot": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5943697376411502,
+     0.23730996102448598,
+     0.6585931345194328,
+     0.24384202753279952
+    ]
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "m1",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Soluble Calcium (mg/kg)",
+    "value": "298",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 298.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 298.0,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S10 - Morgan 1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6184033818605568,
+     0.302277879873534,
+     0.6369099592962185,
+     0.3101163669323411
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3024804122091189,
+     0.1636228801823464,
+     0.30835925032010836
+    ],
+    "unit_bbox": [
+     0.13358344070049896,
+     0.3024804122091189,
+     0.1636228801823464,
+     0.30835925032010836
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m2",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Soluble Magnesium (mg/kg)",
+    "value": "64",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 64.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 64.0,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S10 - Morgan 1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.314035628583822,
+     0.6335134810760241,
+     0.32187411564262913
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.31423816091940693,
+     0.17702364881499474,
+     0.32011699903039637
+    ],
+    "unit_bbox": [
+     0.14698422215565915,
+     0.31423816091940693,
+     0.17702364881499474,
+     0.32011699903039637
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m3",
+   "sample_id": "Native Pasture",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Soluble Potassium (mg/kg)",
+    "value": "<25",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 25.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 25.0,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S10 - Morgan 1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6184033818605568,
+     0.32579337729411,
+     0.6372183663504464,
+     0.33363186435291714
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.32599583714138586,
+     0.17333153476234245,
+     0.3318746752523753
+    ],
+    "unit_bbox": [
+     0.14329210810300683,
+     0.32599583714138586,
+     0.17333153476234245,
+     0.3318746752523753
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m4",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Soluble Phosphorus (mg/kg)",
+    "value": "3.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 3.3,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S10 - Morgan 1",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.33755105351608894,
+     0.6356749975380778,
+     0.34538954057489607
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.33775358585167387,
+     0.17978899018103336,
+     0.3436324239626633
+    ],
+    "unit_bbox": [
+     0.1497495506991859,
+     0.33775358585167387,
+     0.17978899018103336,
+     0.3436324239626633
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m5",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Phosphorus (mg/kg P) Bray 1",
+    "value": "6.3",
+    "unit": "mg/kg P"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.3,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 9E2 (Bray 1)",
+   "basis": "measured",
+   "chemical_form": "P",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.34930880222637695,
+     0.6356749975380778,
+     0.3571472892851841
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m6",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Phosphorus (mg/kg P) Colwell",
+    "value": "19",
+    "unit": "mg/kg P"
+   },
+   "value": {
+    "operator": "=",
+    "number": 19.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 19.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 9B2 (Colwell)",
+   "basis": "measured",
+   "chemical_form": "P",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.3610664784483559,
+     0.6335134810760241,
+     0.368904965507163
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.36126901078394075,
+     0.5158731925387342,
+     0.36780104104809974
+    ],
+    "unit_bbox": [
+     0.11739569912437631,
+     0.36126901078394075,
+     0.15529522294757747,
+     0.36714784889493024
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Phosphorus (mg/kg P) Colwell' but the cited words say 'Phosphorus (mg/kg P) **Rayment & Lyons 2011 - 9B2 (Colwell)'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m7",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Phosphorus (mg/kg P) Bray 2",
+    "value": "14",
+    "unit": "mg/kg P"
+   },
+   "value": {
+    "operator": "=",
+    "number": 14.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 14.0,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S3A (Bray 2)",
+   "basis": "measured",
+   "chemical_form": "P",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.37282422715864383,
+     0.6335134810760241,
+     0.380662714217451
+    ],
+    "label_bbox": null,
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m8",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Nitrate Nitrogen (mg/kg N)",
+    "value": "9.3",
+    "unit": "mg/kg N"
+   },
+   "value": {
+    "operator": "=",
+    "number": 9.3,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "N",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.38458197586893184,
+     0.6356749975380778,
+     0.392420462927739
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3847844357162077,
+     0.17008699048467044,
+     0.3906632738271972
+    ],
+    "unit_bbox": [
+     0.1317282412232471,
+     0.3847844357162077,
+     0.17008699048467044,
+     0.3906632738271972
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m9",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Ammonium Nitrogen (mg/kg N)",
+    "value": "1.3",
+    "unit": "mg/kg N"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.3,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Inhouse S37 (KCl)",
+   "basis": "measured",
+   "chemical_form": "N",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.39633965209091077,
+     0.6356749975380778,
+     0.40417813914971795
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3965421844264957,
+     0.18949098987739627,
+     0.40242102253748513
+    ],
+    "unit_bbox": [
+     0.15113222779346114,
+     0.3965421844264957,
+     0.18949098987739627,
+     0.40242102253748513
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m10",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Sulfur (mg/kg S)",
+    "value": "1.8",
+    "unit": "mg/kg S"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.8,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": null,
+   "basis": "measured",
+   "chemical_form": "S",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.4080974008011988,
+     0.6356749975380778,
+     0.41593588786000596
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.40829989689262913,
+     0.1307964805795365,
+     0.4141787350036186
+    ],
+    "unit_bbox": [
+     0.09289694393382353,
+     0.40829989689262913,
+     0.1307964805795365,
+     0.4141787350036186
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m11",
+   "sample_id": "Native Pasture",
+   "parameter": "ph",
+   "printed": {
+    "label": "pH",
+    "value": "5.81",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.81,
+    "unit": null
+   },
+   "canonical": {
+    "number": 5.81,
+    "unit": "pH"
+   },
+   "method": "Rayment & Lyons 2011 - 4A1 (1:5 Water)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.41985511326733227,
+     0.6381471265263918,
+     0.4276936003261394
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.42005760935876263,
+     0.07764262351669184,
+     0.42593644746975207
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m12",
+   "sample_id": "Native Pasture",
+   "parameter": "ec",
+   "printed": {
+    "label": "Electrical Conductivity (dS/m)",
+    "value": "0.045",
+    "unit": "dS/m"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.045,
+    "unit": "dS/m"
+   },
+   "canonical": {
+    "number": 0.045,
+    "unit": "dS/m"
+   },
+   "method": "Rayment & Lyons 2011 - 3A1 (1:5 Water)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6137815331210609,
+     0.4316128257334657,
+     0.6415436560366334,
+     0.43945131279227284
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.43181532182489607,
+     0.18443450927734376,
+     0.43769415993588556
+    ],
+    "unit_bbox": [
+     0.158554743919052,
+     0.43181532182489607,
+     0.18443450927734376,
+     0.43769415993588556
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m13",
+   "sample_id": "Native Pasture",
+   "parameter": "organic_matter",
+   "printed": {
+    "label": "Estimated Organic Matter (% OM)",
+    "value": "3.6",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3.6,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 3.6,
+    "unit": "%"
+   },
+   "method": "Calculation: Total Carbon x 1.75",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.44337053819959915,
+     0.6356749975380778,
+     0.45120902525840634
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.44357303429102957,
+     0.1982994913053112,
+     0.449451872402019
+    ],
+    "unit_bbox": [
+     0.16964939662388392,
+     0.44357303429102957,
+     0.17981560971556593,
+     0.449451872402019
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m14",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Exchangeable Calcium (cmol(+)/kg)",
+    "value": "2.44",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.44,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.45512825066573265,
+     0.6381471265263918,
+     0.4629667377245398
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.467088495467451,
+     0.2736102961692489,
+     0.4973384829994619
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.4,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Exchangeable Calcium (cmol(+)/kg)' but the cited words say 'Exchangeable Calcium (cmol+/kg)'"
+     },
+     {
+      "rule": "unit_mismatch",
+      "severity": "warn",
+      "message": "unit 'cmol(+)/kg' cannot be converted to mg/kg by a pure unit change"
+     },
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     },
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m14, m16)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m15",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Exchangeable Calcium (kg/ha)",
+    "value": "1095",
+    "unit": "kg/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1095.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6147058823529412,
+     0.46688599937602066,
+     0.6393820882845326,
+     0.4747244864348278
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.467088495467451,
+     0.2602102840647978,
+     0.47362052573161
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.46774168762062057,
+     0.2602102840647978,
+     0.47362052573161
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m16",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Exchangeable Calcium (mg/kg)",
+    "value": "489",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 489.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 489.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6184033818605568,
+     0.4786437118421541,
+     0.6369099592962185,
+     0.4864821989009612
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.467088495467451,
+     0.26298061338793327,
+     0.48537823819774345
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.479499400086754,
+     0.26298061338793327,
+     0.48537823819774345
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m14, m16)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m17",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Exchangeable Magnesium (cmol(+)/kg)",
+    "value": "0.57",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.57,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.49040142430828754,
+     0.6381471265263918,
+     0.4982399113670947
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5023616328658514,
+     0.2736102961692489,
+     0.5326116566420168
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.4,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Exchangeable Magnesium (cmol(+)/kg)' but the cited words say 'Exchangeable Magnesium (cmol+/kg)'"
+     },
+     {
+      "rule": "unit_mismatch",
+      "severity": "warn",
+      "message": "unit 'cmol(+)/kg' cannot be converted to mg/kg by a pure unit change"
+     },
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     },
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m17, m19)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m18",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Exchangeable Magnesium (kg/ha)",
+    "value": "155",
+    "unit": "kg/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 155.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6184033818605568,
+     0.502159136774421,
+     0.6369099592962185,
+     0.5099976238332282
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5023616328658514,
+     0.2602102840647978,
+     0.508893699374165
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.5030148612631755,
+     0.2602102840647978,
+     0.508893699374165
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m19",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Exchangeable Magnesium (mg/kg)",
+    "value": "69",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 69.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 69.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.5139168492405545,
+     0.6335134810760241,
+     0.5217553362993617
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5023616328658514,
+     0.17057783623703388,
+     0.5082404709768409
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.514772573729309,
+     0.26298061338793327,
+     0.5206514118402984
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.7,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     },
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m17, m19)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m20",
+   "sample_id": "Native Pasture",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable Potassium (cmol(+)/kg)",
+    "value": "<0.12",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 0.12,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6137815331210609,
+     0.5256745979508425,
+     0.641847600856749,
+     0.5335130850096497
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5376348065084063,
+     0.2736102961692489,
+     0.5678847940404171
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.4,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Exchangeable Potassium (cmol(+)/kg)' but the cited words say 'Exchangeable Potassium (cmol+/kg)'"
+     },
+     {
+      "rule": "unit_mismatch",
+      "severity": "warn",
+      "message": "unit 'cmol(+)/kg' cannot be converted to mg/kg by a pure unit change"
+     },
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     },
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m20, m22)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m21",
+   "sample_id": "Native Pasture",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable Potassium (kg/ha)",
+    "value": "<112",
+    "unit": "kg/ha"
+   },
+   "value": {
+    "operator": "<",
+    "number": 112.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6147058823529412,
+     0.5374323104169759,
+     0.6396904440487132,
+     0.5452707974757831
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5376348065084063,
+     0.2602102840647978,
+     0.5441668367725653
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.5382879986615758,
+     0.2602102840647978,
+     0.5441668367725653
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m22",
+   "sample_id": "Native Pasture",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Exchangeable Potassium (mg/kg)",
+    "value": "<50",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 50.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 50.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6184033818605568,
+     0.5491900228831094,
+     0.6372183663504464,
+     0.5570285099419165
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5376348065084063,
+     0.26298061338793327,
+     0.5559245854828533
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.5500457473718638,
+     0.26298061338793327,
+     0.5559245854828533
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m20, m22)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "sample_id": "Native Pasture",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable Sodium (cmol(+)/kg)",
+    "value": "0.13",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.13,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.5609477353492429,
+     0.6381471265263918,
+     0.56878622240805
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5729079801509612,
+     0.2736102961692489,
+     0.6031579676829721
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.4,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Exchangeable Sodium (cmol(+)/kg)' but the cited words say 'Exchangeable Sodium (cmol+/kg)'"
+     },
+     {
+      "rule": "unit_mismatch",
+      "severity": "warn",
+      "message": "unit 'cmol(+)/kg' cannot be converted to mg/kg by a pure unit change"
+     },
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     },
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m23, m25)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m24",
+   "sample_id": "Native Pasture",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable Sodium (kg/ha)",
+    "value": "69",
+    "unit": "kg/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 69.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.5727054478153764,
+     0.6335134810760241,
+     0.5805439348741835
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5729079801509612,
+     0.2602102840647978,
+     0.5794400104151203
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.5735611723041308,
+     0.2602102840647978,
+     0.5794400104151203
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "area_with_concentration",
+      "severity": "warn",
+      "message": "area-based value although the report gives a concentration for it"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m25",
+   "sample_id": "Native Pasture",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Exchangeable Sodium (mg/kg)",
+    "value": "31",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 31.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 31.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 15D3 (Ammonium Acetate)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.5844631965256644,
+     0.6335134810760241,
+     0.5923016835844715
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5729079801509612,
+     0.26298061338793327,
+     0.5911977228812537
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.5853188847702643,
+     0.26298061338793327,
+     0.5911977228812537
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "duplicate_value",
+      "severity": "warn",
+      "message": "same sample, parameter, basis and method with different values (m23, m25)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m26",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Exchangeable Aluminium (cmol(+)/kg)",
+    "value": "0.05",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.05,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": null,
+   "method": "Inhouse S37 (KCl)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.5962209089917978,
+     0.6381471265263918,
+     0.604059396050605
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6081811175493617,
+     0.1677941971466321,
+     0.6140599919045057
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_value_misaligned",
+      "severity": "warn",
+      "message": "label and value share neither a row nor a column"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m27",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Exchangeable Aluminium (kg/ha)",
+    "value": "11",
+    "unit": "kg/ha"
+   },
+   "value": {
+    "operator": "=",
+    "number": 11.0,
+    "unit": "kg/ha"
+   },
+   "canonical": null,
+   "method": "Inhouse S37 (KCl)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.6079786214579312,
+     0.6335134810760241,
+     0.6158171085167384
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6081811175493617,
+     0.2602102840647978,
+     0.6147131840576752
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.6088343097025312,
+     0.2602102840647978,
+     0.6147131840576752
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m28",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Exchangeable Aluminium (mg/kg)",
+    "value": "5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Inhouse S37 (KCl)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.624873929063813,
+     0.6197364064123738,
+     0.6310413007976629,
+     0.6275748572270264
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6081811175493617,
+     0.26298061338793327,
+     0.6264708602796542
+    ],
+    "unit_bbox": [
+     0.23294118672859768,
+     0.6205919859245101,
+     0.26298061338793327,
+     0.6264708602796542
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m29",
+   "sample_id": "Native Pasture",
+   "parameter": "cec",
+   "printed": {
+    "label": "Effective Cation Exchange Capacity (ECEC) (cmol(+)/kg)",
+    "value": "3.26",
+    "unit": "cmol(+)/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3.26,
+    "unit": "cmol(+)/kg"
+   },
+   "canonical": {
+    "number": 3.26,
+    "unit": "cmol(+)/kg"
+   },
+   "method": "Calculation: Sum of Ca,Mg,K,Na,Al,H",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.6354133080416791,
+     0.6381471265263918,
+     0.6432517588563317
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6316965424816285,
+     0.3962606991038603,
+     0.6468705927108076
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "label_text_mismatch",
+      "severity": "warn",
+      "message": "label 'Effective Cation Exchange Capacity (ECEC) (cmol(+)/kg)' but the cited words say 'Effective (ECEC) (cmol+/kg) Cation Exchange Capacity Sum of'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m30",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_saturation",
+   "printed": {
+    "label": "Calcium (%)",
+    "value": "59.2",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 59.2,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 59.2,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.6510902821592933,
+     0.6381471265263918,
+     0.6589287329739459
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6512927420065692,
+     0.11416781128955489,
+     0.6571716163617132
+    ],
+    "unit_bbox": [
+     0.10122957630317753,
+     0.6512927420065692,
+     0.11416781128955489,
+     0.6571716163617132
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m31",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_saturation",
+   "printed": {
+    "label": "Magnesium (%)",
+    "value": "13.8",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 13.8,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 13.8,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.6628480308695813,
+     0.6381471265263918,
+     0.670686481684234
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6630504182285482,
+     0.12756857992220325,
+     0.668929292583692
+    ],
+    "unit_bbox": [
+     0.11463035775833771,
+     0.6630504182285482,
+     0.12756857992220325,
+     0.668929292583692
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m32",
+   "sample_id": "Native Pasture",
+   "parameter": "k_saturation",
+   "printed": {
+    "label": "Potassium (%)",
+    "value": "1.4",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.4,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 1.4,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.6746057070915603,
+     0.6356749975380778,
+     0.6824441579062129
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.674808166938836,
+     0.12387646586955095,
+     0.68068704129398
+    ],
+    "unit_bbox": [
+     0.1109382437056854,
+     0.674808166938836,
+     0.12387646586955095,
+     0.68068704129398
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m33",
+   "sample_id": "Native Pasture",
+   "parameter": "na_saturation",
+   "printed": {
+    "label": "Sodium - ESP (%)",
+    "value": "3.3",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 3.3,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 3.3,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.6863634558018483,
+     0.6356749975380778,
+     0.6942019066165009
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6865659156491241,
+     0.13634547385848872,
+     0.6924447900042681
+    ],
+    "unit_bbox": [
+     0.12340723887211134,
+     0.6865659156491241,
+     0.13634547385848872,
+     0.6924447900042681
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m34",
+   "sample_id": "Native Pasture",
+   "parameter": "al_saturation",
+   "printed": {
+    "label": "Aluminium (%)",
+    "value": "1.3",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.3,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 1.3,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.6981212045121363,
+     0.6356749975380778,
+     0.705959655326789
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.698323591871103,
+     0.12478492800928966,
+     0.704202466226247
+    ],
+    "unit_bbox": [
+     0.11184670584542411,
+     0.698323591871103,
+     0.12478492800928966,
+     0.704202466226247
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m35",
+   "sample_id": "Native Pasture",
+   "parameter": "h_saturation",
+   "printed": {
+    "label": "Hydrogen (%)",
+    "value": "21.0",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 21.0,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 21.0,
+    "unit": "%"
+   },
+   "method": "Base Saturation Calculations - Cation cmol(+)/kg / TCE x 100",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.7098788807341152,
+     0.6381471265263918,
+     0.7177173315487678
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.710081340581391,
+     0.10539256504603794,
+     0.715960214936535
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m36",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_k_ratio",
+   "printed": {
+    "label": "Calcium/Magnesium Ratio",
+    "value": "4.3",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.3,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Calculation: Calcium / Magnesium (cmol+/kg)",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.7216366294444032,
+     0.6356749975380778,
+     0.7294750802590558
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7218390168033699,
+     0.17010530103154542,
+     0.7277178911585139
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m37",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Zinc (mg/kg)",
+    "value": "2.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.5,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 12A1 (DTPA)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.7333943056663821,
+     0.6356749975380778,
+     0.7412327564810347
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7335967655136579,
+     0.11600637996897978,
+     0.7394756398688019
+    ],
+    "unit_bbox": [
+     0.08596694048713235,
+     0.7335967655136579,
+     0.11600637996897978,
+     0.7394756398688019
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m38",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Manganese (mg/kg)",
+    "value": "1.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.5,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 12A1 (DTPA)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.7451520543766701,
+     0.6356749975380778,
+     0.7529905051913227
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7453545142239459,
+     0.14421554693654806,
+     0.75123338857909
+    ],
+    "unit_bbox": [
+     0.11417612027721245,
+     0.7453545142239459,
+     0.14421554693654806,
+     0.75123338857909
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m39",
+   "sample_id": "Native Pasture",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Iron (mg/kg)",
+    "value": "36",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 36.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 36.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 12A1 (DTPA)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.7569098030869581,
+     0.6335134810760241,
+     0.7647482539016107
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7571121904459249,
+     0.11461704799107143,
+     0.7629910648010689
+    ],
+    "unit_bbox": [
+     0.08457760850922401,
+     0.7571121904459249,
+     0.11461704799107143,
+     0.7629910648010689
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m40",
+   "sample_id": "Native Pasture",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Copper (mg/kg)",
+    "value": "0.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.3,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.3,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 12A1 (DTPA)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.7686674793089371,
+     0.6356749975380778,
+     0.7765059301235897
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7688699391562129,
+     0.12802281740332852,
+     0.7747488135113569
+    ],
+    "unit_bbox": [
+     0.0979833779214811,
+     0.7688699391562129,
+     0.12802281740332852,
+     0.7747488135113569
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m41",
+   "sample_id": "Native Pasture",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Boron (mg/kg)",
+    "value": "0.51",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.51,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.51,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 12C2 (Hot CaCl2)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.7804252280192251,
+     0.6381471265263918,
+     0.7882636788338777
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7812808800196704,
+     0.12339560885389311,
+     0.7871597543748144
+    ],
+    "unit_bbox": [
+     0.09335616937204569,
+     0.7812808800196704,
+     0.12339560885389311,
+     0.7871597543748144
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m42",
+   "sample_id": "Native Pasture",
+   "parameter": "si_available",
+   "printed": {
+    "label": "Silicon (mg/kg Si)",
+    "value": "7.2",
+    "unit": "mg/kg Si"
+   },
+   "value": {
+    "operator": "=",
+    "number": 7.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 7.2,
+    "unit": "mg/kg"
+   },
+   "method": "Inhouse S11 (Hot CaCl2)",
+   "basis": "measured",
+   "chemical_form": "Si",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6202520803243172,
+     0.7928361688826826,
+     0.6356749975380778,
+     0.8006746196973352
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.7930385562416493,
+     0.13634879488904936,
+     0.7989174305967933
+    ],
+    "unit_bbox": [
+     0.09613815435842306,
+     0.7930385562416493,
+     0.13634879488904936,
+     0.7989174305967933
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m43",
+   "sample_id": "Native Pasture",
+   "parameter": "organic_carbon",
+   "printed": {
+    "label": "Total Carbon (%)",
+    "value": "2.08",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.08,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 2.08,
+    "unit": "%"
+   },
+   "method": "Inhouse S4a (LECO Trumac Analyser)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.8045938451046615,
+     0.6381471265263918,
+     0.8124322959193141
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8047963049519373,
+     0.13310426343388918,
+     0.8106751793070813
+    ],
+    "unit_bbox": [
+     0.12016604127002363,
+     0.8047963049519373,
+     0.13310426343388918,
+     0.8106751793070813
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m44",
+   "sample_id": "Native Pasture",
+   "parameter": "total_nitrogen",
+   "printed": {
+    "label": "Total Nitrogen (%)",
+    "value": "0.12",
+    "unit": "%"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.12,
+    "unit": "%"
+   },
+   "canonical": {
+    "number": 1.2,
+    "unit": "g/kg"
+   },
+   "method": "Inhouse S4a (LECO Trumac Analyser)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.8163515938149495,
+     0.6381471265263918,
+     0.8241900446296021
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8165539811739163,
+     0.13818570946444983,
+     0.8224328555290603
+    ],
+    "unit_bbox": [
+     0.12524747447807247,
+     0.8165539811739163,
+     0.13818570946444983,
+     0.8224328555290603
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m45",
+   "sample_id": "Native Pasture",
+   "parameter": "c_n_ratio",
+   "printed": {
+    "label": "Carbon/Nitrogen Ratio",
+    "value": "17.5",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 17.5,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Calculation: Total Carbon/Total Nitrogen",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.616554632106749,
+     0.8281092700369285,
+     0.6381471265263918,
+     0.8359477208515811
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8283117298842043,
+     0.15529355602104122,
+     0.8341906042393483
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m46",
+   "sample_id": "Native Pasture",
+   "parameter": "sand",
+   "printed": {
+    "label": "Basic Texture",
+    "value": "Sandy Soil",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": null,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Inhouse S65",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6008403361344538,
+     0.8398670187472165,
+     0.6538710650275735,
+     0.8477054695618691
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8400694785944923,
+     0.12111776656463366,
+     0.8459483529496363
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "unparseable",
+      "severity": "error",
+      "message": "not a number: 'Sandy Soil'"
+     },
+     {
+      "rule": "missing_unit",
+      "severity": "warn",
+      "message": "no unit given"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m47",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Basic Colour",
+    "value": "Grey",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": null,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Inhouse S65",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6156302315848214,
+     0.8516247674575045,
+     0.639667517397584,
+     0.8594632182721571
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8518271548164712,
+     0.11788654487673976,
+     0.8577060291716152
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "needs_review",
+    "confidence": 0.0,
+    "reasons": [
+     {
+      "rule": "unparseable",
+      "severity": "error",
+      "message": "not a number: 'Grey'"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m48",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Chloride Estimate (equiv. mg/kg)",
+    "value": "29",
+    "unit": "equiv. mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 29.0,
+    "unit": "equiv.mg/kg"
+   },
+   "canonical": null,
+   "method": "Calculation: Electrical Conductivity x 640",
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6211764808462448,
+     0.8633824436794834,
+     0.6335134810760241,
+     0.871220894494136
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.8635849035267592,
+     0.1959867204938616,
+     0.8694637778819032
+    ],
+    "unit_bbox": [
+     0.13959666019728204,
+     0.8635849035267592,
+     0.1959867204938616,
+     0.8694637778819032
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m49",
+   "sample_id": "Native Pasture",
+   "parameter": "ca_exchangeable",
+   "printed": {
+    "label": "Total Calcium (mg/kg)",
+    "value": "770",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 770.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 770.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.34408312002440244,
+     0.6369099592962185,
+     0.35192160708320963
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.34428565235998737,
+     0.15345166631105567,
+     0.35016449047097686
+    ],
+    "unit_bbox": [
+     0.12341223965172006,
+     0.34428565235998737,
+     0.15345166631105567,
+     0.35016449047097686
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m50",
+   "sample_id": "Native Pasture",
+   "parameter": "mg_exchangeable",
+   "printed": {
+    "label": "Total Magnesium (mg/kg)",
+    "value": "141",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 141.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 141.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.35584086873469045,
+     0.6369099592962185,
+     0.36367935579349764
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3560433285819663,
+     0.16685244776621586,
+     0.36192216669295574
+    ],
+    "unit_bbox": [
+     0.13681302110688026,
+     0.3560433285819663,
+     0.16685244776621586,
+     0.36192216669295574
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m51",
+   "sample_id": "Native Pasture",
+   "parameter": "k_exchangeable",
+   "printed": {
+    "label": "Total Potassium (mg/kg)",
+    "value": "102",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 102.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 102.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.3675985449566694,
+     0.6369099592962185,
+     0.37543703201547657
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3678010772922543,
+     0.16316033371356356,
+     0.37367991540324375
+    ],
+    "unit_bbox": [
+     0.13312090705422794,
+     0.3678010772922543,
+     0.16316033371356356,
+     0.37367991540324375
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m52",
+   "sample_id": "Native Pasture",
+   "parameter": "na_exchangeable",
+   "printed": {
+    "label": "Total Sodium (mg/kg)",
+    "value": "<50",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 50.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 50.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.3793562936669574,
+     0.6372183663504464,
+     0.3871947807257646
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.3795588260025423,
+     0.15158979912765888,
+     0.38543766411353175
+    ],
+    "unit_bbox": [
+     0.12155035964581144,
+     0.3795588260025423,
+     0.15158979912765888,
+     0.38543766411353175
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m53",
+   "sample_id": "Native Pasture",
+   "parameter": "s_available",
+   "printed": {
+    "label": "Total Sulfur (mg/kg)",
+    "value": "180",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 180.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 180.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.39111400613309083,
+     0.6369099592962185,
+     0.398952493191898
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.39131650222452125,
+     0.14511902111918987,
+     0.3971953403355107
+    ],
+    "unit_bbox": [
+     0.11507959445985426,
+     0.39131650222452125,
+     0.14511902111918987,
+     0.3971953403355107
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m54",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Total Phosphorus (mg/kg)",
+    "value": "78",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 78.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 78.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.4028717185992243,
+     0.6335134810760241,
+     0.41071020565803146
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.40307425093480925,
+     0.16961778913225448,
+     0.4089530890457987
+    ],
+    "unit_bbox": [
+     0.13957834965040702,
+     0.40307425093480925,
+     0.16961778913225448,
+     0.4089530890457987
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m55",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Zinc (mg/kg)",
+    "value": "5.3",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 5.3,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.41462946730951233,
+     0.6356749975380778,
+     0.42246795436831946
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.4148319634009427,
+     0.13818904331752233,
+     0.42071080151193213
+    ],
+    "unit_bbox": [
+     0.1081496038356749,
+     0.4148319634009427,
+     0.13818904331752233,
+     0.42071080151193213
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m56",
+   "sample_id": "Native Pasture",
+   "parameter": "mn_available",
+   "printed": {
+    "label": "Total Manganese (mg/kg)",
+    "value": "6.4",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 6.4,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 6.4,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.4263871797756458,
+     0.6356749975380778,
+     0.43422566683445296
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.42658967586707613,
+     0.1663982102850906,
+     0.4324685139780656
+    ],
+    "unit_bbox": [
+     0.13635877080324318,
+     0.42658967586707613,
+     0.1663982102850906,
+     0.4324685139780656
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m57",
+   "sample_id": "Native Pasture",
+   "parameter": "fe_available",
+   "printed": {
+    "label": "Total Iron (mg/kg)",
+    "value": "585",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 585.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 585.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.43814489224177927,
+     0.6369099592962185,
+     0.4459833793005864
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.43834738833320963,
+     0.13679969851710216,
+     0.44422622644419907
+    ],
+    "unit_bbox": [
+     0.10676027185776654,
+     0.43834738833320963,
+     0.13679969851710216,
+     0.44422622644419907
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "implausible",
+      "severity": "warn",
+      "message": "585 mg/kg is outside the usual range 0.5-500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m58",
+   "sample_id": "Native Pasture",
+   "parameter": "cu_available",
+   "printed": {
+    "label": "Total Copper (mg/kg)",
+    "value": "1.7",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 1.7,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.4499026047079127,
+     0.6356749975380778,
+     0.45774109176671984
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.45010510079934307,
+     0.15020546792935924,
+     0.45598393891033256
+    ],
+    "unit_bbox": [
+     0.12016604127002363,
+     0.45010510079934307,
+     0.15020546792935924,
+     0.45598393891033256
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m59",
+   "sample_id": "Native Pasture",
+   "parameter": "b_available",
+   "printed": {
+    "label": "Total Boron (mg/kg)",
+    "value": "2.7",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 2.7,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 2.7,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.46166031717404615,
+     0.6356749975380778,
+     0.46949880423285334
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.4618628495096311,
+     0.14557824655741203,
+     0.46774168762062057
+    ],
+    "unit_bbox": [
+     0.11553881989807642,
+     0.4618628495096311,
+     0.14557824655741203,
+     0.46774168762062057
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m60",
+   "sample_id": "Native Pasture",
+   "parameter": "si_available",
+   "printed": {
+    "label": "Total Silicon (mg/kg)",
+    "value": "473",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 473.0,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 473.0,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.47341806588433416,
+     0.6369099592962185,
+     0.48125655294314135
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.4736205619757646,
+     0.1483602443663012,
+     0.479499400086754
+    ],
+    "unit_bbox": [
+     0.11832080488445378,
+     0.4736205619757646,
+     0.1483602443663012,
+     0.479499400086754
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m61",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Aluminium (mg/kg)",
+    "value": "386",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 386.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6184033818605568,
+     0.48517577835046766,
+     0.6369099592962185,
+     0.4930142654092748
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.485378274441898,
+     0.16406879585330225,
+     0.49125711255288745
+    ],
+    "unit_bbox": [
+     0.13402935637145483,
+     0.485378274441898,
+     0.16406879585330225,
+     0.49125711255288745
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m62",
+   "sample_id": "Native Pasture",
+   "parameter": "mo_available",
+   "printed": {
+    "label": "Total Molybdenum (mg/kg)",
+    "value": "<0.2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 0.2,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.2,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.616554632106749,
+     0.4969334908166011,
+     0.6384510713465074,
+     0.5047719778754083
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.49713598690803146,
+     0.17238811845538995,
+     0.503014825019021
+    ],
+    "unit_bbox": [
+     0.14234867897354253,
+     0.49713598690803146,
+     0.17238811845538995,
+     0.503014825019021
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m63",
+   "sample_id": "Native Pasture",
+   "parameter": "co_available",
+   "printed": {
+    "label": "Total Cobalt (mg/kg)",
+    "value": "0.1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.1,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.1,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.5086912032827345,
+     0.6356749975380778,
+     0.5165296903415417
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.508893699374165,
+     0.1469675913578322,
+     0.5147725374851544
+    ],
+    "unit_bbox": [
+     0.11692815187598476,
+     0.508893699374165,
+     0.1469675913578322,
+     0.5147725374851544
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m64",
+   "sample_id": "Native Pasture",
+   "parameter": "se_available",
+   "printed": {
+    "label": "Total Selenium (mg/kg)",
+    "value": "0.6",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "=",
+    "number": 0.6,
+    "unit": "mg/kg"
+   },
+   "canonical": {
+    "number": 0.6,
+    "unit": "mg/kg"
+   },
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6202520803243172,
+     0.520448915748868,
+     0.6356749975380778,
+     0.5282874028076752
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.520651448084453,
+     0.15807388690339416,
+     0.5265302861954424
+    ],
+    "unit_bbox": [
+     0.12803444742154674,
+     0.520651448084453,
+     0.15807388690339416,
+     0.5265302861954424
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m65",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Cadmium (mg/kg)",
+    "value": "<0.5",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 0.5,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.616554632106749,
+     0.532206664459156,
+     0.6384510713465074,
+     0.5400451515179632
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5324091605505864,
+     0.1589923377798385,
+     0.5382879986615758
+    ],
+    "unit_bbox": [
+     0.12895289829799106,
+     0.5324091605505864,
+     0.1589923377798385,
+     0.5382879986615758
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m66",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Lead (mg/kg)",
+    "value": "<1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 1.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.5439643769252895,
+     0.6338218368402049,
+     0.5518028639840966
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5441668730167198,
+     0.14050512233702075,
+     0.5500457111277093
+    ],
+    "unit_bbox": [
+     0.11046569567768513,
+     0.5441668730167198,
+     0.14050512233702075,
+     0.5500457111277093
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m67",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Arsenic (mg/kg)",
+    "value": "<2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 2.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.555722089391423,
+     0.6338218368402049,
+     0.56356057645023
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5559245854828533,
+     0.15160810967453386,
+     0.5618034235938428
+    ],
+    "unit_bbox": [
+     0.12156867019268645,
+     0.5559245854828533,
+     0.15160810967453386,
+     0.5618034235938428
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m68",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Chromium (mg/kg)",
+    "value": "<2",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 2.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.5674798018575564,
+     0.6338218368402049,
+     0.5753182889163636
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5676822979489868,
+     0.1626844518324908,
+     0.5735611360599763
+    ],
+    "unit_bbox": [
+     0.1326450251731552,
+     0.5676822979489868,
+     0.1626844518324908,
+     0.5735611360599763
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m69",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Nickel (mg/kg)",
+    "value": "<1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 1.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.5792375143236899,
+     0.6338218368402049,
+     0.587076001382497
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5794400466592748,
+     0.1455998909573595,
+     0.5853188847702643
+    ],
+    "unit_bbox": [
+     0.11556045147551208,
+     0.5794400466592748,
+     0.1455998909573595,
+     0.5853188847702643
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m70",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Mercury (mg/kg)",
+    "value": "<0.1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 0.1,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.616554632106749,
+     0.5909952630339779,
+     0.6384510713465074,
+     0.598833750092785
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.5911977591254083,
+     0.15345666709066438,
+     0.5970765972363977
+    ],
+    "unit_bbox": [
+     0.12341724043132878,
+     0.5911977591254083,
+     0.15345666709066438,
+     0.5970765972363977
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m71",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Total Silver (mg/kg)",
+    "value": "<1",
+    "unit": "mg/kg"
+   },
+   "value": {
+    "operator": "<",
+    "number": 1.0,
+    "unit": "mg/kg"
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 17C1 Aqua Regia",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.6211764808462448,
+     0.6027529392559569,
+     0.6338218368402049,
+     0.6105914263147639
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6029554715915417,
+     0.143751333541229,
+     0.6088343097025312
+    ],
+    "unit_bbox": [
+     0.11371190688189338,
+     0.6029554715915417,
+     0.143751333541229,
+     0.6088343097025312
+    ]
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "m72",
+   "sample_id": "Native Pasture",
+   "parameter": "p_available",
+   "printed": {
+    "label": "Phosphorus Buffer Index",
+    "value": "1",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 1.0,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 9I4b (PBI)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.624873929063813,
+     0.6145107242103993,
+     0.6310413007976629,
+     0.6223491750250519
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6147131840576752,
+     0.46563833541228994,
+     0.621395518830723
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 0.85,
+    "reasons": [
+     {
+      "rule": "missing_unit",
+      "severity": "warn",
+      "message": "no unit given"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m73",
+   "sample_id": "Native Pasture",
+   "parameter": "other",
+   "printed": {
+    "label": "Phosphorus Buffer Index - Colwell adj.",
+    "value": "4",
+    "unit": null
+   },
+   "value": {
+    "operator": "=",
+    "number": 4.0,
+    "unit": null
+   },
+   "canonical": null,
+   "method": "Rayment & Lyons 2011 - 9I2b (PBI COLWELL)",
+   "basis": "measured",
+   "chemical_form": null,
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.624873929063813,
+     0.6262684729206873,
+     0.6310413007976629,
+     0.63410692373534
+    ],
+    "label_bbox": [
+     0.06655461928423713,
+     0.6259679363912188,
+     0.45557194557510505,
+     0.6325000028995323
+    ],
+    "unit_bbox": null
+   },
+   "review": {
+    "status": "proposed",
+    "confidence": 1.0,
+    "reasons": []
+   }
+  }
+ ],
+ "lab_advice": [
+  {
+   "id": "i1",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m1",
+   "crop": "Pasture",
+   "text": "1150 / 750 / 375 / 175",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6941836573496586,
+     0.30047502313826824,
+     0.9383120240283613,
+     0.31027312290073855
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m2",
+   "crop": "Pasture",
+   "text": "160 / 105 / 60 / 25",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6978811568572741,
+     0.31223269936024717,
+     0.9346142167804622,
+     0.3220307991227175
+    ]
+   }
+  },
+  {
+   "id": "i3",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m3",
+   "crop": "Pasture",
+   "text": "113 / 75 / 60 / 50",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6978811568572741,
+     0.3239904480705352,
+     0.9346142167804622,
+     0.3337885478330055
+    ]
+   }
+  },
+  {
+   "id": "i4",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m4",
+   "crop": "Pasture",
+   "text": "15 / 12 / 10 / 5",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7015786050748425,
+     0.3357481967808232,
+     0.9309163069524685,
+     0.3455462965432935
+    ]
+   }
+  },
+  {
+   "id": "i5",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m5",
+   "crop": "Pasture",
+   "text": "45 note 8 / 30 note 8 / 24 note 8 / 20 note 8",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6941836573496586,
+     0.34685264460547804,
+     0.9466162930015757,
+     0.35861042955992056
+    ]
+   }
+  },
+  {
+   "id": "i6",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m6",
+   "crop": "Pasture",
+   "text": "80 / 50 / 45 / 35",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7015786050748425,
+     0.3592636217130901,
+     0.9346142167804622,
+     0.36906172147556043
+    ]
+   }
+  },
+  {
+   "id": "i7",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m7",
+   "crop": "Pasture",
+   "text": "90 note 8 / 60 note 8 / 48 note 8 / 40 note 8",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6941836573496586,
+     0.3703681057818995,
+     0.9466162930015757,
+     0.3821258544921875
+    ]
+   }
+  },
+  {
+   "id": "i8",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m8",
+   "crop": "Pasture",
+   "text": "15 / 13 / 10 / 10",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7015786050748425,
+     0.38277904664535706,
+     0.9346142167804622,
+     0.39257714640782737
+    ]
+   }
+  },
+  {
+   "id": "i9",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m9",
+   "crop": "Pasture",
+   "text": "20 / 18 / 15 / 12",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7015786050748425,
+     0.3945367591114905,
+     0.9346142167804622,
+     0.4043348588739608
+    ]
+   }
+  },
+  {
+   "id": "i10",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m10",
+   "crop": "Pasture",
+   "text": "10 / 8 / 8 / 7",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7015786050748425,
+     0.40629447157762394,
+     0.9309163069524685,
+     0.41609257134009425
+    ]
+   }
+  },
+  {
+   "id": "i11",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m11",
+   "crop": "Pasture",
+   "text": "6.5 / 6.5 / 6.3 / 6.3",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6997298553210347,
+     0.41805222028791195,
+     0.9364670184480042,
+     0.42785032005038226
+    ]
+   }
+  },
+  {
+   "id": "i12",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m12",
+   "crop": "Pasture",
+   "text": "0.20 / 0.15 / 0.12 / 0.10",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6960324071034664,
+     0.42980993275404544,
+     0.9401648256959033,
+     0.43960803251651576
+    ]
+   }
+  },
+  {
+   "id": "i13",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m13",
+   "crop": "Pasture",
+   "text": ">5.5 / >4.5 / >3.5 / >2.5",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6960324071034664,
+     0.4415676452201789,
+     0.9401648256959033,
+     0.4513657449826492
+    ]
+   }
+  },
+  {
+   "id": "i14",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m29",
+   "crop": "Pasture",
+   "text": "20 / 14 / 7 / 3.5",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.7017110359768908,
+     0.6335272347275831,
+     0.9365070246848739,
+     0.6431332404709769
+    ]
+   }
+  },
+  {
+   "id": "i15",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m43",
+   "crop": "Pasture",
+   "text": ">3.1 / >2.6 / >2 / >1.4",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6960324071034664,
+     0.8027909883693958,
+     0.9401648256959033,
+     0.8125890881318661
+    ]
+   }
+  },
+  {
+   "id": "i16",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m44",
+   "crop": "Pasture",
+   "text": ">0.3 / >0.25 / >0.2 / >0.15",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.6960324071034664,
+     0.8145486645913746,
+     0.9438627355238971,
+     0.824346764353845
+    ]
+   }
+  },
+  {
+   "id": "i17",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m45",
+   "crop": "Pasture",
+   "text": "10 to 12 / 10 to 12 / 10 to 12 / 10 to 12",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.684939959870667,
+     0.8263064133016627,
+     0.9512661461068802,
+     0.836104513064133
+    ]
+   }
+  },
+  {
+   "id": "i18",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m49",
+   "crop": "Pasture",
+   "text": "range 1,000 - 10,000 Ca",
+   "evidence": null
+  },
+  {
+   "id": "i19",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m50",
+   "crop": "Pasture",
+   "text": "range 500 - 5,000 Mg",
+   "evidence": null
+  },
+  {
+   "id": "i20",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m51",
+   "crop": "Pasture",
+   "text": "range 200 - 2,000 K",
+   "evidence": null
+  },
+  {
+   "id": "i21",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m52",
+   "crop": "Pasture",
+   "text": "range 100 - 500 Na",
+   "evidence": null
+  },
+  {
+   "id": "i22",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m53",
+   "crop": "Pasture",
+   "text": "range 100 - 1,000 S",
+   "evidence": null
+  },
+  {
+   "id": "i23",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m54",
+   "crop": "Pasture",
+   "text": "range 400 - 1,500 P",
+   "evidence": null
+  },
+  {
+   "id": "i24",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m55",
+   "crop": "Pasture",
+   "text": "range 20 - 50 Zn",
+   "evidence": null
+  },
+  {
+   "id": "i25",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m56",
+   "crop": "Pasture",
+   "text": "range 200 - 2,000 Mn",
+   "evidence": null
+  },
+  {
+   "id": "i26",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m57",
+   "crop": "Pasture",
+   "text": "range 1,000 - 50,000 Fe",
+   "evidence": null
+  },
+  {
+   "id": "i27",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m58",
+   "crop": "Pasture",
+   "text": "range 20 - 50 Cu",
+   "evidence": null
+  },
+  {
+   "id": "i28",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m59",
+   "crop": "Pasture",
+   "text": "range 2 - 50 B",
+   "evidence": null
+  },
+  {
+   "id": "i29",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m60",
+   "crop": "Pasture",
+   "text": "range 1,000 - 3,000 Si",
+   "evidence": null
+  },
+  {
+   "id": "i30",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m61",
+   "crop": "Pasture",
+   "text": "range 2,000 - 50,000 Al",
+   "evidence": null
+  },
+  {
+   "id": "i31",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m62",
+   "crop": "Pasture",
+   "text": "range 0.5 - 3 Mo",
+   "evidence": null
+  },
+  {
+   "id": "i32",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m63",
+   "crop": "Pasture",
+   "text": "range 5 - 50 Co",
+   "evidence": null
+  },
+  {
+   "id": "i33",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m64",
+   "crop": "Pasture",
+   "text": "range 0.1 - 2.0 Se",
+   "evidence": null
+  },
+  {
+   "id": "i34",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m65",
+   "crop": "Pasture",
+   "text": "< 1 Cd",
+   "evidence": null
+  },
+  {
+   "id": "i35",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m66",
+   "crop": "Pasture",
+   "text": "< 10 Pb",
+   "evidence": null
+  },
+  {
+   "id": "i36",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m67",
+   "crop": "Pasture",
+   "text": "< 5 As",
+   "evidence": null
+  },
+  {
+   "id": "i37",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m68",
+   "crop": "Pasture",
+   "text": "range 10 - 100 Cr",
+   "evidence": null
+  },
+  {
+   "id": "i38",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m69",
+   "crop": "Pasture",
+   "text": "range 1 - 50 Ni",
+   "evidence": null
+  },
+  {
+   "id": "i39",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m70",
+   "crop": "Pasture",
+   "text": "< 1 Hg",
+   "evidence": null
+  },
+  {
+   "id": "i40",
+   "kind": "target_range",
+   "sample_id": "Native Pasture",
+   "measurement_id": "m71",
+   "crop": "Pasture",
+   "text": "< 1 Ag",
+   "evidence": null
+  }
+ ],
+ "warnings": []
+}
