@@ -1,0 +1,406 @@
+{
+ "name": "real_04_csr_ubeda",
+ "source": "parsed_examples/04_CSR_ubeda_ES_es.pdf",
+ "url": "https://chaparrillo.castillalamancha.es/sites/default/files/2025-07/analisis%20suelo.pdf",
+ "status": "Real report",
+ "language": "es",
+ "split": "dev",
+ "note": "The text layer repeats most results four times (overprinted bold); the first copy is used. Client name and address are personal data and are not annotated. SIMAS page 3 is interpretation only. 'Límites' columns are lab guidelines, not results.",
+ "lab_name": {
+  "raw": "ENSAYOS Y VALIDACIONES, S.L.",
+  "page": 1,
+  "value": "CSR Laboratorio (Ensayos y Validaciones S.L.)"
+ },
+ "report_id": {
+  "raw": "23757",
+  "page": 1
+ },
+ "report_date": {
+  "raw": "9 de abril de 2024",
+  "page": 1,
+  "value": "2024-04-09"
+ },
+ "samples": [
+  {
+   "id": "23757",
+   "page": 1,
+   "row": "Muestra 23757"
+  }
+ ],
+ "values": [
+  [
+   "23757",
+   "p_available",
+   "Fosforo Disponible",
+   "<7",
+   "mg/Kg",
+   1,
+   {
+    "method": "Olsen"
+   }
+  ],
+  [
+   "23757",
+   "k_exchangeable",
+   "Potasio Intercambiable",
+   "164",
+   "mg/Kg",
+   1,
+   {
+    "method": "NH4Cl"
+   }
+  ],
+  [
+   "23757",
+   "ca_exchangeable",
+   "Calcio Intercambiable",
+   "3389",
+   "mg/Kg",
+   1,
+   {
+    "method": "NH4Cl"
+   }
+  ],
+  [
+   "23757",
+   "mg_exchangeable",
+   "Magnesio Intercambiable",
+   "132",
+   "mg/Kg",
+   1,
+   {
+    "method": "NH4Cl"
+   }
+  ],
+  [
+   "23757",
+   "na_exchangeable",
+   "Sodio Intercambiable",
+   "40",
+   "mg/Kg",
+   1,
+   {
+    "method": "NH4Cl"
+   }
+  ],
+  [
+   "23757",
+   "cec",
+   "C.I.C. Efectiva",
+   "20",
+   "meq/100g",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Acidez Intercambiable Estimada",
+   "1",
+   "meq/100g",
+   1,
+   {
+    "col": "Acidez Intercambiable",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "base_saturation",
+   "Saturacion BASES",
+   "93",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "k_saturation",
+   "Saturacion en K",
+   "2",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "ca_saturation",
+   "Saturacion en Ca",
+   "85",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "mg_saturation",
+   "Saturacion en Mg",
+   "6",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "na_saturation",
+   "Salinidad por Na [PSI]",
+   "<1",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Relación (Ca+Mg)/K",
+   "43",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Relación Ca/K",
+   "40",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Relación Ca/Mg",
+   "15",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "mg_k_ratio",
+   "Relación Mg/K",
+   "2,6",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "ph",
+   "PH en agua (1:2,5)",
+   "8,78",
+   null,
+   2,
+   {
+    "method": "water 1:2.5"
+   }
+  ],
+  [
+   "23757",
+   "ph",
+   "PH en KCl (1:2,5)",
+   "7,83",
+   null,
+   2,
+   {
+    "method": "KCl 1:2.5"
+   }
+  ],
+  [
+   "23757",
+   "ec",
+   "Cond. Elect. 25 ºC (1:5)",
+   "0,261",
+   "mS/cm",
+   2,
+   {
+    "method": "1:5"
+   }
+  ],
+  [
+   "23757",
+   "total_nitrogen",
+   "Nitrogeno Kjeldahl",
+   "0,06",
+   "%",
+   2,
+   {
+    "method": "Kjeldahl"
+   }
+  ],
+  [
+   "23757",
+   "organic_matter",
+   "Mat. Org. Oxidable",
+   "0,99",
+   "%",
+   2,
+   {
+    "method": "dichromate"
+   }
+  ],
+  [
+   "23757",
+   "c_n_ratio",
+   "Relacion C/N Oxid",
+   "9,4",
+   null,
+   2,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "carbonate_total",
+   "Caliza total (Carbonatos)",
+   "26",
+   "%",
+   2
+  ],
+  [
+   "23757",
+   "carbonate_active",
+   "Caliza activa",
+   "10",
+   "%",
+   2,
+   {
+    "method": "Drouineau"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Riesgo de Apelmazamiento [Ca/Na]",
+   "97",
+   null,
+   2,
+   {
+    "col": "Riesgo de",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "sand",
+   "Arena",
+   "61",
+   "%",
+   2,
+   {
+    "method": "Bouyoucos"
+   }
+  ],
+  [
+   "23757",
+   "silt",
+   "Limo",
+   "12",
+   "%",
+   2,
+   {
+    "method": "Bouyoucos"
+   }
+  ],
+  [
+   "23757",
+   "clay",
+   "Arcilla",
+   "27",
+   "%",
+   2,
+   {
+    "method": "Bouyoucos"
+   }
+  ],
+  [
+   "23757",
+   "bulk_density",
+   "Densidad aparente",
+   "1,57",
+   "g/cc",
+   2,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "field_capacity",
+   "Capacidad de Campo",
+   "25,9",
+   "%",
+   2,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "wilting_point",
+   "Punto de marchitamiento",
+   "16,6",
+   "%",
+   2,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "available_water",
+   "Agua Útil",
+   "9,3",
+   "%",
+   2,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Grado de Saturación de Agua",
+   "40,6",
+   "%",
+   2,
+   {
+    "col": "Grado de Saturación de",
+    "basis": "calculated"
+   }
+  ],
+  [
+   "23757",
+   "other",
+   "Permeabilidad",
+   "7,7",
+   "mm/h",
+   2,
+   {
+    "basis": "calculated"
+   }
+  ]
+ ]
+}

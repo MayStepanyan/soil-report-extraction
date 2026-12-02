@@ -1,0 +1,1485 @@
+{
+ "run": {
+  "schema_version": "0.1",
+  "approach": "gold",
+  "model": "formfill"
+ },
+ "report_id": {
+  "raw": "AR-10-19894",
+  "value": "AR-10-19894",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.8637891622966248,
+    0.05557535157734702,
+    0.940937205862579,
+    0.06581385404789053
+   ],
+   "word_ids": [],
+   "source_text": "AR-10-19894"
+  }
+ },
+ "report_date": {
+  "raw": "30.05.2020",
+  "value": "2020-05-30",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.6470687105015464,
+    0.24200636640060816,
+    0.7119806373537717,
+    0.25224486887115166
+   ],
+   "word_ids": [],
+   "source_text": "30.05.2020"
+  }
+ },
+ "languages": [],
+ "samples": [
+  {
+   "sample_id": "N0: A3",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.1294372730939895,
+     0.10987979855568226,
+     0.1760454484335081,
+     0.12191182060053213
+    ],
+    "word_ids": [],
+    "source_text": "N0: A3"
+   },
+   "sampling_date": {
+    "raw": "17.05.2020",
+    "value": "2020-05-17",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.44606360091434716,
+      0.24200636640060816,
+      0.5109755277665725,
+      0.25224486887115166
+     ],
+     "word_ids": [],
+     "source_text": "17.05.2020"
+    }
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "g1",
+   "sample_id": "N0: A3",
+   "parameter": "organic_matter",
+   "raw_label": "p1.results.organic_matter",
+   "operator": "=",
+   "raw_value": "4,71",
+   "value": 4.71,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 4.71,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.4224866970733561,
+     0.38895051768186095,
+     0.43272519954389965
+    ],
+    "word_ids": [],
+    "source_text": "4,71"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g2",
+   "sample_id": "N0: A3",
+   "parameter": "total_nitrogen",
+   "raw_label": "p1.results.total_n",
+   "operator": "=",
+   "raw_value": "1,78",
+   "value": 1.78,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 1.78,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.476731755986317,
+     0.38895051768186095,
+     0.48697025845686054
+    ],
+    "word_ids": [],
+    "source_text": "1,78"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g3",
+   "sample_id": "N0: A3",
+   "parameter": "ph",
+   "raw_label": "p1.results.ph",
+   "operator": "=",
+   "raw_value": "7,8",
+   "value": 7.8,
+   "unit": "pH",
+   "value_in_unit": 7.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.5128159445077918,
+     0.38172314105149924,
+     0.5230544469783353
+    ],
+    "word_ids": [],
+    "source_text": "7,8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g4",
+   "sample_id": "N0: A3",
+   "parameter": "cec",
+   "raw_label": "p1.results.cec",
+   "operator": "=",
+   "raw_value": "133",
+   "value": 133.0,
+   "raw_unit": "mmol+/kg",
+   "unit": "cmol(+)/kg",
+   "value_in_unit": 13.3,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.5309055492208287,
+     0.3853536372193089,
+     0.5411440516913721
+    ],
+    "word_ids": [],
+    "source_text": "133"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g5",
+   "sample_id": "N0: A3",
+   "parameter": "clay",
+   "raw_label": "p1.texture.clay",
+   "operator": "=",
+   "raw_value": "64",
+   "value": 64.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 64.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.5489832763207906,
+     0.3781262605889471,
+     0.5592217787913342
+    ],
+    "word_ids": [],
+    "source_text": "64"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g6",
+   "sample_id": "N0: A3",
+   "parameter": "silt",
+   "raw_label": "p1.texture.silt",
+   "operator": "=",
+   "raw_value": "19",
+   "value": 19.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 19.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.5670610034207526,
+     0.3781262605889471,
+     0.5772995058912961
+    ],
+    "word_ids": [],
+    "source_text": "19"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g7",
+   "sample_id": "N0: A3",
+   "parameter": "sand",
+   "raw_label": "p1.texture.sand",
+   "operator": "=",
+   "raw_value": "17",
+   "value": 17.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 17.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3637051230334812,
+     0.5851387305207145,
+     0.3781262605889471,
+     0.5953772329912581
+    ],
+    "word_ids": [],
+    "source_text": "17"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g8",
+   "sample_id": "N0: A3",
+   "parameter": "zn_available",
+   "raw_label": "p4.methods.zn_avail",
+   "operator": "=",
+   "raw_value": "5,8",
+   "value": 5.8,
+   "raw_unit": "mg Zn/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 5.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.27143909160015206,
+     0.721695576173188,
+     0.2816775940706956
+    ],
+    "word_ids": [],
+    "source_text": "5,8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g9",
+   "sample_id": "N0: A3",
+   "parameter": "p_available",
+   "raw_label": "p4.methods.p_avail",
+   "operator": "=",
+   "raw_value": "66",
+   "value": 66.0,
+   "raw_unit": "mg P/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 66.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.28951681870011403,
+     0.718098695710636,
+     0.29975532117065756
+    ],
+    "word_ids": [],
+    "source_text": "66"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g10",
+   "sample_id": "N0: A3",
+   "parameter": "s_available",
+   "raw_label": "p4.methods.s_avail",
+   "operator": "=",
+   "raw_value": "32,7",
+   "value": 32.7,
+   "raw_unit": "mg S/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 32.7,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.30759454580007606,
+     0.7289229528035498,
+     0.31783304827061953
+    ],
+    "word_ids": [],
+    "source_text": "32,7"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g11",
+   "sample_id": "N0: A3",
+   "parameter": "ca_exchangeable",
+   "raw_label": "p4.methods.ca_exch",
+   "operator": "=",
+   "raw_value": "1895",
+   "value": 1895.0,
+   "raw_unit": "mg Ca/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 1895.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.3256841505131129,
+     0.7325366411187306,
+     0.3359226529836564
+    ],
+    "word_ids": [],
+    "source_text": "1895"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g12",
+   "sample_id": "N0: A3",
+   "parameter": "na_exchangeable",
+   "raw_label": "p4.methods.na_exch",
+   "operator": "=",
+   "raw_value": "117",
+   "value": 117.0,
+   "raw_unit": "mg Na/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 117.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.3437618776130749,
+     0.7253260723409977,
+     0.35400038008361845
+    ],
+    "word_ids": [],
+    "source_text": "117"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g13",
+   "sample_id": "N0: A3",
+   "parameter": "mn_available",
+   "raw_label": "p4.methods.mn_avail",
+   "operator": "=",
+   "raw_value": "15,9",
+   "value": 15.9,
+   "raw_unit": "mg Mn/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 15.9,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.3618396047130369,
+     0.7289229528035498,
+     0.3720781071835804
+    ],
+    "word_ids": [],
+    "source_text": "15,9"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g14",
+   "sample_id": "N0: A3",
+   "parameter": "fe_available",
+   "raw_label": "p4.methods.fe_avail",
+   "operator": "=",
+   "raw_value": "38,2",
+   "value": 38.2,
+   "raw_unit": "mg Fe/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 38.2,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.3980069365260357,
+     0.7289229528035498,
+     0.4082454389965792
+    ],
+    "word_ids": [],
+    "source_text": "38,2"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g15",
+   "sample_id": "N0: A3",
+   "parameter": "k_exchangeable",
+   "raw_label": "p4.methods.k_exch",
+   "operator": "=",
+   "raw_value": "523",
+   "value": 523.0,
+   "raw_unit": "mg K/kg",
+   "unit": "mg/kg",
+   "value_in_unit": 523.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.7036775581551701,
+     0.4160846636259977,
+     0.7253260723409977,
+     0.42632316609654125
+    ],
+    "word_ids": [],
+    "source_text": "523"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g16",
+   "sample_id": "N0: A3",
+   "parameter": "zn_available",
+   "raw_label": "Цинк подвижный",
+   "operator": "=",
+   "raw_value": "22,6",
+   "value": 22.6,
+   "raw_unit": "kg Zn/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3140022590953745,
+     0.38894280405555126,
+     0.324235427577043
+    ],
+    "word_ids": [
+     "p1_w77"
+    ],
+    "source_text": "22,6"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.3132881451429268,
+     0.16735964611178863,
+     0.32352888937283464
+    ],
+    "word_ids": [
+     "p1_w73",
+     "p1_w74"
+    ],
+    "source_text": "Цинк подвижный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g17",
+   "sample_id": "N0: A3",
+   "parameter": "p_available",
+   "raw_label": "Фосфор подвижный",
+   "operator": "=",
+   "raw_value": "257",
+   "value": 257.0,
+   "raw_unit": "kg P/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3320858963708686,
+     0.38534856599790884,
+     0.34231906485253716
+    ],
+    "word_ids": [
+     "p1_w85"
+    ],
+    "source_text": "257"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.3311045651168909,
+     0.18632566098854472,
+     0.3413453093467987
+    ],
+    "word_ids": [
+     "p1_w81",
+     "p1_w82"
+    ],
+    "source_text": "Фосфор подвижный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g18",
+   "sample_id": "N0: A3",
+   "parameter": "s_available",
+   "raw_label": "Сера подвижная",
+   "operator": "=",
+   "raw_value": "128",
+   "value": 128.0,
+   "raw_unit": "kg S/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3501636615352874,
+     0.38534856599790884,
+     0.3603968300169559
+    ],
+    "word_ids": [
+     "p1_w93"
+    ],
+    "source_text": "128"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.3498118060895532,
+     0.16636074369007894,
+     0.360052550319461
+    ],
+    "word_ids": [
+     "p1_w89",
+     "p1_w90"
+    ],
+    "source_text": "Сера подвижная"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g19",
+   "sample_id": "N0: A3",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Кальций обменный",
+   "operator": "=",
+   "raw_value": "7391",
+   "value": 7391.0,
+   "raw_unit": "kg Ca/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.3682472988107815,
+     0.3925630479171557,
+     0.37848046729245005
+    ],
+    "word_ids": [
+     "p1_w101"
+    ],
+    "source_text": "7391"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.36762822606351725,
+     0.18200340147708863,
+     0.37786897029342503
+    ],
+    "word_ids": [
+     "p1_w97",
+     "p1_w98"
+    ],
+    "source_text": "Кальций обменный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g20",
+   "sample_id": "N0: A3",
+   "parameter": "na_exchangeable",
+   "raw_label": "Натрий обменный",
+   "operator": "=",
+   "raw_value": "456",
+   "value": 456.0,
+   "raw_unit": "kg Na/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.386325027727601,
+     0.38534856599790884,
+     0.3965581962092696
+    ],
+    "word_ids": [
+     "p1_w109"
+    ],
+    "source_text": "456"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.3854446460374813,
+     0.17493441356758185,
+     0.39568539026738914
+    ],
+    "word_ids": [
+     "p1_w105",
+     "p1_w106"
+    ],
+    "source_text": "Натрий обменный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g21",
+   "sample_id": "N0: A3",
+   "parameter": "mn_available",
+   "raw_label": "Марганец подвижный",
+   "operator": "=",
+   "raw_value": "62",
+   "value": 62.0,
+   "raw_unit": "kg Mn/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4044087012506944,
+     0.37813408407866206,
+     0.41464186973236294
+    ],
+    "word_ids": [
+     "p1_w117"
+    ],
+    "source_text": "62"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.4032610660114454,
+     0.19650148330540232,
+     0.4135018102413532
+    ],
+    "word_ids": [
+     "p1_w113",
+     "p1_w114"
+    ],
+    "source_text": "Марганец подвижный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g22",
+   "sample_id": "N0: A3",
+   "parameter": "fe_available",
+   "raw_label": "Железо подвижное",
+   "operator": "=",
+   "raw_value": "149",
+   "value": 149.0,
+   "raw_unit": "kg Fe/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4405701036906073,
+     0.38534856599790884,
+     0.45080327217227584
+    ],
+    "word_ids": [
+     "p1_w132"
+    ],
+    "source_text": "149"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.43978472695807175,
+     0.18163456274959416,
+     0.45002547118797953
+    ],
+    "word_ids": [
+     "p1_w128",
+     "p1_w129"
+    ],
+    "source_text": "Железо подвижное"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g23",
+   "sample_id": "N0: A3",
+   "parameter": "k_exchangeable",
+   "raw_label": "Калий обменный",
+   "operator": "=",
+   "raw_value": "2040",
+   "value": 2040.0,
+   "raw_unit": "kg K/ha",
+   "unit": null,
+   "value_in_unit": null,
+   "method": null,
+   "basis": "calculated",
+   "chemical_form": null,
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.36370514588691794,
+     0.4586477963598276,
+     0.3925630479171557,
+     0.46888096484149616
+    ],
+    "word_ids": [
+     "p1_w140"
+    ],
+    "source_text": "2040"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06608244055288647,
+     0.45760114693203585,
+     0.16782793011035077,
+     0.46784189116194363
+    ],
+    "word_ids": [
+     "p1_w136",
+     "p1_w137"
+    ],
+    "source_text": "Калий обменный"
+   },
+   "unit_evidence": null,
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [
+  {
+   "id": "gi1",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "0",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.1345377232991258,
+     0.3847149388194164,
+     0.14656974534397568
+    ],
+    "word_ids": [],
+    "source_text": "0"
+   }
+  },
+  {
+   "id": "gi2",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "297",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.155097871531737,
+     0.4016908699744521,
+     0.16712989357658686
+    ],
+    "word_ids": [],
+    "source_text": "297"
+   }
+  },
+  {
+   "id": "gi3",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "404",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.17564614215127328,
+     0.4016908699744521,
+     0.18767816419612315
+    ],
+    "word_ids": [],
+    "source_text": "404"
+   }
+  },
+  {
+   "id": "gi4",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "52",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.19620629038388446,
+     0.3932029043969342,
+     0.20823831242873433
+    ],
+    "word_ids": [],
+    "source_text": "52"
+   }
+  },
+  {
+   "id": "gi5",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "1250",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.21676643861649564,
+     0.4101620276993411,
+     0.22879846066134552
+    ],
+    "word_ids": [],
+    "source_text": "1250"
+   }
+  },
+  {
+   "id": "gi6",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "94",
+   "evidence": {
+    "page": 2,
+    "bbox": [
+     0.3762269732418986,
+     0.23732658684910682,
+     0.3932029043969342,
+     0.24935860889395667
+    ],
+    "word_ids": [],
+    "source_text": "94"
+   }
+  },
+  {
+   "id": "gi7",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "140",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.1318177499049791,
+     0.8079870915691811,
+     0.1420562523755226
+    ],
+    "word_ids": [],
+    "source_text": "140"
+   }
+  },
+  {
+   "id": "gi8",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "107",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.1498954770049411,
+     0.8079870915691811,
+     0.1601339794754846
+    ],
+    "word_ids": [],
+    "source_text": "107"
+   }
+  },
+  {
+   "id": "gi9",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "143",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.16797320410490307,
+     0.8079870915691811,
+     0.1782117065754466
+    ],
+    "word_ids": [],
+    "source_text": "143"
+   }
+  },
+  {
+   "id": "gi10",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "23",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.18605093120486507,
+     0.8007597149388194,
+     0.19628943367540858
+    ],
+    "word_ids": [],
+    "source_text": "23"
+   }
+  },
+  {
+   "id": "gi11",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "55",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.20414053591790196,
+     0.8007597149388194,
+     0.2143790383884455
+    ],
+    "word_ids": [],
+    "source_text": "55"
+   }
+  },
+  {
+   "id": "gi12",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "48",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.22221826301786393,
+     0.8007597149388194,
+     0.23245676548840746
+    ],
+    "word_ids": [],
+    "source_text": "48"
+   }
+  },
+  {
+   "id": "gi13",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "54",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.24029599011782593,
+     0.8007597149388194,
+     0.25053449258836946
+    ],
+    "word_ids": [],
+    "source_text": "54"
+   }
+  },
+  {
+   "id": "gi14",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "7",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.2583855948308628,
+     0.7935491461610864,
+     0.2686240973014063
+    ],
+    "word_ids": [],
+    "source_text": "7"
+   }
+  },
+  {
+   "id": "gi15",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "22",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.2764633219308248,
+     0.8007597149388194,
+     0.2867018244013683
+    ],
+    "word_ids": [],
+    "source_text": "22"
+   }
+  },
+  {
+   "id": "gi16",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "189",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.29454104903078676,
+     0.8079870915691811,
+     0.30477955150133035
+    ],
+    "word_ids": [],
+    "source_text": "189"
+   }
+  },
+  {
+   "id": "gi17",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "52",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.3126187761307488,
+     0.8007597149388194,
+     0.3228572786012923
+    ],
+    "word_ids": [],
+    "source_text": "52"
+   }
+  },
+  {
+   "id": "gi18",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "191",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.3307083808437857,
+     0.8079870915691811,
+     0.3409468833143292
+    ],
+    "word_ids": [],
+    "source_text": "191"
+   }
+  },
+  {
+   "id": "gi19",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "61",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.3487861079437476,
+     0.8007597149388194,
+     0.3590246104142911
+    ],
+    "word_ids": [],
+    "source_text": "61"
+   }
+  },
+  {
+   "id": "gi20",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "110",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.3668638350437096,
+     0.8079870915691811,
+     0.37710233751425315
+    ],
+    "word_ids": [],
+    "source_text": "110"
+   }
+  },
+  {
+   "id": "gi21",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "61",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.3849415621436716,
+     0.8007597149388194,
+     0.3951800646142151
+    ],
+    "word_ids": [],
+    "source_text": "61"
+   }
+  },
+  {
+   "id": "gi22",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "60",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.4030311668567085,
+     0.8007597149388194,
+     0.413269669327252
+    ],
+    "word_ids": [],
+    "source_text": "60"
+   }
+  },
+  {
+   "id": "gi23",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "28",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.4211088939566705,
+     0.8007597149388194,
+     0.43134739642721404
+    ],
+    "word_ids": [],
+    "source_text": "28"
+   }
+  },
+  {
+   "id": "gi24",
+   "kind": "recommendation",
+   "sample_id": "N0: A3",
+   "text": "59",
+   "evidence": {
+    "page": 3,
+    "bbox": [
+     0.7863385773833534,
+     0.4391866210566325,
+     0.8007597149388194,
+     0.449425123527176
+    ],
+    "word_ids": [],
+    "source_text": "59"
+   }
+  },
+  {
+   "id": "gi25",
+   "kind": "note",
+   "sample_id": "N0: A3",
+   "text": "Результат сравнивается с агрономическим оптимумом и классифицируется от низкого до высокого. Классификация не является заключением о соответствии.",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.05786943660077988,
+     0.10806252375522615,
+     0.9082459324996638,
+     0.1310100722158875
+    ],
+    "word_ids": [],
+    "source_text": "Результат сравнивается с агрономическим оптимумом и классифицируется от низкого до высокого. Классификация не является заключением о соответствии."
+   }
+  },
+  {
+   "id": "gi26",
+   "kind": "note",
+   "sample_id": "N0: A3",
+   "text": "Рекомендации по удобрению направлены на получение оптимального урожая и качества и не учитывают законодательных ограничений.",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.05786943660077988,
+     0.14507316609654125,
+     0.8121386311684818,
+     0.1680207145572026
+    ],
+    "word_ids": [],
+    "source_text": "Рекомендации по удобрению направлены на получение оптимального урожая и качества и не учитывают законодательных ограничений."
+   }
+  },
+  {
+   "id": "gi27",
+   "kind": "note",
+   "sample_id": "N0: A3",
+   "text": "Значения со знаком «<» ниже предела количественного определения метода.",
+   "evidence": {
+    "page": 4,
+    "bbox": [
+     0.05786943660077988,
+     0.18208380843785635,
+     0.6158733360225898,
+     0.1941277080957811
+    ],
+    "word_ids": [],
+    "source_text": "Значения со знаком «<» ниже предела количественного определения метода."
+   }
+  },
+  {
+   "id": "gi28",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g8",
+   "text": "12,0 - 13,9",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.31399657924743446,
+     0.541112007529918,
+     0.324235081717978
+    ],
+    "word_ids": [],
+    "source_text": "12,0 - 13,9"
+   }
+  },
+  {
+   "id": "gi29",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g9",
+   "text": "50 - 80",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.3320861839604713,
+     0.5194971090493478,
+     0.3423246864310148
+    ],
+    "word_ids": [],
+    "source_text": "50 - 80"
+   }
+  },
+  {
+   "id": "gi30",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g10",
+   "text": "30 - 46",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.3501639110604333,
+     0.5194971090493478,
+     0.36040241353097685
+    ],
+    "word_ids": [],
+    "source_text": "30 - 46"
+   }
+  },
+  {
+   "id": "gi31",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g11",
+   "text": "11566 - 12837",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.3682416381603953,
+     0.5627773295683742,
+     0.3784801406309388
+    ],
+    "word_ids": [],
+    "source_text": "11566 - 12837"
+   }
+  },
+  {
+   "id": "gi32",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g12",
+   "text": "269 - 334",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.3863193652603573,
+     0.5339182466048138,
+     0.39655786773090085
+    ],
+    "word_ids": [],
+    "source_text": "269 - 334"
+   }
+  },
+  {
+   "id": "gi33",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g13",
+   "text": "32 - 63",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.4044089699733942,
+     0.5194971090493478,
+     0.41464747244393774
+    ],
+    "word_ids": [],
+    "source_text": "32 - 63"
+   }
+  },
+  {
+   "id": "gi34",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g1",
+   "text": "2,56 - 3,58",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.4224866970733561,
+     0.541112007529918,
+     0.43272519954389965
+    ],
+    "word_ids": [],
+    "source_text": "2,56 - 3,58"
+   }
+  },
+  {
+   "id": "gi35",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g14",
+   "text": "40 - 92",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.44056442417331815,
+     0.5194971090493478,
+     0.4508029266438617
+    ],
+    "word_ids": [],
+    "source_text": "40 - 92"
+   }
+  },
+  {
+   "id": "gi36",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g15",
+   "text": "570 - 780",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.4586421512732801,
+     0.5339182466048138,
+     0.46888065374382365
+    ],
+    "word_ids": [],
+    "source_text": "570 - 780"
+   }
+  },
+  {
+   "id": "gi37",
+   "kind": "target_range",
+   "sample_id": "N0: A3",
+   "related_measurement_id": "g2",
+   "text": "1,43 - 2,05",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.4791246470350948,
+     0.476731755986317,
+     0.541112007529918,
+     0.48697025845686054
+    ],
+    "word_ids": [],
+    "source_text": "1,43 - 2,05"
+   }
+  }
+ ],
+ "warnings": []
+}

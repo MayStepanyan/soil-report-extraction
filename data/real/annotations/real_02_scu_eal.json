@@ -1,0 +1,844 @@
+{
+ "name": "real_02_scu_eal",
+ "source": "parsed_examples/02_SCU_EAL_AU_en.pdf",
+ "url": "https://www.scu.edu.au/media/scu-dep/services/environmental-analysis-laboratory/documents/Example-EAL-Soil-RA-PACK-003-Report.pdf",
+ "status": "Published sample",
+ "language": "en",
+ "split": "dev",
+ "note": "One sample. Morgan 'soluble' Ca/Mg/K/P are `other` (exchangeable means ammonium acetate here). Exchangeable cations are also printed in kg/ha; those are kept with basis calculated. Total (aqua regia) elements are `other`. The four 'Desirable Level' columns are guidelines, not results. Texture and colour are words, not annotated.",
+ "report_id": {
+  "raw": "K4654/1",
+  "page": 1
+ },
+ "report_date": {
+  "raw": "19/03/2021",
+  "page": 2,
+  "value": "2021-03-19"
+ },
+ "samples": [
+  {
+   "id": "Native Pasture",
+   "page": 1
+  }
+ ],
+ "values": [
+  [
+   "Native Pasture",
+   "other",
+   "Soluble Calcium",
+   "298",
+   "mg/kg",
+   1,
+   {
+    "method": "Morgan 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Soluble Magnesium",
+   "64",
+   "mg/kg",
+   1,
+   {
+    "method": "Morgan 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Soluble Potassium",
+   "<25",
+   "mg/kg",
+   1,
+   {
+    "method": "Morgan 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Soluble Phosphorus",
+   "3.3",
+   "mg/kg",
+   1,
+   {
+    "method": "Morgan 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "p_available",
+   "(Bray 1)",
+   "6.3",
+   "mg/kg P",
+   1,
+   {
+    "method": "Bray 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "p_available",
+   "(Colwell)",
+   "19",
+   "mg/kg P",
+   1,
+   {
+    "method": "Colwell"
+   }
+  ],
+  [
+   "Native Pasture",
+   "p_available",
+   "(Bray 2)",
+   "14",
+   "mg/kg P",
+   1,
+   {
+    "method": "Bray 2"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Nitrate Nitrogen",
+   "9.3",
+   "mg/kg N",
+   1
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Ammonium Nitrogen",
+   "1.3",
+   "mg/kg N",
+   1,
+   {
+    "method": "KCl"
+   }
+  ],
+  [
+   "Native Pasture",
+   "s_available",
+   "Sulfur (mg/kg S)",
+   "1.8",
+   "mg/kg S",
+   1,
+   {
+    "method": "KCl"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ph",
+   "pH",
+   "5.81",
+   null,
+   1,
+   {
+    "method": "1:5 water",
+    "row": "(1:5 Water) 5.81"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ec",
+   "Electrical Conductivity",
+   "0.045",
+   "dS/m",
+   1,
+   {
+    "method": "1:5 water"
+   }
+  ],
+  [
+   "Native Pasture",
+   "organic_matter",
+   "Estimated Organic Matter",
+   "3.6",
+   "%",
+   1,
+   {
+    "basis": "calculated",
+    "method": "total carbon x 1.75"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ca_exchangeable",
+   "Exchangeable Calcium",
+   "2.44",
+   "cmol+/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ca_exchangeable",
+   "Exchangeable Calcium",
+   "1095",
+   "kg/ha",
+   1,
+   {
+    "method": "ammonium acetate",
+    "basis": "calculated",
+    "row": "(kg/ha) 1095"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ca_exchangeable",
+   "Exchangeable Calcium",
+   "489",
+   "mg/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "mg_exchangeable",
+   "Exchangeable Magnesium",
+   "0.57",
+   "cmol+/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "mg_exchangeable",
+   "Exchangeable Magnesium",
+   "155",
+   "kg/ha",
+   1,
+   {
+    "method": "ammonium acetate",
+    "basis": "calculated",
+    "row": "(kg/ha) 155"
+   }
+  ],
+  [
+   "Native Pasture",
+   "mg_exchangeable",
+   "Exchangeable Magnesium",
+   "69",
+   "mg/kg",
+   1,
+   {
+    "method": "ammonium acetate",
+    "row": "15D3 69"
+   }
+  ],
+  [
+   "Native Pasture",
+   "k_exchangeable",
+   "Exchangeable Potassium",
+   "<0.12",
+   "cmol+/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "k_exchangeable",
+   "Exchangeable Potassium",
+   "<112",
+   "kg/ha",
+   1,
+   {
+    "method": "ammonium acetate",
+    "basis": "calculated",
+    "row": "(kg/ha) <112"
+   }
+  ],
+  [
+   "Native Pasture",
+   "k_exchangeable",
+   "Exchangeable Potassium",
+   "<50",
+   "mg/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "na_exchangeable",
+   "Exchangeable Sodium",
+   "0.13",
+   "cmol+/kg",
+   1,
+   {
+    "method": "ammonium acetate"
+   }
+  ],
+  [
+   "Native Pasture",
+   "na_exchangeable",
+   "Exchangeable Sodium",
+   "69",
+   "kg/ha",
+   1,
+   {
+    "method": "ammonium acetate",
+    "basis": "calculated",
+    "row": "(kg/ha) 69"
+   }
+  ],
+  [
+   "Native Pasture",
+   "na_exchangeable",
+   "Exchangeable Sodium",
+   "31",
+   "mg/kg",
+   1,
+   {
+    "method": "ammonium acetate",
+    "row": "(mg/kg) 31"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Exchangeable Aluminium",
+   "0.05",
+   "cmol+/kg",
+   1,
+   {
+    "method": "KCl"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Exchangeable Aluminium",
+   "11",
+   "kg/ha",
+   1,
+   {
+    "method": "KCl",
+    "basis": "calculated",
+    "row": "(KCl) 11 108"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Exchangeable Aluminium",
+   "5",
+   "mg/kg",
+   1,
+   {
+    "method": "KCl",
+    "row": "(mg/kg) 5 54"
+   }
+  ],
+  [
+   "Native Pasture",
+   "cec",
+   "Effective (ECEC)",
+   "3.26",
+   "cmol+/kg",
+   1,
+   {
+    "basis": "calculated",
+    "method": "sum of Ca, Mg, K, Na, Al, H"
+   }
+  ],
+  [
+   "Native Pasture",
+   "ca_saturation",
+   "Calcium (%)",
+   "59.2",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "mg_saturation",
+   "Magnesium (%)",
+   "13.8",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "k_saturation",
+   "Potassium (%)",
+   "1.4",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "na_saturation",
+   "Sodium - ESP (%)",
+   "3.3",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "al_saturation",
+   "Aluminium (%)",
+   "1.3",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "h_saturation",
+   "Hydrogen",
+   "21.0",
+   "%",
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Calcium/Magnesium Ratio",
+   "4.3",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "zn_available",
+   "Zinc (mg/kg)",
+   "2.5",
+   "mg/kg",
+   1,
+   {
+    "method": "DTPA"
+   }
+  ],
+  [
+   "Native Pasture",
+   "mn_available",
+   "Manganese (mg/kg)",
+   "1.5",
+   "mg/kg",
+   1,
+   {
+    "method": "DTPA"
+   }
+  ],
+  [
+   "Native Pasture",
+   "fe_available",
+   "Iron (mg/kg)",
+   "36",
+   "mg/kg",
+   1,
+   {
+    "method": "DTPA"
+   }
+  ],
+  [
+   "Native Pasture",
+   "cu_available",
+   "Copper (mg/kg)",
+   "0.3",
+   "mg/kg",
+   1,
+   {
+    "method": "DTPA"
+   }
+  ],
+  [
+   "Native Pasture",
+   "b_available",
+   "Boron (mg/kg)",
+   "0.51",
+   "mg/kg",
+   1,
+   {
+    "method": "hot CaCl2"
+   }
+  ],
+  [
+   "Native Pasture",
+   "si_available",
+   "Silicon (mg/kg Si)",
+   "7.2",
+   "mg/kg Si",
+   1,
+   {
+    "method": "hot CaCl2"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Carbon (%)",
+   "2.08",
+   "%",
+   1,
+   {
+    "method": "LECO"
+   }
+  ],
+  [
+   "Native Pasture",
+   "total_nitrogen",
+   "Total Nitrogen (%)",
+   "0.12",
+   "%",
+   1,
+   {
+    "method": "LECO"
+   }
+  ],
+  [
+   "Native Pasture",
+   "c_n_ratio",
+   "Carbon/Nitrogen Ratio",
+   "17.5",
+   null,
+   1,
+   {
+    "basis": "calculated"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Chloride Estimate",
+   "29",
+   "mg/kg",
+   1,
+   {
+    "basis": "calculated",
+    "method": "EC x 640"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Calcium (mg/kg)",
+   "770",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Calcium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Magnesium (mg/kg)",
+   "141",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Magnesium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Potassium (mg/kg)",
+   "102",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Potassium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Sodium (mg/kg)",
+   "<50",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Sodium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Sulfur (mg/kg)",
+   "180",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Sulfur",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Phosphorus (mg/kg)",
+   "78",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Phosphorus",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Zinc (mg/kg)",
+   "5.3",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Zinc",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Manganese (mg/kg)",
+   "6.4",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Manganese",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Iron (mg/kg)",
+   "585",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Iron",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Copper (mg/kg)",
+   "1.7",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Copper",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Boron (mg/kg)",
+   "2.7",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Boron",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Silicon (mg/kg)",
+   "473",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Silicon",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Aluminium (mg/kg)",
+   "386",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Aluminium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Molybdenum (mg/kg)",
+   "<0.2",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Molybdenum",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Cobalt (mg/kg)",
+   "0.1",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Cobalt",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Selenium (mg/kg)",
+   "0.6",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Selenium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Cadmium (mg/kg)",
+   "<0.5",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Cadmium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Lead (mg/kg)",
+   "<1",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Lead",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Arsenic (mg/kg)",
+   "<2",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Arsenic",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Chromium (mg/kg)",
+   "<2",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Chromium",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Nickel (mg/kg)",
+   "<1",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Nickel",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Mercury (mg/kg)",
+   "<0.1",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Mercury",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Total Silver (mg/kg)",
+   "<1",
+   "mg/kg",
+   2,
+   {
+    "col": "Total Silver",
+    "method": "aqua regia"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Phosphorus Buffer Index",
+   "1",
+   null,
+   2,
+   {
+    "row": "(PBI) 1"
+   }
+  ],
+  [
+   "Native Pasture",
+   "other",
+   "Phosphorus Buffer Index - Colwell adj.",
+   "4",
+   null,
+   2,
+   {
+    "row": "COLWELL) 4"
+   }
+  ]
+ ]
+}

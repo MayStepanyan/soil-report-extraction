@@ -1,0 +1,465 @@
+{
+ "run": {
+  "schema_version": "0.1",
+  "approach": "gold",
+  "model": "formfill"
+ },
+ "report_id": {
+  "raw": "P-5132",
+  "value": "P-5132",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.5468799876447026,
+    0.18511425096032036,
+    0.6079157438790366,
+    0.20090496769220284
+   ],
+   "word_ids": [],
+   "source_text": "P-5132"
+  }
+ },
+ "report_date": {
+  "raw": "13/05/2019",
+  "value": "2019-05-13",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.4947083454272154,
+    0.20314430147422347,
+    0.5673631522896943,
+    0.21570325575147986
+   ],
+   "word_ids": [],
+   "source_text": "13/05/2019"
+  }
+ },
+ "languages": [],
+ "samples": [
+  {
+   "sample_id": "6151-91",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.14808286115280994,
+     0.32884110732275634,
+     0.20146402318381884,
+     0.3410909473330168
+    ],
+    "word_ids": [],
+    "source_text": "6151-91"
+   },
+   "sampling_date": {
+    "raw": "25/04/2019",
+    "value": "2019-04-25",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.6078945587712433,
+      0.321157448328583,
+      0.6805493656337223,
+      0.3337164026058393
+     ],
+     "word_ids": [],
+     "source_text": "25/04/2019"
+    }
+   },
+   "field_or_plot": {
+    "raw": "Edwardsbury",
+    "value": "Edwardsbury",
+    "evidence": {
+     "page": 1,
+     "bbox": [
+      0.2652567851640292,
+      0.27681072065190987,
+      0.3499261134340939,
+      0.2895623660371889
+     ],
+     "word_ids": [],
+     "source_text": "Edwardsbury"
+    }
+   }
+  }
+ ],
+ "measurements": [
+  {
+   "id": "g1",
+   "sample_id": "6151-91",
+   "parameter": "organic_matter",
+   "raw_label": "p1.results.organic_matter",
+   "operator": "=",
+   "raw_value": "2.92",
+   "value": 2.92,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.92,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8860506323606463,
+     0.3983323315214067,
+     0.9102563776489532,
+     0.4084051953576364
+    ],
+    "word_ids": [],
+    "source_text": "2.92"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g2",
+   "sample_id": "6151-91",
+   "parameter": "total_nitrogen",
+   "raw_label": "p1.results.total_n",
+   "operator": "=",
+   "raw_value": "1.49",
+   "value": 1.49,
+   "raw_unit": "‰",
+   "unit": "g/kg",
+   "value_in_unit": 1.49,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8866336211068334,
+     0.41648852747416226,
+     0.9108393663951402,
+     0.42656139131039217
+    ],
+    "word_ids": [],
+    "source_text": "1.49"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g3",
+   "sample_id": "6151-91",
+   "parameter": "p_available",
+   "raw_label": "p1.results.p_avail",
+   "operator": "=",
+   "raw_value": "53",
+   "value": 53.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 53.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8974671422715718,
+     0.4346563284847528,
+     0.9114395399553754,
+     0.44456506800659695
+    ],
+    "word_ids": [],
+    "source_text": "53"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g4",
+   "sample_id": "6151-91",
+   "parameter": "k_exchangeable",
+   "raw_label": "p1.results.k_exch",
+   "operator": "=",
+   "raw_value": "484",
+   "value": 484.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 484.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8912110957549793,
+     0.4528125244375085,
+     0.9120225287015624,
+     0.4628309496669962
+    ],
+    "word_ids": [],
+    "source_text": "484"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g5",
+   "sample_id": "6151-91",
+   "parameter": "ca_exchangeable",
+   "raw_label": "p1.results.ca_exch",
+   "operator": "=",
+   "raw_value": "3845",
+   "value": 3845.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 3845.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8849718527648307,
+     0.47096872039026416,
+     0.9126055174477494,
+     0.48109656182934246
+    ],
+    "word_ids": [],
+    "source_text": "3845"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g6",
+   "sample_id": "6151-91",
+   "parameter": "mg_exchangeable",
+   "raw_label": "p1.results.mg_exch",
+   "operator": "=",
+   "raw_value": "796",
+   "value": 796.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 796.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8923770732473535,
+     0.48912491634301986,
+     0.9131885061939367,
+     0.49914334157250767
+    ],
+    "word_ids": [],
+    "source_text": "796"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g7",
+   "sample_id": "6151-91",
+   "parameter": "na_exchangeable",
+   "raw_label": "p1.results.na_exch",
+   "operator": "=",
+   "raw_value": "287",
+   "value": 287.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 287.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8929604432811442,
+     0.5072929868516636,
+     0.9137718762277274,
+     0.5173114120811513
+    ],
+    "word_ids": [],
+    "source_text": "287"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g8",
+   "sample_id": "6151-91",
+   "parameter": "s_available",
+   "raw_label": "p1.results.s_avail",
+   "operator": "=",
+   "raw_value": "7.3",
+   "value": 7.3,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 7.3,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8969713514219433,
+     0.5254494523024724,
+     0.9143380614474704,
+     0.5354126304310586
+    ],
+    "word_ids": [],
+    "source_text": "7.3"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g9",
+   "sample_id": "6151-91",
+   "parameter": "fe_available",
+   "raw_label": "p1.results.fe_avail",
+   "operator": "=",
+   "raw_value": "37.7",
+   "value": 37.7,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 37.7,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8907153049053507,
+     0.5436056482552281,
+     0.9149210501936575,
+     0.553678512091458
+    ],
+    "word_ids": [],
+    "source_text": "37.7"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g10",
+   "sample_id": "6151-91",
+   "parameter": "mn_available",
+   "raw_label": "p1.results.mn_avail",
+   "operator": "=",
+   "raw_value": "13.0",
+   "value": 13.0,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 13.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8912986749391416,
+     0.5617737187638717,
+     0.9155044202274484,
+     0.5718465826001016
+    ],
+    "word_ids": [],
+    "source_text": "13.0"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g11",
+   "sample_id": "6151-91",
+   "parameter": "zn_available",
+   "raw_label": "p1.results.zn_avail",
+   "operator": "=",
+   "raw_value": "4.4",
+   "value": 4.4,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 4.4,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8987206989481084,
+     0.5799299147166274,
+     0.9160874089736355,
+     0.5898930928452136
+    ],
+    "word_ids": [],
+    "source_text": "4.4"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g12",
+   "sample_id": "6151-91",
+   "parameter": "cu_available",
+   "raw_label": "p1.results.cu_avail",
+   "operator": "=",
+   "raw_value": "4.4",
+   "value": 4.4,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 4.4,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8993036876942954,
+     0.5980861106693831,
+     0.9166703977198225,
+     0.6080492887979693
+    ],
+    "word_ids": [],
+    "source_text": "4.4"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g13",
+   "sample_id": "6151-91",
+   "parameter": "b_available",
+   "raw_label": "p1.results.b_avail",
+   "operator": "=",
+   "raw_value": "1.54",
+   "value": 1.54,
+   "raw_unit": "ppm",
+   "unit": "mg/kg",
+   "value_in_unit": 1.54,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.8930476411777029,
+     0.6162423066221387,
+     0.9172533864660096,
+     0.6263151704583686
+    ],
+    "word_ids": [],
+    "source_text": "1.54"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g14",
+   "sample_id": "6151-91",
+   "parameter": "ph",
+   "raw_label": "p1.results.ph",
+   "operator": "=",
+   "raw_value": "5.9",
+   "value": 5.9,
+   "unit": "pH",
+   "value_in_unit": 5.9,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.9004700464742733,
+     0.6344103771307824,
+     0.9178367564998006,
+     0.6443735552593686
+    ],
+    "word_ids": [],
+    "source_text": "5.9"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [],
+ "warnings": []
+}

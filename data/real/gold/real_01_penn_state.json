@@ -1,0 +1,599 @@
+{
+ "run": {
+  "schema_version": "0.2",
+  "approach": "gold",
+  "model": "annotation"
+ },
+ "report_id": {
+  "raw": "S01-19627",
+  "value": "S01-19627",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.09274558771669475,
+    0.21358711550934145,
+    0.15725441228330525,
+    0.2261666577271741
+   ],
+   "word_ids": [
+    "p1_w40"
+   ],
+   "source_text": "S01-19627"
+  }
+ },
+ "report_date": {
+  "raw": "06/11/2014",
+  "value": "2014-06-11",
+  "evidence": {
+   "page": 1,
+   "bbox": [
+    0.007352941176470588,
+    0.21358711550934145,
+    0.07440588832680696,
+    0.2261666577271741
+   ],
+   "word_ids": [
+    "p1_w39"
+   ],
+   "source_text": "06/11/2014"
+  }
+ },
+ "languages": [
+  "en"
+ ],
+ "samples": [
+  {
+   "sample_id": "S1"
+  }
+ ],
+ "measurements": [
+  {
+   "id": "g1",
+   "sample_id": "S1",
+   "parameter": "ph",
+   "raw_label": "Soil pH",
+   "operator": "=",
+   "raw_value": "7.0",
+   "value": 7.0,
+   "unit": "pH",
+   "value_in_unit": 7.0,
+   "method": "1:1 soil:water",
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.27546988593207467,
+     0.21161758821774151,
+     0.2894751230875651
+    ],
+    "word_ids": [
+     "p1_w56"
+    ],
+    "source_text": "7.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.27569722647618766,
+     0.06869921964757583,
+     0.2897024636316781
+    ],
+    "word_ids": [
+     "p1_w54",
+     "p1_w55"
+    ],
+    "source_text": "Soil pH"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g2",
+   "sample_id": "S1",
+   "parameter": "p_available",
+   "raw_label": "Phosphate (P2O5)",
+   "operator": "=",
+   "raw_value": "160",
+   "value": 160.0,
+   "raw_unit": "lb/A",
+   "basis": "calculated",
+   "chemical_form": "P2O5",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.2944092798714686,
+     0.2157352921230341,
+     0.30841451702695905
+    ],
+    "word_ids": [
+     "p1_w59"
+    ],
+    "source_text": "160"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.2946366204155816,
+     0.15937362621033113,
+     0.30996971901017006
+    ],
+    "word_ids": [
+     "p1_w57",
+     "p1_w58"
+    ],
+    "source_text": "Phosphate (P2O5)"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g3",
+   "sample_id": "S1",
+   "parameter": "k_exchangeable",
+   "raw_label": "Potash (K2O)",
+   "operator": "=",
+   "raw_value": "240",
+   "value": 240.0,
+   "raw_unit": "lb/A",
+   "basis": "calculated",
+   "chemical_form": "K2O",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.3133486738108625,
+     0.2157352921230341,
+     0.3273538917002052
+    ],
+    "word_ids": [
+     "p1_w63"
+    ],
+    "source_text": "240"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.016372493669098497,
+     0.3135759372903843,
+     0.15565071853936888,
+     0.3289090936834162
+    ],
+    "word_ids": [
+     "p1_w61",
+     "p1_w62"
+    ],
+    "source_text": "Potash (K2O)"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g4",
+   "sample_id": "S1",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Magnesium (MgO)",
+   "operator": "=",
+   "raw_value": "332",
+   "value": 332.0,
+   "raw_unit": "lb/A",
+   "basis": "calculated",
+   "chemical_form": "MgO",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.3322880677502565,
+     0.2157352921230341,
+     0.3462932856395991
+    ],
+    "word_ids": [
+     "p1_w67"
+    ],
+    "source_text": "332"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.3325154082943695,
+     0.1616428848964716,
+     0.3465206261837121
+    ],
+    "word_ids": [
+     "p1_w65",
+     "p1_w66"
+    ],
+    "source_text": "Magnesium (MgO)"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g5",
+   "sample_id": "S1",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Calcium (CaO)",
+   "operator": "=",
+   "raw_value": "4448",
+   "value": 4448.0,
+   "raw_unit": "lb/A",
+   "basis": "calculated",
+   "chemical_form": "CaO",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.19117647058823528,
+     0.35122750022194604,
+     0.2238724403132021,
+     0.36523271811128866
+    ],
+    "word_ids": [
+     "p1_w71"
+    ],
+    "source_text": "4448"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.0163725497675877,
+     0.3514544939753985,
+     0.15800205554837496,
+     0.36545998159081045
+    ],
+    "word_ids": [
+     "p1_w69",
+     "p1_w70"
+    ],
+    "source_text": "Calcium (CaO)"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g6",
+   "sample_id": "S1",
+   "parameter": "p_available",
+   "raw_label": "P lb/A",
+   "operator": "=",
+   "raw_value": "70",
+   "value": 70.0,
+   "raw_unit": "lb/A",
+   "method": "Mehlich 3",
+   "basis": "calculated",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.0825497496361826,
+     0.881530453460385,
+     0.09897142298081342,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w213"
+    ],
+    "source_text": "70"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.06539215761072495,
+     0.8533257378472222,
+     0.08029774435205397,
+     0.8692477447818024
+    ],
+    "word_ids": [
+     "p1_w185"
+    ],
+    "source_text": "2P"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g7",
+   "sample_id": "S1",
+   "parameter": "other",
+   "raw_label": "Acidity",
+   "operator": "=",
+   "raw_value": "0.0",
+   "value": 0.0,
+   "raw_unit": "meq/100g",
+   "method": "Mehlich buffer pH",
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.1523541219873366,
+     0.881530453460385,
+     0.17279525208317376,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w214"
+    ],
+    "source_text": "0.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.13225490595001022,
+     0.8646893742108586,
+     0.18799364177230138,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w187"
+    ],
+    "source_text": "3Acidity"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g8",
+   "sample_id": "S1",
+   "parameter": "k_exchangeable",
+   "raw_label": "K",
+   "operator": "=",
+   "raw_value": "0.3",
+   "value": 0.3,
+   "raw_unit": "meq/100g",
+   "method": "Mehlich 3",
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.21284415051828023,
+     0.881530453460385,
+     0.23328526814778647,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w215"
+    ],
+    "source_text": "0.3"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2150980382183798,
+     0.8646893742108586,
+     0.23273784662383834,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w189"
+    ],
+    "source_text": "2K"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g9",
+   "sample_id": "S1",
+   "parameter": "mg_exchangeable",
+   "raw_label": "Mg",
+   "operator": "=",
+   "raw_value": "0.8",
+   "value": 0.8,
+   "raw_unit": "meq/100g",
+   "method": "Mehlich 3",
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.27166743060342624,
+     0.881530453460385,
+     0.2921085482329325,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w216"
+    ],
+    "source_text": "0.8"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.2716666576909084,
+     0.8646893742108586,
+     0.3002482395546109,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w191"
+    ],
+    "source_text": "2Mg"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g10",
+   "sample_id": "S1",
+   "parameter": "ca_exchangeable",
+   "raw_label": "Ca",
+   "operator": "=",
+   "raw_value": "8.0",
+   "value": 8.0,
+   "raw_unit": "meq/100g",
+   "method": "Mehlich 3",
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.33205919951395274,
+     0.881530453460385,
+     0.3525003171434589,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w217"
+    ],
+    "source_text": "8.0"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.33235293120340587,
+     0.8646893742108586,
+     0.35730142531052134,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w193"
+    ],
+    "source_text": "2Ca"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g11",
+   "sample_id": "S1",
+   "parameter": "cec",
+   "raw_label": "CEC",
+   "operator": "=",
+   "raw_value": "9.1",
+   "value": 9.1,
+   "raw_unit": "meq/100g",
+   "unit": "cmol(+)/kg",
+   "value_in_unit": 9.1,
+   "method": "summation of cations",
+   "basis": "calculated",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.3942159266253702,
+     0.881530453460385,
+     0.41465704425487643,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w218"
+    ],
+    "source_text": "9.1"
+   },
+   "label_evidence": {
+    "page": 1,
+    "bbox": [
+     0.3871568667343239,
+     0.8645378652245107,
+     0.42662457235498363,
+     0.8806115352746212
+    ],
+    "word_ids": [
+     "p1_w194"
+    ],
+    "source_text": "4CEC"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g12",
+   "sample_id": "S1",
+   "parameter": "k_saturation",
+   "raw_label": "% Saturation of the CEC K",
+   "operator": "=",
+   "raw_value": "2.8",
+   "value": 2.8,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 2.8,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.45460769553589664,
+     0.881530453460385,
+     0.47504883809806475,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w219"
+    ],
+    "source_text": "2.8"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g13",
+   "sample_id": "S1",
+   "parameter": "mg_saturation",
+   "raw_label": "% Saturation of the CEC Mg",
+   "operator": "=",
+   "raw_value": "9.2",
+   "value": 9.2,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 9.2,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5167644725126379,
+     0.881530453460385,
+     0.5372056150748059,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w220"
+    ],
+    "source_text": "9.2"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  },
+  {
+   "id": "g14",
+   "sample_id": "S1",
+   "parameter": "ca_saturation",
+   "raw_label": "% Saturation of the CEC Ca",
+   "operator": "=",
+   "raw_value": "88.0",
+   "value": 88.0,
+   "raw_unit": "%",
+   "unit": "%",
+   "value_in_unit": 88.0,
+   "basis": "measured",
+   "evidence": {
+    "page": 1,
+    "bbox": [
+     0.5747052859636693,
+     0.881530453460385,
+     0.6033818363364226,
+     0.8955356328174321
+    ],
+    "word_ids": [
+     "p1_w221"
+    ],
+    "source_text": "88.0"
+   },
+   "checks": [],
+   "status": "proposed",
+   "confidence": 1.0
+  }
+ ],
+ "lab_interpretation": [],
+ "warnings": []
+}
