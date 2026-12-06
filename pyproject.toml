@@ -7,6 +7,8 @@ name = "soil-report-extraction"
 version = "0.1.0"
 description = "Extract grounded, unit-normalised measurements from soil lab reports (PDF or image) with an LLM."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Mayis Stepanyan", email = "mayisstepanyan97@gmail.com" }]
 dependencies = [
