@@ -1,5 +1,7 @@
 # soil-report-extraction
 
+[![CI](https://github.com/MayStepanyan/soil-report-extraction/actions/workflows/ci.yml/badge.svg)](https://github.com/MayStepanyan/soil-report-extraction/actions/workflows/ci.yml)
+
 Extracts measurements from soil lab reports (PDF, digital or scanned, or a JPEG or PNG image)
 into a fixed, unit-normalised schema. Every value points back to the words it was read from, so
 it can be checked on the page.
@@ -14,9 +16,9 @@ it can be checked on the page.
 
 ## Results
 
-Claude Haiku 5.5 on 17 reports. The dev set is 10 synthetic and 5 public lab
-reports; the test set is the 2 orchard reports supplied with the task
-([design §6](docs/design.md#6-results)).
+Claude Haiku 5.5 on 17 reports. The dev set is 10 synthetic and 5 public lab reports. The test
+set is 2 private orchard reports, not in the repo. That is enough to find failure modes, not to
+decide a release ([design §6](docs/design.md#6-results)).
 
 | | Reports | Wrong among proposed | Core recall | Boxed correctly |
 |---|---:|---:|---:|---:|
@@ -24,8 +26,16 @@ reports; the test set is the 2 orchard reports supplied with the task
 | test | 2 | 6.1 % | 93 % | 98 % |
 
 Per page: $0.004 median and $0.007 at p95; the read and locate calls take 12 s median and 26 s
-at p95. The release target of 2 % wrong among proposed values is not met yet
-([design §4](docs/design.md#4-metrics-baseline-and-release-thresholds)).
+at p95.
+
+Known limits:
+- Overall, 11.1 % of the values proposed without review are wrong, against a target of 2 %
+  ([design §4](docs/design.md#4-metrics-baseline-and-release-thresholds)). Most of it is mapping
+  errors on two public reports, which pass every check.
+- Confidence barely separates right from wrong values (AUROC 0.60). The check weights are set by
+  hand.
+- The gold for the 5 public reports was made by Claude Opus 5.5 and not reviewed by hand, so their
+  scores are approximate. The synthetic reports have exact gold.
 
 ## Install
 
@@ -97,9 +107,9 @@ rejected.
 - **`data/val/`**: synthetic PDFs with exact gold. Scans were made with `scripts/make_scan.py`;
   `scripts/blank_values.py` blanked some cells or printed "-" in them. Two of the PDFs are not
   soil reports.
-- **`data/real/`**: hand annotations of the public reports and the gold built from them. The
-  PDFs are not committed; `uv run python scripts/download_examples.py` fetches them and checks
-  each against its gold. Rebuild the gold after editing an annotation:
+- **`data/real/`**: annotations of the public reports, made by Claude Opus 5.5 and not reviewed
+  by hand, and the gold built from them. The PDFs are not committed;
+  `uv run python scripts/download_examples.py` fetches them and checks each against its gold. Rebuild the gold after editing an annotation:
 
   ```bash
   uv run soil-report-extraction gold from-annotations data/real/annotations --gold-dir data/real/gold

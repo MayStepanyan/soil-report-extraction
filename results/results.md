@@ -27,12 +27,6 @@
 | read_locate | claude-haiku-5-5 | status=Private | 2 | 2 | 6.1% | 0.940 | 93.1% | 94.9% | 93.3% | 2.0% | 0 | 97.9% | 83.3% |
 | read_locate | claude-haiku-5-5 | status=Published sample | 3 | 3 | 28.7% | 0.820 | 71.7% | 95.7% | 96.5% | 5.4% | 0 | 98.5% | 100.0% |
 | read_locate | claude-haiku-5-5 | status=Real report | 2 | 2 | 21.4% | 0.832 | 77.0% | 90.4% | 87.9% | 8.2% | 0 | 97.9% | 100.0% |
-| read_locate | claude-haiku-5-5 | url=None | 2 | 2 | 6.1% | 0.940 | 93.1% | 94.9% | 93.3% | 2.0% | 0 | 97.9% | 83.3% |
-| read_locate | claude-haiku-5-5 | url=https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/tree-fruits/forms/sample-soil-test-report-for-tree-fruits | 1 | 1 | 0.0% | 1.000 | 100.0% | 100.0% | 100.0% | 0.0% | 0 | 92.3% | 100.0% |
-| read_locate | claude-haiku-5-5 | url=https://chaparrillo.castillalamancha.es/sites/default/files/2025-07/analisis%20suelo.pdf | 1 | 1 | 3.6% | 0.982 | 96.4% | 100.0% | 100.0% | 0.0% | 0 | 100.0% | 100.0% |
-| read_locate | claude-haiku-5-5 | url=https://cropandsoil.oregonstate.edu/sites/agscid7/files/crop-soil/soilhealthlab/shl-example-soil-report.pdf | 1 | 1 | 15.4% | 0.917 | 84.6% | 100.0% | 100.0% | 0.0% | 0 | 100.0% | 100.0% |
-| read_locate | claude-haiku-5-5 | url=https://www.angers.fr/fileadmin/user_upload/annexe_ana_sol_chabrol.pdf | 1 | 1 | 39.3% | 0.690 | 60.6% | 80.0% | 77.8% | 15.2% | 0 | 95.0% | 100.0% |
-| read_locate | claude-haiku-5-5 | url=https://www.scu.edu.au/media/scu-dep/services/environmental-analysis-laboratory/documents/Example-EAL-Soil-RA-PACK-003-Report.pdf | 1 | 1 | 43.8% | 0.713 | 58.5% | 91.2% | 92.0% | 9.4% | 0 | 100.0% | 100.0% |
 
 | approach | model | values | wrong | AUROC |
 |---|---|---:|---:|---:|
