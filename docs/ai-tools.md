@@ -8,6 +8,6 @@
 
 ## Examples of usage
 
-- **I decide the design, the agent implements** I did the high level design with each component - e.g. ingestion, classifier, the flow of extraction (extraction, then localization and reread). The agent helped with low-level implementation details and the code
-- **Annotation of downloaded examples** - Since the core of the extraction service are LLM's, I've run the sample set through Claude CLI in a multi-agent setup (extractors + reviewer) to get pseudoannotations of the downloaded examples. I used another model (Opus 5.5) so the annotator and the LLM under the service don't match and the eval results are more trustworthy.
-- **Synthetic data generation** - I have a private package to generate synthetic examples based on layout, locations and fillable value types, and the AI tools helped me with create said layouts via xml/html to fill.
+- **I decide the design, the agent implements.** I designed each component: ingestion, the classifier and the extraction flow (read, then locate and re-read). The agent helped with low-level details and the code.
+- **Annotation of the public reports.** I ran them through Claude Code in a multi-agent setup (extractors and a reviewer) to get pseudo-labels. The annotator is a different model (Opus 5.5) from the one under evaluation (Haiku 5.5), so the two don't share the same blind spots. The labels were not reviewed by hand, so scores on these 5 reports are approximate.
+- **Synthetic data.** I have a private package that generates synthetic reports from a layout, value locations and value types. The AI tools helped me write those layouts in XML/HTML.

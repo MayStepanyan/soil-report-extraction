@@ -11,7 +11,8 @@ Outputs of Claude Haiku 5.5 on 2 December 2026 and their scores against gold.
   - `eval.json`: matched, missed and wrong values against the gold, with reasons.
 
 The gold each run was checked against is in `data/real/gold/` and `data/val/gold/` (same report
-names). The two orchard reports supplied with the task are private: their metrics are in
+names). Gold for the synthetic reports is exact; gold for the public reports was made by Claude
+Opus 5.5 and not reviewed by hand. The 2 orchard reports in the test set are private: their metrics are in
 `results.md` (split `test`), their outputs and gold are not committed. Plot names in the public
 reports' outputs are replaced by `[plot]`, since they name parcels.
 

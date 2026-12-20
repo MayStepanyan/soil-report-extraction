@@ -7,8 +7,9 @@ backend checks and stores these values. Lab advice (ratings, target ranges, reco
 comes back in its own list, never as a measurement. Reports come from any lab, country and
 language.
 
-**Where it stands.** There is a working pipeline: a CLI, an API and a review dashboard. It was
-evaluated on both synthetic forms I've generated, and the real samples from the web.
+**Where it stands.** A working pipeline with a CLI, an API and a review dashboard, evaluated on
+generated synthetic reports and public lab reports. It does not meet its release target yet: 11 %
+of values proposed without review are wrong, against 2 % (§6).
 
 1. [What the feature returns](#1-what-the-feature-returns)
 2. [Pipeline](#2-pipeline)
@@ -24,14 +25,16 @@ evaluated on both synthetic forms I've generated, and the real samples from the 
 
 ![Penn State sample report with every extracted value, its label and the lab's advice boxed](img/penn_state_evidence.png)
 
-*The required Penn State sample report as the pipeline returns it. Blue: values. Grey: their
+*The Penn State sample report as the pipeline returns it. Blue: values. Grey: their
 labels. Orange: lab advice, kept out of the measurements.*
 
 **Principles.**
 
-- **Extract every relevant value, and flag non-confident ones for review.** The current schema contains ~50 named parameters to extract, and outputs the rest as "other". Based on the product, we can change this - e.g. some parameters like Phosphate or Magnesium might become required and flagged when missing.
+- **Extract every relevant value, and flag uncertain ones for review.** The schema names 51
+  parameters; anything else comes back as `other`. Product can change this, e.g. make phosphorus
+  or magnesium required and flag them when missing.
 - **Keep what was printed.** Label, value and unit come back as printed, next to the normalised
-  ones. This will help debugging, as well as will make future mapping changes easier.
+  ones. This helps debugging and makes later mapping changes easier.
 - **Every value points at the page**, with a box for the value and one for its label.
 
 **In scope.**
@@ -45,8 +48,8 @@ labels. Orange: lab advice, kept out of the measurements.*
 
 **Out of scope.**
 
-- Advice from the model outside the extracted fields
-- Text a person cannot see on the page (sometimes pdfs have hidden layers, like text with covered box on top).
+- Advice from the model outside the extracted fields.
+- Text a person cannot see on the page (some PDFs have hidden text, e.g. under a filled box).
 - Correcting phone photos: images are read as they are, with no deskew or perspective correction.
 
 ### Output schema (backend contract v1)
@@ -119,9 +122,12 @@ flowchart TD
    basis for each value, plus lab advice. It gives no locations.
 4. **Locate.** One call per page, given the page image, its numbered words and that page's
    values. It returns word numbers from step 1.
-5. **Validate and score** (`validate/`). Create a confidence score based on checks. For example, the confidence of a predicted value is lowered when there's a mismatch between OCR's words and the model's extracted value.
+5. **Validate and score** (`validate/`). Code checks set a confidence score. For example,
+   confidence drops when the OCR words at the located box disagree with the value the model read.
 
-**Why reading and locating are separate calls.** From my experience, a single call doing multiple jobs at once is worse than multiple, focused calls for each smaller component. My early tests confirmed this on current implementation. Also it's easier to add checks after each step, for example check if the extracted value from previous step matches the OCR value of the "Locate" step result.
+**Why reading and locating are separate calls.** One call doing several jobs does worse than
+focused calls, in my experience and in early tests here. Separate steps also leave room for checks
+between them, e.g. that the words cited in the locate step spell the value from the read step.
 
 **Why no self-reported confidence.** An earlier version asked the model to rate each value's
 legibility. Gemini rated all 405 values "perfect", and Haiku's ratings did not follow its error
@@ -134,7 +140,7 @@ rates. Confidence now comes only from checks that code runs and names in `review
   what was wrong, and the fuller answer is kept.
 - Temperature stays at each provider's default.
 
-In current implementation, calls run in parallel, capped at 1 + 3 per page. Every run writes a folder with the input, page images, words, prompts, raw answers and outputs. A response cache is available for re-scoring and development, and is off by default.
+Calls run in parallel, capped at 1 + 3 per page. Every run writes a folder with the input, page images, words, prompts, raw answers and outputs. A response cache is available for re-scoring and development, and is off by default.
 
 ## 3. Models and methods compared
 
@@ -168,9 +174,15 @@ calls.
 |---|---:|---:|
 | Claude Haiku 5.5 | 12.5 % · 96 % | 6.1 % · 93 % |
 
-**How to choose.** This really depends on the application itself. For example, if there are too many repeated forms (same lab, same structure), a small fine-tuned local LLM/VLM (Layoutlm-style classifier or generative models like Donut with grounding + a module for linking) might be more accurate and cheaper provided a high enough load to cover the infrastructure (GPU) costs. LLM APIs are a safe initial choice for more generic, language and form-independent analysis. The ultimate decision is a balance for cost, latency and accuracy. 
+**How to choose.** It depends on the traffic. If most reports repeat a few layouts (same lab,
+same form), a small fine-tuned model (a LayoutLM-style token classifier, or a generative model
+like Donut with grounding and a linking step) can be more accurate and cheaper, once the load
+covers the GPU cost. LLM APIs are the safer first choice for reports in any language and layout.
+The decision is a trade-off between cost, latency and accuracy.
 
-**What else can work.** Aside from fine-tuned VLMs or small language models, we could also try cloud layout services (Textract, Azure Document Intelligence, Document AI) for OCR on scans, checked on language coverage, price and a box per value.
+**What else can work.** Cloud layout services (Textract, Azure Document Intelligence, Document
+AI) for OCR on scans, compared on language coverage, price and whether they give a box per
+value.
 
 ## 4. Metrics, baseline and release thresholds
 
@@ -201,7 +213,8 @@ Precision, recall, F1 and confidence quality (AUROC, risk–coverage) are diagno
 **Baseline.** The current pipeline with Claude Haiku 5.5 (§6). The parser pipeline (§3) is the
 method baseline.
 
-**Release thresholds.** These are proposed with product and apply to a test set we'll collect with a method mentioned below. The thresholds here are placeholders and should be tuned.
+**Release thresholds.** Placeholders, to be agreed with product and applied to a test set
+collected as in §5.
 
 | Metric | Threshold | Today (test, 2 reports) |
 |---|---:|---:|
@@ -225,11 +238,14 @@ on the lower bound of a 95 % bootstrap interval over reports.
 - A repeated copy of a value is flagged but costs nothing.
 - Every other warning costs 0.15.
 
-Values at 0.7 or above are proposed and stored without flags. The weights were set by hand, and I think can be inferred from real production data in the future.
+Values at 0.7 or above are proposed and stored without flags. The weights were set by hand and
+should be fitted on production review data. Today they separate right from wrong values poorly
+(AUROC 0.60, §6).
 
 ## 5. Test sets
 
-If available, the test set will be built based on the expected production data and will contain a variety of layouts, values, languages and input types (image, scanned pdf, normal parsable pdf).
+A real test set should come from expected production data and cover layouts, languages and
+input types (image, scanned PDF, digital PDF).
 
 **Who does what.**
 - *Product* decides what counts as an output: the parameter list, which parameters are
@@ -240,14 +256,19 @@ If available, the test set will be built based on the expected production data a
   boxes, so annotations stay short and reviewable.
 
 **Ideal process.**
-1. Collect reports, stratified by lab/layout/language/digital or scanned. Over-sample the labs our growers use more often.
+1. Collect reports, stratified by lab, layout, language and input type. Over-sample the labs
+   growers use most.
 2. Pre-fill each report from a pipeline run; annotators correct it value by value on the page
    image.
 3. A second annotator checks each report. Disagreements go to an expert, and the decision is
    written into the annotation guideline.
 4. Tag each report dev or test. Test is never used for tuning.
 
-If there's no available real data, we could generate some examples based on small handful examples we have. For current implementation the dev set is 10 synthetic reports (EN, RU, HY; digital and scanned), 5 public lab reports (EN, ES, FR) and 2 non-soil documents. The test set is the 2 orchard reports supplied with the task. That is enough to find failure modes, but too few to decide a release.
+**What exists now.** The dev set is 10 synthetic reports (EN, RU, HY; digital and scanned), 5
+public lab reports (EN, ES, FR) and 2 non-soil documents. The synthetic reports have exact gold.
+The public reports' gold was made by Claude Opus 5.5 and not reviewed by hand, so their scores
+are approximate. The test set is 2 private orchard reports, not in the repo. That is enough to
+find failure modes, but too few to decide a release.
 
 ## 6. Results
 
@@ -276,6 +297,8 @@ alone rejected the invoice; the model rejected the water analysis.
 - **Grounding** is 98 % on digital pages and 85 % on scans, where OCR word boxes are looser.
 - **Metadata**: the one miss is the AGRI report's date. It prints four dates and labels none of
   them as the report date.
+- **Confidence is weak.** Its AUROC for separating right from wrong values is 0.60, little
+  better than chance, so the review threshold cannot catch the mapping errors below.
 - **Small slices are anecdotes.** One report moves them by tens of points.
 
 <details><summary>Per report</summary>
@@ -332,11 +355,12 @@ sequenceDiagram
 - **Asynchronous.** Extraction takes seconds to a minute, so the upload returns at once.
 - **The backend does not trust the extractor.** It validates the JSON Schema and re-runs the
   bounds and unit checks. A value that fails is stored as `needs_review`.
-- **Storage.** Printed and normalised values are stored side by side, and the proposal is kept as received for audit. 
+- **Storage.** Printed and normalised values are stored side by side, and the proposal is kept
+  as received for audit.
 - **Review.** Proposed values are accepted by default and stay editable. The rest wait for the
   grower or an agronomist, shown with the crop of their box. Each decision is logged as
   `(proposal id, measurement id, field, before, after, who)`.
-- **Repeated values.** All are stored. In the future iterations, those can be cross-checked so they point to the same value.
+- **Repeated values.** All are stored. Later they can be cross-checked to agree.
 
 ## 8. Evaluation and monitoring in production
 
@@ -366,10 +390,14 @@ When a provider keeps failing, a report falls back to the other provider as a wh
 
 ## 9. Future iterations
 
-- Enhance the initial classification gate - e.g. match the uploaded file with known frequently appearing layouts instead of calling an external service or relying on keywords alone.
-- Escalate the pages/values with low confidence to a stronger, more costly model
-- For image upload path, add deskewing and/or other corrections. Currently for rotated images the location rectangles look weird.
-- Research if we can offload part of the labs/layouts to a smaller in-house model if the cost/accuracy is better than with the LLM calls. This depends on the expected workload and the variety of reports the system will receive. This will also help with confidence since good fine-tuned models will give better per-extraction confidences compared to LLM-s self-reported ones.
-- Research confidence score calculation more, I think current version is weak.
-- When a provider's requests fail repeatedly, seamlessly switch to another provider.
-- Check if we can have a feedback interface in frontend - i.e. the user gets results and proposes fixes, then we review them and if the fixes are valid, adjust the extractor accordingly
+- Improve the classification gate: match uploads against known frequent layouts before calling
+  a model or falling back to keywords.
+- Escalate low-confidence pages or values to a stronger, more expensive model.
+- Deskew and correct uploaded images. Boxes on rotated images are off today.
+- Move frequent labs or layouts to a smaller in-house model where cost and accuracy beat the API.
+  This depends on volume and layout variety. A fine-tuned model would also give better
+  per-value confidence than LLMs' self-reported ratings.
+- Rework the confidence score. The current one is weak (AUROC 0.60).
+- Fall back to another provider when one keeps failing.
+- Let users propose corrections in the app; reviewed corrections feed back into the gold and the
+  extractor.
